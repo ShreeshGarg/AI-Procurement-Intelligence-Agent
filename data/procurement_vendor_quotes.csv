@@ -1,0 +1,1001 @@
+Quote_ID,RFQ_ID,Vendor,Category,Product_Name,Quantity,Unit_Price,Currency,Discount_%,Tax_%,Shipping_Cost,Installation_Included,AMC_Included,Warranty_Years,Delivery_Days,Payment_Terms,Support_SLA_Hours,Vendor_Rating,Vendor_Experience_Years,Compliance_Score,Sustainability_Score,Penalty_Clause,Country,Delivery_City,Quote_Valid_Until,Risk_Score,Recommended_By_AI,Recommendation_Reason
+Q00001,RFQ7211,ASUS Commercial,Laptops,EliteBook 860,23,90084,USD,15,12,17468,No,Yes,2,11,Net 30,12,4.7,18,97,62,Yes,India,Noida,2026-07-26,18,Yes,Strong commercial terms with low procurement risk.
+Q00002,RFQ3068,Dell Technologies,Monitors,27-inch QHD,18,36746,USD,0,12,47974,No,No,4,5,Net 30,12,3.4,33,71,65,Yes,Japan,Chennai,2026-09-20,62,No,Lower compliance score.
+Q00003,RFQ9529,HCLTech,Monitors,27-inch QHD,4,32661,INR,7,18,33603,Yes,Yes,4,45,Net 30,8,4.4,24,90,98,No,Japan,Noida,2026-07-24,60,No,Competitive but not the best overall value.
+Q00004,RFQ1210,Wipro,Software Licenses,Microsoft 365,100,134738,USD,10,12,1068,Yes,No,4,43,30% Advance + Net 30,8,4.3,33,96,100,Yes,USA,Mumbai,2026-09-09,29,No,Commercial risk requires review.
+Q00005,RFQ8115,HCLTech,Storage,PowerStore,119,1696324,INR,0,5,8829,Yes,No,1,8,Net 45,4,3.5,27,78,82,Yes,Japan,Chennai,2026-09-04,63,No,Commercial risk requires review.
+Q00006,RFQ7865,Lenovo Enterprise,Laptops,EliteBook 860,68,97265,INR,7,5,49205,No,Yes,1,43,100% Advance,24,3.8,22,81,61,Yes,Singapore,Noida,2026-08-31,76,No,Lower compliance score.
+Q00007,RFQ3228,Ingram Micro,Servers,ThinkSystem SR650,87,740904,INR,10,5,41262,No,No,4,22,Net 45,4,4.6,13,82,87,No,Japan,Mumbai,2026-09-24,26,No,Higher delivery time.
+Q00008,RFQ5452,Acer Business,Servers,PowerEdge R760,129,540260,INR,0,18,47600,No,No,4,5,Net 60,4,3.6,15,88,81,Yes,India,Hyderabad,2026-08-18,52,No,Higher delivery time.
+Q00009,RFQ8929,Redington,Monitors,32-inch 4K,22,27134,USD,10,12,5488,Yes,No,5,34,Net 30,24,4.2,17,74,94,Yes,Japan,Chennai,2026-07-15,48,No,Lower compliance score.
+Q00010,RFQ7893,Tech Mahindra,Cloud Services,Storage,127,878926,INR,5,18,38313,No,No,2,14,Net 45,4,4.4,29,81,89,No,Japan,Pune,2026-08-06,20,No,Commercial risk requires review.
+Q00011,RFQ1899,Infosys,Cloud Services,Compute,97,636185,USD,5,5,19392,No,Yes,4,39,30% Advance + Net 30,12,4.8,18,86,98,No,Singapore,Noida,2026-09-25,20,No,Commercial risk requires review.
+Q00012,RFQ3985,Cisco,Monitors,24-inch IPS,64,34547,USD,12,12,32833,No,Yes,4,37,100% Advance,24,4.8,12,78,81,No,Singapore,Hyderabad,2026-07-19,78,No,Higher delivery time.
+Q00013,RFQ5670,HPE,Storage,FlashArray,74,1177208,USD,12,18,913,No,Yes,5,3,Net 45,8,4.5,15,77,64,Yes,Singapore,Mumbai,2026-08-05,46,No,Commercial risk requires review.
+Q00014,RFQ9647,Lenovo Enterprise,Cloud Services,Compute,136,822405,USD,15,5,19841,No,Yes,5,7,30% Advance + Net 30,24,4.8,29,84,74,No,India,Bengaluru,2026-09-25,68,No,Commercial risk requires review.
+Q00015,RFQ1615,Microsoft,Storage,PowerStore,112,1717392,INR,10,12,10082,No,Yes,1,29,30% Advance + Net 30,12,3.4,4,99,73,Yes,USA,Chennai,2026-09-08,68,No,Lower compliance score.
+Q00016,RFQ6923,IBM,Software Licenses,Windows Server,48,91384,INR,5,5,18517,No,Yes,5,45,Net 45,24,4.4,15,80,73,No,India,Noida,2026-07-20,90,No,Higher delivery time.
+Q00017,RFQ8291,Acer Business,Networking,Aruba Switch,122,170985,USD,12,18,7001,No,Yes,4,6,100% Advance,4,3.4,23,99,82,Yes,USA,Noida,2026-08-07,21,No,Higher delivery time.
+Q00018,RFQ8497,HCLTech,Storage,PowerStore,122,384549,USD,2,5,10653,Yes,Yes,2,10,Net 45,4,3.8,11,73,69,Yes,Singapore,Noida,2026-08-10,16,No,Lower compliance score.
+Q00019,RFQ6363,Infosys,Cloud Services,Storage,61,300758,INR,15,12,22377,Yes,Yes,5,7,100% Advance,8,3.5,21,91,60,Yes,USA,Mumbai,2026-07-15,90,No,Commercial risk requires review.
+Q00020,RFQ5740,Wipro,Cloud Services,Storage,140,684067,INR,5,12,36384,No,Yes,3,8,Net 45,8,3.9,23,74,86,No,India,Chennai,2026-09-21,52,No,Higher delivery time.
+Q00021,RFQ7345,Dell Technologies,Servers,ProLiant DL380,19,598457,INR,2,5,47336,Yes,Yes,3,14,100% Advance,8,4,9,85,78,No,India,Bengaluru,2026-08-30,50,No,Lower compliance score.
+Q00022,RFQ9764,Cisco,Laptops,ThinkPad T16,66,174887,USD,5,5,16519,No,No,2,3,100% Advance,4,3.4,9,78,93,No,Germany,Pune,2026-08-07,57,No,Higher delivery time.
+Q00023,RFQ2373,HPE,Cloud Services,Managed Kubernetes,100,188731,USD,0,12,13740,No,Yes,4,22,100% Advance,4,4.8,10,95,86,No,Singapore,Mumbai,2026-07-21,35,No,Lower compliance score.
+Q00024,RFQ3380,Google Cloud,Software Licenses,Windows Server,140,191882,INR,12,5,20337,No,Yes,4,5,Net 45,4,4.3,12,95,81,Yes,India,Mumbai,2026-08-12,44,No,Higher delivery time.
+Q00025,RFQ2222,Oracle,Cloud Services,Compute,115,115778,USD,10,5,26261,Yes,No,1,16,30% Advance + Net 30,4,4.5,12,97,87,Yes,India,Noida,2026-09-13,77,No,Commercial risk requires review.
+Q00026,RFQ1712,Oracle,Monitors,24-inch IPS,86,37187,INR,12,5,42134,No,No,5,29,30% Advance + Net 30,12,3.9,21,83,66,No,USA,Mumbai,2026-09-20,89,No,Higher delivery time.
+Q00027,RFQ8439,Microsoft,Cloud Services,Managed Kubernetes,141,742917,USD,0,5,38033,Yes,No,3,32,Net 30,12,4.5,24,86,98,Yes,USA,Bengaluru,2026-08-31,82,No,Higher delivery time.
+Q00028,RFQ4793,NetApp,Laptops,ThinkPad T16,25,131798,INR,7,12,49437,Yes,No,5,17,30% Advance + Net 30,24,4.4,24,98,66,No,Japan,Chennai,2026-09-06,58,No,Higher delivery time.
+Q00029,RFQ7045,HP Enterprise,Cloud Services,Compute,69,850513,INR,5,18,31515,Yes,No,2,38,Net 15,8,3.6,34,93,63,Yes,Germany,Hyderabad,2026-08-19,27,No,Lower compliance score.
+Q00030,RFQ7822,Lenovo Enterprise,Networking,Aruba Switch,113,554456,USD,2,5,27975,No,Yes,1,5,30% Advance + Net 30,12,3.9,26,71,100,No,USA,Chennai,2026-09-23,65,No,Competitive but not the best overall value.
+Q00031,RFQ3075,Ingram Micro,Software Licenses,Microsoft 365,144,191518,USD,7,18,38574,No,Yes,3,44,Net 15,12,3.8,25,77,62,No,India,Pune,2026-08-10,93,No,Lower compliance score.
+Q00032,RFQ9184,Lenovo Enterprise,Cloud Services,Compute,31,99186,INR,10,5,33888,No,Yes,3,29,30% Advance + Net 30,24,4.3,10,86,86,No,India,Pune,2026-09-18,6,No,Competitive but not the best overall value.
+Q00033,RFQ7918,Ingram Micro,Storage,AFF A250,51,334983,USD,5,5,45378,No,Yes,4,6,100% Advance,12,3.9,35,76,65,No,Germany,Chennai,2026-08-26,20,No,Higher delivery time.
+Q00034,RFQ1540,Oracle,Networking,Aruba Switch,17,391136,USD,5,18,12152,No,Yes,3,41,Net 45,12,3.2,17,82,92,Yes,Japan,Noida,2026-08-03,20,No,Commercial risk requires review.
+Q00035,RFQ4225,Ingram Micro,Servers,ProLiant DL380,62,526214,USD,12,12,36576,No,No,4,20,Net 45,12,4.7,8,99,70,No,Germany,Bengaluru,2026-08-25,33,Yes,Strong commercial terms with low procurement risk.
+Q00036,RFQ5468,Pure Storage,Storage,PowerStore,145,1307469,USD,10,18,8474,Yes,Yes,4,8,Net 60,24,4.6,7,75,86,No,Germany,Chennai,2026-08-01,34,No,Competitive but not the best overall value.
+Q00037,RFQ4214,Google Cloud,Servers,PowerEdge R760,33,541015,INR,2,12,27259,No,Yes,5,31,100% Advance,8,3.5,13,78,99,No,Japan,Chennai,2026-08-04,24,No,Lower compliance score.
+Q00038,RFQ3818,Cisco,Networking,FortiGate Firewall,26,66432,INR,2,5,22769,Yes,Yes,4,12,Net 15,12,3.4,13,99,89,No,USA,Mumbai,2026-08-31,32,No,Competitive but not the best overall value.
+Q00039,RFQ4152,Microsoft,Software Licenses,Windows Server,6,119808,USD,10,12,20376,Yes,Yes,2,36,Net 15,8,4,34,89,70,Yes,India,Pune,2026-08-06,60,No,Lower compliance score.
+Q00040,RFQ2277,AWS,Software Licenses,Windows Server,128,19275,USD,12,18,43808,No,Yes,2,42,Net 15,8,3.6,3,90,74,Yes,Germany,Mumbai,2026-08-22,56,No,Competitive but not the best overall value.
+Q00041,RFQ1399,IBM,Storage,FlashArray,48,268905,USD,7,12,33079,Yes,No,4,22,100% Advance,24,4,33,79,66,No,Singapore,Bengaluru,2026-08-13,14,No,Competitive but not the best overall value.
+Q00042,RFQ8376,Ingram Micro,Networking,Aruba Switch,69,291858,INR,10,18,6046,Yes,Yes,2,44,30% Advance + Net 30,12,3.2,16,92,82,No,USA,Chennai,2026-09-23,18,No,Commercial risk requires review.
+Q00043,RFQ1092,Microsoft,Servers,ProLiant DL380,110,952604,INR,5,12,10550,Yes,Yes,5,25,Net 45,12,5,3,81,85,No,Singapore,Noida,2026-07-21,38,No,Competitive but not the best overall value.
+Q00044,RFQ9694,IBM,Servers,PowerEdge R760,67,203963,USD,2,12,11949,No,No,1,27,Net 60,24,3.5,19,94,70,No,USA,Bengaluru,2026-08-13,67,No,Lower compliance score.
+Q00045,RFQ9904,Redington,Software Licenses,VMware,113,216585,INR,12,12,6047,Yes,Yes,2,32,Net 45,8,3.5,9,83,77,No,India,Mumbai,2026-08-31,51,No,Competitive but not the best overall value.
+Q00046,RFQ9806,Redington,Cloud Services,Storage,50,187639,INR,2,5,45128,No,No,2,36,Net 60,8,3.3,15,87,92,Yes,Japan,Hyderabad,2026-08-22,13,No,Competitive but not the best overall value.
+Q00047,RFQ4811,Wipro,Networking,Catalyst Switch,74,518307,USD,2,18,25630,Yes,Yes,3,42,Net 60,4,3.4,28,74,64,No,India,Hyderabad,2026-08-09,46,No,Commercial risk requires review.
+Q00048,RFQ5615,Redington,Cloud Services,Managed Kubernetes,78,855685,USD,12,12,16119,No,No,5,40,Net 30,8,4.3,32,79,72,No,Japan,Bengaluru,2026-08-01,61,No,Commercial risk requires review.
+Q00049,RFQ6382,Dell Technologies,Servers,PowerEdge R760,112,850833,INR,12,5,43686,Yes,Yes,3,18,Net 45,8,3.9,35,85,73,No,Germany,Chennai,2026-08-08,51,No,Lower compliance score.
+Q00050,RFQ7416,Infosys,Laptops,EliteBook 860,59,63368,INR,12,5,16178,No,No,2,39,Net 45,8,4.8,23,80,81,Yes,Singapore,Mumbai,2026-09-27,11,No,Lower compliance score.
+Q00051,RFQ9154,Dell Technologies,Monitors,32-inch 4K,10,56652,INR,2,12,41889,No,Yes,2,9,Net 15,12,4.6,15,95,67,No,USA,Hyderabad,2026-08-15,48,No,Higher delivery time.
+Q00052,RFQ8844,NetApp,Storage,AFF A250,10,168265,INR,0,18,14245,Yes,No,1,32,100% Advance,12,3.8,7,74,70,Yes,Germany,Mumbai,2026-09-21,66,No,Competitive but not the best overall value.
+Q00053,RFQ2556,Microsoft,Servers,PowerEdge R760,143,1040853,INR,2,5,14612,No,No,3,10,Net 15,12,3.5,3,97,77,Yes,Singapore,Bengaluru,2026-09-19,36,No,Commercial risk requires review.
+Q00054,RFQ8157,Redington,Software Licenses,Microsoft 365,133,222858,INR,7,5,24100,Yes,Yes,1,33,Net 45,8,4.8,3,97,99,Yes,Singapore,Chennai,2026-08-03,47,No,Lower compliance score.
+Q00055,RFQ8321,Dell Technologies,Servers,PowerEdge R760,146,1179888,USD,2,18,37952,Yes,No,4,45,30% Advance + Net 30,24,4.5,24,97,76,Yes,USA,Noida,2026-08-01,87,No,Higher delivery time.
+Q00056,RFQ5732,HPE,Cloud Services,Compute,138,701621,INR,10,18,20274,No,No,1,8,Net 45,8,4.5,31,98,80,No,USA,Chennai,2026-09-02,73,No,Competitive but not the best overall value.
+Q00057,RFQ9645,Cisco,Networking,Aruba Switch,138,363001,INR,15,18,46207,Yes,No,4,11,30% Advance + Net 30,24,4.4,10,87,97,No,USA,Hyderabad,2026-07-25,40,No,Higher delivery time.
+Q00058,RFQ5046,NetApp,Laptops,EliteBook 860,150,135253,INR,5,12,8971,No,No,4,43,100% Advance,12,4.9,17,83,78,No,Germany,Chennai,2026-09-22,45,No,Higher delivery time.
+Q00059,RFQ6137,HPE,Servers,ProLiant DL380,19,659204,INR,2,5,44506,No,No,2,29,30% Advance + Net 30,24,4.1,13,91,79,Yes,Singapore,Mumbai,2026-07-15,26,No,Lower compliance score.
+Q00060,RFQ8243,Microsoft,Cloud Services,Compute,57,800975,INR,7,12,11209,No,No,2,30,30% Advance + Net 30,4,3.8,15,94,63,No,USA,Bengaluru,2026-09-23,42,No,Lower compliance score.
+Q00061,RFQ4968,Ingram Micro,Servers,ProLiant DL380,38,308899,USD,2,18,35904,Yes,No,4,9,100% Advance,12,4.7,16,70,63,No,Japan,Chennai,2026-08-27,73,No,Higher delivery time.
+Q00062,RFQ1309,Infosys,Software Licenses,Microsoft 365,148,147114,USD,0,18,11911,No,No,3,12,100% Advance,8,3.6,33,79,71,No,India,Hyderabad,2026-08-31,27,No,Competitive but not the best overall value.
+Q00063,RFQ8439,Microsoft,Software Licenses,Microsoft 365,6,204301,USD,2,12,32764,Yes,No,3,9,30% Advance + Net 30,8,3.9,15,94,98,Yes,USA,Mumbai,2026-09-20,89,No,Competitive but not the best overall value.
+Q00064,RFQ1083,Google Cloud,Software Licenses,VMware,45,67761,USD,5,12,18753,No,Yes,1,23,30% Advance + Net 30,24,4.5,29,75,97,No,Japan,Pune,2026-09-12,89,No,Higher delivery time.
+Q00065,RFQ6947,Oracle,Cloud Services,Managed Kubernetes,100,568438,INR,2,18,11865,Yes,No,2,41,30% Advance + Net 30,4,4.9,17,91,65,No,Singapore,Mumbai,2026-08-18,16,Yes,Strong commercial terms with low procurement risk.
+Q00066,RFQ5707,Google Cloud,Monitors,27-inch QHD,79,22631,INR,10,5,34132,Yes,Yes,3,8,Net 30,4,5,16,87,62,Yes,Japan,Mumbai,2026-09-11,66,No,Commercial risk requires review.
+Q00067,RFQ4522,NetApp,Monitors,27-inch QHD,33,14929,USD,5,12,22011,Yes,Yes,2,20,Net 45,24,3.9,6,89,71,No,Singapore,Mumbai,2026-07-19,74,No,Lower compliance score.
+Q00068,RFQ1767,Cisco,Servers,ThinkSystem SR650,35,684244,INR,12,12,45479,No,No,2,35,30% Advance + Net 30,12,3.9,18,97,95,No,Singapore,Chennai,2026-09-22,50,No,Commercial risk requires review.
+Q00069,RFQ9092,Redington,Cloud Services,Compute,147,638555,INR,2,12,45054,No,Yes,5,21,Net 45,4,4.6,20,81,87,No,India,Bengaluru,2026-08-06,68,No,Commercial risk requires review.
+Q00070,RFQ2265,HCLTech,Storage,PowerStore,37,869297,USD,12,18,23674,Yes,No,2,35,Net 15,4,3.3,16,95,73,Yes,USA,Bengaluru,2026-07-15,95,No,Commercial risk requires review.
+Q00071,RFQ7244,Wipro,Monitors,24-inch IPS,31,22329,USD,2,12,2369,Yes,Yes,4,18,Net 60,4,4.5,20,98,75,Yes,Japan,Bengaluru,2026-07-17,73,No,Competitive but not the best overall value.
+Q00072,RFQ1890,HP Enterprise,Monitors,24-inch IPS,23,59917,INR,5,5,44421,Yes,Yes,4,15,Net 15,4,4,21,86,86,Yes,Germany,Noida,2026-09-22,95,No,Competitive but not the best overall value.
+Q00073,RFQ6745,Acer Business,Storage,PowerStore,80,1135176,USD,0,5,27578,No,No,2,25,100% Advance,4,4.5,27,77,67,Yes,Germany,Mumbai,2026-08-18,67,No,Competitive but not the best overall value.
+Q00074,RFQ7806,HCLTech,Monitors,32-inch 4K,82,36393,USD,12,12,37066,No,No,3,26,Net 60,24,4.2,17,98,61,No,Singapore,Chennai,2026-09-01,14,No,Lower compliance score.
+Q00075,RFQ1616,Redington,Laptops,Latitude 7450,81,91185,USD,2,5,4980,No,Yes,1,31,100% Advance,12,4.5,8,80,96,No,Japan,Hyderabad,2026-08-25,32,No,Competitive but not the best overall value.
+Q00076,RFQ6895,Tech Mahindra,Servers,ThinkSystem SR650,72,1117513,INR,12,5,43168,No,No,3,16,Net 60,4,4.5,21,74,96,No,USA,Noida,2026-08-18,18,No,Higher delivery time.
+Q00077,RFQ3106,Infosys,Monitors,32-inch 4K,13,56081,INR,0,5,14629,No,No,1,21,100% Advance,4,4,15,95,63,Yes,Singapore,Chennai,2026-09-24,84,No,Lower compliance score.
+Q00078,RFQ7937,Google Cloud,Networking,Catalyst Switch,92,416236,INR,10,12,27593,No,No,2,24,Net 30,24,4,11,86,64,Yes,USA,Mumbai,2026-08-27,84,No,Higher delivery time.
+Q00079,RFQ5168,Wipro,Networking,FortiGate Firewall,106,224229,INR,7,18,16698,Yes,No,1,14,Net 45,4,4.2,12,90,93,Yes,India,Hyderabad,2026-08-10,76,No,Commercial risk requires review.
+Q00080,RFQ9466,IBM,Servers,PowerEdge R760,117,930485,INR,2,5,49072,No,Yes,5,15,Net 45,8,4.2,5,86,62,Yes,Germany,Chennai,2026-08-31,34,No,Higher delivery time.
+Q00081,RFQ6505,Pure Storage,Cloud Services,Compute,62,882841,INR,12,18,6130,Yes,No,5,37,30% Advance + Net 30,24,4.2,20,82,86,Yes,Germany,Chennai,2026-09-21,89,No,Commercial risk requires review.
+Q00082,RFQ7711,Dell Technologies,Networking,Catalyst Switch,5,425539,USD,5,12,15763,Yes,No,4,43,Net 60,8,3.7,29,81,68,No,Japan,Chennai,2026-08-30,62,No,Higher delivery time.
+Q00083,RFQ9931,Tech Mahindra,Software Licenses,VMware,122,176249,USD,10,12,21945,No,Yes,5,13,Net 60,4,4.5,14,79,93,No,India,Mumbai,2026-09-14,52,No,Commercial risk requires review.
+Q00084,RFQ6870,Dell Technologies,Software Licenses,Windows Server,21,86717,USD,5,12,37621,Yes,No,2,29,30% Advance + Net 30,4,3.7,5,97,70,No,India,Mumbai,2026-08-18,18,No,Commercial risk requires review.
+Q00085,RFQ8749,Pure Storage,Servers,ProLiant DL380,35,865727,USD,10,5,16588,Yes,No,5,16,30% Advance + Net 30,12,3.3,18,81,61,No,India,Chennai,2026-08-21,65,No,Higher delivery time.
+Q00086,RFQ5490,Pure Storage,Monitors,32-inch 4K,112,60563,USD,7,18,15009,Yes,No,1,11,Net 45,4,4.4,22,73,83,Yes,India,Mumbai,2026-09-04,38,No,Commercial risk requires review.
+Q00087,RFQ4118,NetApp,Laptops,ThinkPad T16,25,119183,USD,12,18,48898,No,Yes,5,15,Net 45,24,5,34,82,64,No,USA,Noida,2026-08-30,36,No,Higher delivery time.
+Q00088,RFQ9507,Redington,Storage,FlashArray,20,1122777,INR,12,12,31494,No,No,4,39,100% Advance,12,3.6,27,92,88,Yes,Japan,Pune,2026-07-19,42,No,Competitive but not the best overall value.
+Q00089,RFQ4330,Ingram Micro,Laptops,EliteBook 860,29,58120,INR,5,5,13265,No,No,1,10,Net 30,24,4.7,14,74,98,Yes,India,Hyderabad,2026-07-19,73,No,Higher delivery time.
+Q00090,RFQ2526,Cisco,Software Licenses,Microsoft 365,44,103608,USD,12,5,17649,No,No,5,30,Net 15,4,3.5,21,72,78,Yes,USA,Mumbai,2026-08-13,19,No,Competitive but not the best overall value.
+Q00091,RFQ5711,Wipro,Networking,Aruba Switch,36,103715,USD,12,5,27712,Yes,No,2,32,Net 30,24,4.4,23,83,69,No,India,Noida,2026-08-31,53,No,Competitive but not the best overall value.
+Q00092,RFQ3270,ASUS Commercial,Software Licenses,Microsoft 365,70,244949,INR,5,12,33400,No,No,5,17,Net 45,12,3.6,19,97,84,No,Singapore,Hyderabad,2026-09-10,25,No,Higher delivery time.
+Q00093,RFQ4708,Acer Business,Cloud Services,Managed Kubernetes,122,403527,INR,15,18,49249,Yes,Yes,2,17,30% Advance + Net 30,24,4.6,7,78,99,No,India,Mumbai,2026-09-22,87,No,Higher delivery time.
+Q00094,RFQ5018,Tech Mahindra,Monitors,32-inch 4K,84,41514,INR,2,18,47378,No,No,3,26,Net 15,24,4.2,5,71,81,No,Japan,Chennai,2026-08-02,37,No,Commercial risk requires review.
+Q00095,RFQ3707,Microsoft,Servers,ThinkSystem SR650,31,446630,INR,0,12,31648,No,Yes,5,44,100% Advance,8,5,30,86,95,No,Singapore,Bengaluru,2026-08-03,94,No,Commercial risk requires review.
+Q00096,RFQ5030,HCLTech,Storage,AFF A250,77,278310,INR,2,18,45517,Yes,No,1,3,Net 30,4,5,6,87,80,No,Singapore,Mumbai,2026-07-16,90,No,Competitive but not the best overall value.
+Q00097,RFQ4040,ASUS Commercial,Software Licenses,Windows Server,23,31559,INR,12,5,43343,No,No,1,44,Net 15,12,3.9,3,75,85,No,USA,Pune,2026-07-31,90,No,Commercial risk requires review.
+Q00098,RFQ9468,Pure Storage,Laptops,ThinkPad T16,99,164765,INR,5,5,38907,No,Yes,4,10,30% Advance + Net 30,24,4.6,3,92,98,Yes,Germany,Chennai,2026-09-23,22,Yes,Strong commercial terms with low procurement risk.
+Q00099,RFQ3653,Pure Storage,Servers,ProLiant DL380,72,279591,INR,7,12,11938,Yes,No,1,16,Net 45,4,3.7,4,80,100,No,Japan,Pune,2026-09-08,80,No,Commercial risk requires review.
+Q00100,RFQ9429,IBM,Servers,PowerEdge R760,144,375227,INR,0,18,8816,Yes,No,2,18,Net 60,4,4.1,35,95,70,No,India,Bengaluru,2026-08-11,33,No,Higher delivery time.
+Q00101,RFQ7902,Redington,Storage,PowerStore,29,1583353,INR,10,12,1798,Yes,No,3,40,Net 45,4,3.7,5,75,74,No,Japan,Mumbai,2026-07-15,24,No,Competitive but not the best overall value.
+Q00102,RFQ6687,Lenovo Enterprise,Storage,PowerStore,47,1699567,USD,2,5,38012,No,Yes,2,21,Net 30,8,3.4,11,74,86,Yes,Japan,Chennai,2026-08-20,24,No,Commercial risk requires review.
+Q00103,RFQ8878,Lenovo Enterprise,Storage,FlashArray,53,1670148,INR,7,18,1485,No,Yes,2,10,Net 45,4,4,19,93,69,Yes,USA,Mumbai,2026-08-05,16,No,Competitive but not the best overall value.
+Q00104,RFQ4659,Tech Mahindra,Servers,ThinkSystem SR650,122,929729,INR,2,18,46891,No,No,5,39,30% Advance + Net 30,8,4.3,4,83,73,Yes,India,Hyderabad,2026-08-11,71,No,Lower compliance score.
+Q00105,RFQ4172,ASUS Commercial,Servers,ProLiant DL380,20,265190,INR,0,12,41036,Yes,Yes,1,26,Net 30,24,4.1,11,83,73,Yes,USA,Noida,2026-07-21,26,No,Competitive but not the best overall value.
+Q00106,RFQ1193,Cisco,Monitors,32-inch 4K,49,32662,INR,10,5,29155,No,No,3,12,Net 45,12,4.9,6,100,82,Yes,Singapore,Chennai,2026-08-22,56,No,Commercial risk requires review.
+Q00107,RFQ7243,Acer Business,Networking,Aruba Switch,141,365533,INR,7,5,44958,Yes,Yes,2,24,Net 30,4,3.3,21,94,63,Yes,Germany,Chennai,2026-08-12,9,No,Higher delivery time.
+Q00108,RFQ2657,Pure Storage,Monitors,32-inch 4K,113,31331,INR,0,18,30061,No,No,1,36,30% Advance + Net 30,24,4.1,20,72,69,No,India,Mumbai,2026-08-18,66,No,Competitive but not the best overall value.
+Q00109,RFQ7868,Infosys,Monitors,27-inch QHD,48,38456,USD,2,12,27718,No,No,3,28,Net 15,8,4.7,15,72,62,Yes,India,Bengaluru,2026-08-24,70,No,Commercial risk requires review.
+Q00110,RFQ1070,Pure Storage,Servers,PowerEdge R760,103,234233,INR,7,12,26887,Yes,Yes,5,31,Net 60,4,3.7,5,93,93,Yes,Singapore,Mumbai,2026-09-04,51,No,Commercial risk requires review.
+Q00111,RFQ2933,ASUS Commercial,Software Licenses,VMware,23,96652,USD,0,18,15509,No,No,5,43,Net 60,4,4.1,5,93,83,No,USA,Noida,2026-07-21,75,No,Competitive but not the best overall value.
+Q00112,RFQ2697,IBM,Monitors,27-inch QHD,96,57044,USD,0,12,4570,No,Yes,3,32,Net 30,24,3.5,7,99,87,Yes,Japan,Chennai,2026-08-05,57,No,Commercial risk requires review.
+Q00113,RFQ2599,Cisco,Software Licenses,Windows Server,28,180771,USD,0,5,23769,Yes,No,2,31,30% Advance + Net 30,8,3.8,13,77,73,Yes,USA,Mumbai,2026-07-27,16,No,Competitive but not the best overall value.
+Q00114,RFQ5783,Oracle,Storage,PowerStore,143,165150,USD,12,5,5204,No,No,1,45,Net 15,12,4.9,17,71,67,Yes,Singapore,Noida,2026-07-19,38,No,Lower compliance score.
+Q00115,RFQ7345,Dell Technologies,Storage,PowerStore,80,1246735,INR,12,18,4315,No,No,1,14,30% Advance + Net 30,24,4.4,14,88,81,Yes,India,Bengaluru,2026-09-16,92,No,Commercial risk requires review.
+Q00116,RFQ1249,HCLTech,Laptops,EliteBook 860,69,90376,INR,0,12,1250,Yes,No,3,12,Net 60,12,4,23,90,85,Yes,Singapore,Pune,2026-08-22,65,No,Competitive but not the best overall value.
+Q00117,RFQ1224,ASUS Commercial,Cloud Services,Managed Kubernetes,101,202743,INR,15,18,21659,No,Yes,4,13,Net 60,24,3.3,6,70,86,No,India,Chennai,2026-08-12,22,No,Lower compliance score.
+Q00118,RFQ8631,ASUS Commercial,Software Licenses,VMware,6,204279,INR,0,12,1013,No,No,4,27,Net 45,24,3.6,3,82,76,Yes,Germany,Hyderabad,2026-07-18,34,No,Commercial risk requires review.
+Q00119,RFQ4343,Cisco,Networking,FortiGate Firewall,26,501114,INR,10,12,45626,Yes,No,3,15,Net 15,24,4.3,19,96,61,Yes,Germany,Hyderabad,2026-09-06,39,No,Higher delivery time.
+Q00120,RFQ7678,Pure Storage,Cloud Services,Storage,28,642719,USD,15,12,11113,Yes,Yes,5,39,Net 45,12,3.5,34,98,75,Yes,Singapore,Mumbai,2026-09-16,36,No,Lower compliance score.
+Q00121,RFQ8676,AWS,Cloud Services,Storage,44,713884,USD,5,12,20882,No,Yes,1,17,Net 60,4,3.4,15,70,90,No,USA,Chennai,2026-08-30,24,No,Commercial risk requires review.
+Q00122,RFQ3317,HP Enterprise,Storage,FlashArray,76,1526456,USD,2,18,76,No,No,3,34,100% Advance,8,4.5,20,79,93,Yes,USA,Bengaluru,2026-08-30,46,No,Commercial risk requires review.
+Q00123,RFQ4284,Wipro,Software Licenses,Windows Server,88,85765,INR,2,5,2804,Yes,Yes,5,9,Net 15,8,3.9,27,72,73,Yes,Germany,Chennai,2026-08-05,54,No,Lower compliance score.
+Q00124,RFQ9189,Oracle,Software Licenses,Windows Server,115,201901,USD,0,18,27802,No,Yes,4,22,100% Advance,8,3.3,32,89,88,Yes,Japan,Chennai,2026-09-10,41,No,Higher delivery time.
+Q00125,RFQ2179,Ingram Micro,Networking,Aruba Switch,83,188232,INR,7,12,47356,No,No,1,14,Net 30,4,3.9,21,87,79,No,USA,Chennai,2026-09-27,90,No,Competitive but not the best overall value.
+Q00126,RFQ7203,Pure Storage,Monitors,32-inch 4K,133,32700,INR,12,5,10120,No,Yes,1,5,Net 45,8,3.6,14,92,64,No,India,Noida,2026-09-12,72,No,Higher delivery time.
+Q00127,RFQ8712,Wipro,Laptops,Latitude 7450,17,107001,INR,15,12,18957,Yes,No,1,4,Net 60,8,4,17,78,91,No,Japan,Mumbai,2026-09-24,81,No,Lower compliance score.
+Q00128,RFQ1036,Acer Business,Networking,Aruba Switch,117,632646,USD,0,18,42954,Yes,No,1,38,100% Advance,24,3.7,34,100,91,No,India,Hyderabad,2026-07-24,79,No,Competitive but not the best overall value.
+Q00129,RFQ5132,Oracle,Servers,ProLiant DL380,4,695223,USD,0,12,20649,Yes,Yes,2,35,Net 30,24,4,7,95,77,No,Japan,Pune,2026-08-18,52,No,Lower compliance score.
+Q00130,RFQ8520,Dell Technologies,Servers,ThinkSystem SR650,46,1044151,USD,12,12,24687,Yes,Yes,4,30,100% Advance,8,3.5,4,71,83,No,India,Hyderabad,2026-09-05,72,No,Competitive but not the best overall value.
+Q00131,RFQ4360,Tech Mahindra,Laptops,ThinkPad T16,22,61578,USD,2,12,43538,Yes,Yes,3,45,30% Advance + Net 30,4,4.2,4,85,96,Yes,Germany,Hyderabad,2026-08-07,14,No,Commercial risk requires review.
+Q00132,RFQ9091,AWS,Monitors,24-inch IPS,19,22975,INR,5,5,37393,Yes,No,3,43,100% Advance,4,3.6,29,74,78,Yes,Germany,Mumbai,2026-08-18,39,No,Higher delivery time.
+Q00133,RFQ4807,Oracle,Software Licenses,Microsoft 365,30,32262,USD,2,5,21988,Yes,Yes,2,37,30% Advance + Net 30,8,3.7,33,96,97,No,Japan,Bengaluru,2026-07-20,74,No,Lower compliance score.
+Q00134,RFQ4929,Ingram Micro,Monitors,32-inch 4K,49,45107,INR,10,5,10837,Yes,No,4,39,Net 60,8,4.8,11,86,60,No,Singapore,Pune,2026-07-17,61,No,Competitive but not the best overall value.
+Q00135,RFQ8751,Pure Storage,Networking,FortiGate Firewall,68,378807,INR,0,18,49529,Yes,No,3,25,Net 45,24,3.4,34,100,91,Yes,USA,Pune,2026-08-05,76,No,Higher delivery time.
+Q00136,RFQ6044,Cisco,Storage,FlashArray,44,330410,INR,5,5,49253,No,No,4,37,Net 15,4,3.6,31,84,73,Yes,Singapore,Mumbai,2026-08-26,25,No,Competitive but not the best overall value.
+Q00137,RFQ1393,Infosys,Cloud Services,Managed Kubernetes,107,339952,USD,2,5,30346,Yes,No,1,21,30% Advance + Net 30,8,3.5,31,90,95,Yes,India,Hyderabad,2026-08-27,59,No,Commercial risk requires review.
+Q00138,RFQ9820,Ingram Micro,Cloud Services,Managed Kubernetes,35,173104,USD,10,12,9651,No,Yes,1,3,Net 30,8,5,34,74,67,No,Japan,Mumbai,2026-09-11,65,No,Commercial risk requires review.
+Q00139,RFQ9061,Pure Storage,Laptops,ThinkPad T16,97,68229,USD,2,12,21466,No,No,1,38,Net 30,12,4.1,31,88,61,Yes,Japan,Hyderabad,2026-07-27,60,No,Competitive but not the best overall value.
+Q00140,RFQ8782,ASUS Commercial,Monitors,27-inch QHD,76,47205,INR,5,12,48375,No,Yes,3,31,Net 45,4,4.8,31,100,86,Yes,Singapore,Chennai,2026-07-20,82,No,Higher delivery time.
+Q00141,RFQ2754,IBM,Servers,PowerEdge R760,142,985688,USD,7,12,27473,No,No,4,34,Net 45,24,3.2,9,96,92,Yes,Singapore,Mumbai,2026-09-21,53,No,Lower compliance score.
+Q00142,RFQ7136,Ingram Micro,Servers,PowerEdge R760,56,428901,INR,5,12,41539,No,No,5,45,Net 45,24,3.7,5,79,89,Yes,Japan,Pune,2026-07-22,54,No,Higher delivery time.
+Q00143,RFQ3663,ASUS Commercial,Storage,PowerStore,146,1313541,INR,5,18,27272,No,Yes,2,11,100% Advance,24,4.7,20,77,78,Yes,Singapore,Hyderabad,2026-07-28,84,No,Lower compliance score.
+Q00144,RFQ2346,Dell Technologies,Servers,ThinkSystem SR650,99,1089783,USD,7,18,16215,No,No,1,6,Net 15,4,4.5,9,74,76,Yes,Japan,Mumbai,2026-09-15,15,No,Commercial risk requires review.
+Q00145,RFQ1582,HPE,Software Licenses,VMware,146,90189,USD,2,5,16755,Yes,Yes,1,36,Net 15,12,4.7,13,97,71,Yes,Singapore,Bengaluru,2026-09-23,16,Yes,Strong commercial terms with low procurement risk.
+Q00146,RFQ3352,HCLTech,Storage,FlashArray,85,1438074,INR,15,18,27114,No,No,1,45,Net 15,8,3.6,12,89,74,Yes,Germany,Mumbai,2026-09-08,22,No,Competitive but not the best overall value.
+Q00147,RFQ3511,Oracle,Servers,PowerEdge R760,109,1084213,USD,7,18,15946,Yes,Yes,3,7,100% Advance,24,4,26,95,87,Yes,USA,Noida,2026-09-06,54,No,Lower compliance score.
+Q00148,RFQ2569,Dell Technologies,Cloud Services,Storage,53,635567,USD,10,18,36502,No,Yes,2,41,100% Advance,12,4.3,26,84,90,No,India,Mumbai,2026-07-18,70,No,Commercial risk requires review.
+Q00149,RFQ7689,Tech Mahindra,Servers,ThinkSystem SR650,110,565896,INR,12,18,34910,Yes,Yes,5,39,Net 15,8,3.8,10,72,93,Yes,India,Pune,2026-09-01,47,No,Competitive but not the best overall value.
+Q00150,RFQ4173,Infosys,Monitors,24-inch IPS,110,59305,INR,0,12,41649,No,No,5,33,Net 45,12,3.9,35,100,97,No,Germany,Noida,2026-08-30,38,No,Higher delivery time.
+Q00151,RFQ1326,IBM,Software Licenses,Microsoft 365,109,120715,USD,5,18,21204,Yes,No,3,11,Net 45,4,3.7,23,76,89,Yes,Germany,Chennai,2026-09-24,51,No,Lower compliance score.
+Q00152,RFQ4194,NetApp,Networking,Aruba Switch,79,431945,USD,15,12,2332,No,No,3,11,Net 60,4,4.3,8,76,68,Yes,India,Chennai,2026-09-26,42,No,Commercial risk requires review.
+Q00153,RFQ7049,IBM,Laptops,ThinkPad T16,13,79961,INR,12,5,19093,No,Yes,1,7,100% Advance,24,3.3,24,92,60,No,Japan,Bengaluru,2026-08-25,65,No,Lower compliance score.
+Q00154,RFQ2482,Dell Technologies,Networking,FortiGate Firewall,85,373031,USD,15,18,43807,No,No,1,14,30% Advance + Net 30,4,4.5,19,75,78,Yes,Japan,Noida,2026-07-30,68,No,Competitive but not the best overall value.
+Q00155,RFQ2673,HPE,Monitors,32-inch 4K,100,58231,USD,2,18,14513,Yes,No,5,33,Net 45,12,4.3,31,86,78,No,Japan,Bengaluru,2026-09-20,21,No,Competitive but not the best overall value.
+Q00156,RFQ9334,HCLTech,Cloud Services,Compute,74,655337,USD,2,5,46814,No,Yes,1,13,Net 15,24,4.9,19,92,64,No,Germany,Pune,2026-09-12,92,No,Lower compliance score.
+Q00157,RFQ3910,Oracle,Storage,AFF A250,55,206841,USD,10,12,17492,Yes,Yes,5,41,100% Advance,24,4.2,24,90,99,Yes,USA,Mumbai,2026-07-21,86,No,Competitive but not the best overall value.
+Q00158,RFQ3898,Tech Mahindra,Laptops,Latitude 7450,33,152811,INR,15,5,34836,Yes,Yes,4,14,Net 60,4,3.8,30,100,77,No,Singapore,Chennai,2026-08-21,63,No,Competitive but not the best overall value.
+Q00159,RFQ2279,HCLTech,Cloud Services,Storage,142,202685,INR,0,5,3763,No,Yes,5,26,30% Advance + Net 30,8,3.5,5,83,73,No,Japan,Chennai,2026-09-03,52,No,Competitive but not the best overall value.
+Q00160,RFQ6938,Tech Mahindra,Cloud Services,Managed Kubernetes,18,125919,USD,2,12,49277,Yes,Yes,4,19,Net 15,24,3.2,11,92,73,No,India,Mumbai,2026-08-22,62,No,Commercial risk requires review.
+Q00161,RFQ6587,HPE,Servers,ProLiant DL380,144,854799,INR,2,18,17700,Yes,Yes,3,6,Net 60,12,4.7,7,95,66,No,India,Pune,2026-07-27,72,No,Commercial risk requires review.
+Q00162,RFQ4733,Redington,Storage,AFF A250,81,1431006,USD,2,18,3953,Yes,No,3,31,30% Advance + Net 30,12,3.8,3,98,67,Yes,India,Chennai,2026-08-05,11,No,Higher delivery time.
+Q00163,RFQ1365,Oracle,Laptops,EliteBook 860,125,99493,INR,5,12,35220,No,Yes,2,10,Net 15,4,3.3,27,77,76,No,Singapore,Hyderabad,2026-09-26,5,No,Competitive but not the best overall value.
+Q00164,RFQ3304,Microsoft,Cloud Services,Managed Kubernetes,56,861054,USD,5,12,36274,Yes,No,5,14,30% Advance + Net 30,8,3.2,6,70,82,No,India,Noida,2026-08-18,18,No,Commercial risk requires review.
+Q00165,RFQ2810,Cisco,Monitors,24-inch IPS,126,54156,USD,0,12,25603,No,No,3,42,100% Advance,24,3.6,8,76,64,Yes,USA,Bengaluru,2026-07-22,80,No,Competitive but not the best overall value.
+Q00166,RFQ6681,AWS,Monitors,24-inch IPS,101,34344,INR,15,12,48468,Yes,No,5,21,Net 30,12,3.3,28,88,86,Yes,Germany,Bengaluru,2026-07-20,45,No,Commercial risk requires review.
+Q00167,RFQ3560,Cisco,Cloud Services,Compute,7,427070,INR,2,12,32694,Yes,Yes,3,4,Net 45,8,4.3,28,89,68,Yes,USA,Bengaluru,2026-08-19,16,No,Commercial risk requires review.
+Q00168,RFQ1594,Lenovo Enterprise,Cloud Services,Managed Kubernetes,10,574392,INR,2,12,7656,No,No,3,15,Net 45,12,4.9,12,77,93,Yes,Singapore,Pune,2026-08-07,68,No,Lower compliance score.
+Q00169,RFQ1325,AWS,Monitors,32-inch 4K,58,27808,USD,15,18,8278,Yes,No,3,14,Net 15,4,4.6,28,81,64,No,USA,Mumbai,2026-08-31,64,No,Commercial risk requires review.
+Q00170,RFQ4987,Google Cloud,Software Licenses,VMware,34,244192,USD,10,12,10146,No,No,3,12,Net 45,12,3.7,28,94,100,Yes,India,Bengaluru,2026-08-20,45,No,Lower compliance score.
+Q00171,RFQ4549,Redington,Networking,Catalyst Switch,46,610372,INR,15,18,17833,No,No,3,27,100% Advance,24,4.6,15,100,89,No,India,Pune,2026-07-24,85,No,Higher delivery time.
+Q00172,RFQ4500,Tech Mahindra,Software Licenses,Windows Server,40,184131,USD,10,5,40967,No,No,3,32,Net 15,24,4.1,32,100,91,No,Germany,Chennai,2026-09-15,18,No,Commercial risk requires review.
+Q00173,RFQ7572,Google Cloud,Servers,ProLiant DL380,124,692309,USD,10,5,24664,Yes,No,5,43,Net 15,24,3.4,3,71,62,Yes,USA,Pune,2026-09-23,44,No,Higher delivery time.
+Q00174,RFQ8091,IBM,Software Licenses,Microsoft 365,44,131549,USD,12,12,16563,No,Yes,3,34,30% Advance + Net 30,8,4.5,12,84,84,No,Singapore,Mumbai,2026-09-10,29,No,Competitive but not the best overall value.
+Q00175,RFQ8841,Oracle,Software Licenses,VMware,63,164818,INR,7,12,36591,Yes,No,5,5,Net 30,4,3.7,5,89,93,Yes,Japan,Bengaluru,2026-08-09,91,No,Commercial risk requires review.
+Q00176,RFQ4157,HPE,Cloud Services,Storage,45,141765,USD,10,12,24879,No,Yes,4,40,Net 60,12,3.9,29,85,65,No,Singapore,Chennai,2026-07-26,9,No,Competitive but not the best overall value.
+Q00177,RFQ3128,Cisco,Networking,FortiGate Firewall,120,68788,USD,10,5,48258,Yes,Yes,1,31,Net 30,24,3.8,28,72,70,Yes,India,Bengaluru,2026-08-27,9,No,Higher delivery time.
+Q00178,RFQ7056,IBM,Servers,PowerEdge R760,38,787723,USD,0,12,49441,No,No,4,10,Net 15,8,4.2,10,78,89,Yes,Germany,Chennai,2026-09-05,29,No,Competitive but not the best overall value.
+Q00179,RFQ9495,Infosys,Networking,FortiGate Firewall,78,66346,INR,7,18,30773,Yes,Yes,2,13,Net 45,24,4.9,16,93,77,No,Germany,Chennai,2026-08-20,50,No,Commercial risk requires review.
+Q00180,RFQ4255,Pure Storage,Cloud Services,Managed Kubernetes,133,590248,USD,2,5,15643,Yes,Yes,3,45,Net 60,8,4.5,35,88,82,Yes,USA,Bengaluru,2026-07-21,74,No,Higher delivery time.
+Q00181,RFQ1778,Ingram Micro,Monitors,32-inch 4K,121,19066,USD,7,12,21591,Yes,Yes,5,20,Net 15,24,4.2,23,89,91,No,USA,Mumbai,2026-07-29,83,No,Commercial risk requires review.
+Q00182,RFQ3777,Infosys,Servers,PowerEdge R760,93,886797,USD,15,18,4335,Yes,No,4,20,30% Advance + Net 30,4,4.9,24,84,88,No,India,Chennai,2026-09-05,61,No,Higher delivery time.
+Q00183,RFQ2320,Ingram Micro,Software Licenses,Microsoft 365,122,189176,USD,10,18,30588,Yes,Yes,2,20,Net 45,4,3.5,35,83,96,No,Singapore,Chennai,2026-09-28,47,No,Commercial risk requires review.
+Q00184,RFQ6722,HPE,Software Licenses,Windows Server,15,38162,USD,10,5,36181,No,Yes,3,43,Net 45,12,3.6,25,99,87,No,USA,Bengaluru,2026-08-03,48,No,Higher delivery time.
+Q00185,RFQ4807,Cisco,Laptops,EliteBook 860,25,175844,INR,12,5,15445,Yes,Yes,1,26,Net 60,24,4.8,19,82,62,No,USA,Chennai,2026-08-24,8,No,Commercial risk requires review.
+Q00186,RFQ3851,Oracle,Software Licenses,VMware,30,98764,USD,12,12,695,No,No,1,42,Net 15,8,4.6,3,97,95,No,Japan,Mumbai,2026-08-01,44,No,Higher delivery time.
+Q00187,RFQ9698,Pure Storage,Laptops,ThinkPad T16,15,122984,INR,2,5,18306,No,No,4,9,Net 15,12,4.1,33,85,98,Yes,India,Hyderabad,2026-08-12,15,No,Higher delivery time.
+Q00188,RFQ5486,Pure Storage,Storage,AFF A250,42,460630,INR,10,12,3411,No,No,4,24,Net 30,4,4.1,24,74,61,Yes,Japan,Mumbai,2026-08-04,44,No,Higher delivery time.
+Q00189,RFQ4961,HCLTech,Software Licenses,Microsoft 365,75,155949,INR,10,5,30007,No,No,4,12,Net 15,8,3.7,23,79,64,No,Japan,Hyderabad,2026-08-09,24,No,Lower compliance score.
+Q00190,RFQ1410,Wipro,Software Licenses,VMware,51,139280,INR,2,12,42599,No,No,4,18,Net 15,12,3.6,3,81,66,No,India,Chennai,2026-09-06,55,No,Lower compliance score.
+Q00191,RFQ7532,Oracle,Cloud Services,Managed Kubernetes,13,548662,USD,7,5,25484,Yes,Yes,3,28,Net 60,4,5,15,89,66,Yes,Germany,Pune,2026-08-02,91,No,Lower compliance score.
+Q00192,RFQ1351,Infosys,Software Licenses,VMware,50,32444,USD,2,5,36748,No,No,1,13,Net 60,24,3.7,33,84,69,Yes,Singapore,Mumbai,2026-08-24,12,No,Commercial risk requires review.
+Q00193,RFQ4070,Acer Business,Software Licenses,VMware,117,44901,USD,7,18,32126,No,Yes,2,27,Net 45,4,4.1,28,89,80,Yes,Japan,Pune,2026-09-11,71,No,Competitive but not the best overall value.
+Q00194,RFQ7648,NetApp,Cloud Services,Compute,18,553654,INR,7,5,13589,Yes,Yes,2,39,100% Advance,12,3.2,14,79,89,No,Germany,Hyderabad,2026-07-29,28,No,Lower compliance score.
+Q00195,RFQ7258,ASUS Commercial,Networking,FortiGate Firewall,142,262770,USD,0,18,22708,No,Yes,1,33,Net 30,24,3.4,33,89,84,No,India,Bengaluru,2026-08-04,82,No,Higher delivery time.
+Q00196,RFQ9304,ASUS Commercial,Cloud Services,Managed Kubernetes,5,333895,USD,0,12,47565,No,Yes,3,5,Net 30,24,4.7,22,100,74,Yes,India,Mumbai,2026-09-28,83,No,Competitive but not the best overall value.
+Q00197,RFQ1923,Acer Business,Monitors,27-inch QHD,76,38081,USD,5,12,44240,No,No,1,22,Net 60,4,4.1,34,100,79,Yes,Japan,Hyderabad,2026-08-14,51,No,Competitive but not the best overall value.
+Q00198,RFQ7854,Pure Storage,Cloud Services,Managed Kubernetes,74,264050,USD,15,5,15730,No,Yes,4,43,Net 15,8,4.7,35,94,83,Yes,USA,Pune,2026-08-27,83,No,Competitive but not the best overall value.
+Q00199,RFQ2617,HP Enterprise,Cloud Services,Compute,10,587470,INR,10,18,37155,Yes,No,3,43,Net 15,4,3.4,20,99,98,No,India,Pune,2026-08-22,88,No,Commercial risk requires review.
+Q00200,RFQ1014,NetApp,Cloud Services,Storage,34,232632,INR,2,18,25584,No,No,1,25,Net 45,8,4.9,3,71,93,No,India,Chennai,2026-09-22,27,No,Higher delivery time.
+Q00201,RFQ1075,Cisco,Storage,AFF A250,124,950989,INR,2,12,32147,No,Yes,2,3,100% Advance,8,4.5,18,97,72,Yes,Germany,Hyderabad,2026-08-17,92,No,Commercial risk requires review.
+Q00202,RFQ1423,HP Enterprise,Laptops,EliteBook 860,30,137887,INR,0,12,36628,Yes,No,3,38,Net 60,12,4.6,4,94,68,Yes,USA,Chennai,2026-07-26,40,No,Lower compliance score.
+Q00203,RFQ3245,Infosys,Software Licenses,Windows Server,146,138128,USD,10,18,49660,No,Yes,5,25,Net 60,8,3.3,18,84,92,No,Germany,Pune,2026-08-17,37,No,Lower compliance score.
+Q00204,RFQ7552,Infosys,Storage,FlashArray,130,367279,INR,12,18,36614,Yes,No,5,22,100% Advance,24,4.9,26,86,95,No,Germany,Pune,2026-08-24,93,No,Lower compliance score.
+Q00205,RFQ8913,IBM,Monitors,27-inch QHD,37,64999,INR,15,12,574,Yes,No,1,12,30% Advance + Net 30,8,4.7,30,73,98,No,USA,Pune,2026-07-16,19,No,Lower compliance score.
+Q00206,RFQ9150,Redington,Servers,PowerEdge R760,47,310276,USD,15,12,23530,Yes,No,1,33,100% Advance,12,4.2,12,97,91,Yes,Singapore,Pune,2026-09-16,87,No,Lower compliance score.
+Q00207,RFQ4824,Google Cloud,Cloud Services,Compute,41,749264,USD,10,18,48569,Yes,Yes,1,11,Net 60,12,4.6,34,98,90,Yes,Japan,Pune,2026-07-24,46,No,Lower compliance score.
+Q00208,RFQ6900,Pure Storage,Software Licenses,VMware,78,228802,INR,0,12,32103,No,No,3,33,100% Advance,4,3.7,6,70,66,Yes,Singapore,Bengaluru,2026-09-09,48,No,Competitive but not the best overall value.
+Q00209,RFQ8885,Oracle,Cloud Services,Storage,122,755656,INR,12,12,945,No,No,4,4,100% Advance,12,3.2,7,96,87,Yes,Germany,Noida,2026-08-04,32,No,Higher delivery time.
+Q00210,RFQ4025,IBM,Servers,ThinkSystem SR650,36,1056827,INR,10,12,13126,No,No,5,44,Net 60,24,4.1,25,81,66,Yes,Japan,Mumbai,2026-08-08,80,No,Lower compliance score.
+Q00211,RFQ3305,AWS,Servers,ThinkSystem SR650,150,196000,USD,10,12,1437,No,No,5,14,30% Advance + Net 30,8,4.2,23,71,85,No,USA,Chennai,2026-08-14,59,No,Commercial risk requires review.
+Q00212,RFQ2363,Redington,Cloud Services,Managed Kubernetes,48,781749,USD,2,5,40609,Yes,Yes,2,19,Net 15,4,4.9,11,76,69,Yes,USA,Hyderabad,2026-08-02,36,No,Higher delivery time.
+Q00213,RFQ4227,Infosys,Storage,PowerStore,56,994771,INR,15,18,27693,No,Yes,3,39,30% Advance + Net 30,8,3.4,24,71,100,No,Singapore,Pune,2026-08-07,63,No,Lower compliance score.
+Q00214,RFQ2358,Redington,Laptops,EliteBook 860,105,112212,INR,0,18,37318,Yes,No,4,28,Net 60,12,4.1,18,99,61,Yes,Singapore,Hyderabad,2026-08-12,25,No,Higher delivery time.
+Q00215,RFQ6501,Dell Technologies,Networking,FortiGate Firewall,24,436379,USD,2,18,22092,No,Yes,3,6,Net 45,4,3.4,13,78,76,Yes,Japan,Pune,2026-09-16,95,No,Higher delivery time.
+Q00216,RFQ2916,AWS,Cloud Services,Compute,17,68525,USD,12,18,31427,No,No,4,42,30% Advance + Net 30,24,4.2,26,77,98,No,USA,Noida,2026-09-27,48,No,Lower compliance score.
+Q00217,RFQ5795,Tech Mahindra,Software Licenses,Windows Server,92,46064,USD,5,18,41136,No,Yes,3,32,Net 60,24,4.4,4,87,66,Yes,India,Chennai,2026-08-14,35,No,Commercial risk requires review.
+Q00218,RFQ1232,IBM,Storage,PowerStore,133,612626,INR,12,18,13519,No,No,4,29,Net 30,4,4,33,86,78,No,Germany,Noida,2026-09-02,13,No,Higher delivery time.
+Q00219,RFQ5450,ASUS Commercial,Servers,PowerEdge R760,16,240730,USD,0,12,45785,Yes,No,4,4,30% Advance + Net 30,12,4.1,33,77,100,Yes,Japan,Mumbai,2026-08-31,9,No,Commercial risk requires review.
+Q00220,RFQ8356,Oracle,Networking,Catalyst Switch,49,509564,USD,10,12,22002,Yes,Yes,1,22,Net 45,8,4.2,3,86,79,Yes,India,Pune,2026-09-16,72,No,Lower compliance score.
+Q00221,RFQ9129,Infosys,Monitors,32-inch 4K,38,21996,USD,10,18,38550,No,Yes,4,39,100% Advance,24,4.6,24,92,65,Yes,India,Hyderabad,2026-09-09,47,No,Higher delivery time.
+Q00222,RFQ1456,Ingram Micro,Laptops,Latitude 7450,9,135919,INR,7,18,32699,No,Yes,1,41,30% Advance + Net 30,8,4.7,12,84,82,No,Singapore,Bengaluru,2026-08-15,12,No,Commercial risk requires review.
+Q00223,RFQ1523,IBM,Servers,ProLiant DL380,87,245732,USD,15,5,35074,No,No,4,21,30% Advance + Net 30,24,4.9,33,89,93,No,Japan,Mumbai,2026-07-16,30,Yes,Strong commercial terms with low procurement risk.
+Q00224,RFQ2844,Microsoft,Servers,ProLiant DL380,40,485027,USD,10,5,35797,No,No,3,10,Net 15,4,3.6,4,76,86,No,Germany,Bengaluru,2026-08-16,76,No,Higher delivery time.
+Q00225,RFQ6113,Google Cloud,Servers,ProLiant DL380,144,720212,INR,12,12,8314,No,No,5,18,Net 30,8,4.9,34,81,94,No,Japan,Mumbai,2026-07-25,24,No,Lower compliance score.
+Q00226,RFQ6150,HP Enterprise,Storage,PowerStore,11,454313,INR,12,12,7837,No,Yes,1,9,100% Advance,24,3.7,17,71,69,No,India,Chennai,2026-08-02,10,No,Lower compliance score.
+Q00227,RFQ4784,Ingram Micro,Networking,Aruba Switch,81,424224,USD,15,18,8673,Yes,Yes,2,23,30% Advance + Net 30,8,4.3,10,81,76,Yes,Japan,Hyderabad,2026-08-03,72,No,Commercial risk requires review.
+Q00228,RFQ9584,IBM,Monitors,24-inch IPS,49,33197,INR,12,5,38578,No,Yes,4,43,100% Advance,24,4.6,28,79,60,No,USA,Hyderabad,2026-07-27,77,No,Lower compliance score.
+Q00229,RFQ1454,Wipro,Laptops,Latitude 7450,127,140317,INR,5,5,22574,Yes,Yes,5,18,Net 30,8,4.7,35,71,87,No,USA,Bengaluru,2026-09-25,32,No,Competitive but not the best overall value.
+Q00230,RFQ1186,Google Cloud,Cloud Services,Managed Kubernetes,35,204512,INR,7,12,8124,No,Yes,5,3,Net 30,12,4.8,21,90,60,Yes,Japan,Noida,2026-09-18,14,Yes,Strong commercial terms with low procurement risk.
+Q00231,RFQ4394,Microsoft,Monitors,32-inch 4K,67,25508,USD,2,5,7439,No,Yes,2,18,Net 15,4,4,18,74,88,Yes,Japan,Chennai,2026-08-23,40,No,Competitive but not the best overall value.
+Q00232,RFQ5809,Infosys,Servers,ProLiant DL380,118,978808,INR,5,12,35020,No,No,5,20,Net 60,8,4.6,20,97,60,Yes,Germany,Hyderabad,2026-07-30,60,No,Higher delivery time.
+Q00233,RFQ2230,Wipro,Laptops,Latitude 7450,145,177456,INR,0,18,36633,No,No,2,33,100% Advance,8,4.5,3,75,61,No,Singapore,Mumbai,2026-07-22,24,No,Lower compliance score.
+Q00234,RFQ5913,Oracle,Networking,Aruba Switch,58,585774,USD,2,12,39653,No,No,1,37,30% Advance + Net 30,24,4.1,32,80,70,Yes,Japan,Mumbai,2026-07-23,80,No,Lower compliance score.
+Q00235,RFQ2539,Redington,Servers,ThinkSystem SR650,149,1036068,USD,10,18,35230,No,Yes,2,39,30% Advance + Net 30,4,4.5,22,79,92,Yes,Japan,Hyderabad,2026-07-23,76,No,Lower compliance score.
+Q00236,RFQ8121,AWS,Cloud Services,Storage,107,67823,USD,5,12,44216,Yes,No,3,17,Net 30,24,3.4,7,99,60,No,India,Chennai,2026-09-26,7,No,Commercial risk requires review.
+Q00237,RFQ7976,Infosys,Servers,ThinkSystem SR650,102,403615,USD,12,18,2541,No,Yes,1,3,Net 60,12,3.9,6,92,60,No,Germany,Chennai,2026-08-23,65,No,Competitive but not the best overall value.
+Q00238,RFQ4983,Tech Mahindra,Networking,Catalyst Switch,125,398041,USD,10,18,4633,Yes,No,5,39,Net 15,12,4.6,8,78,92,Yes,Germany,Pune,2026-07-18,67,No,Commercial risk requires review.
+Q00239,RFQ9715,Google Cloud,Networking,FortiGate Firewall,91,355452,INR,5,18,49659,Yes,Yes,2,19,30% Advance + Net 30,8,4.1,29,100,93,Yes,Japan,Bengaluru,2026-08-10,20,No,Lower compliance score.
+Q00240,RFQ8257,Microsoft,Networking,Aruba Switch,55,367876,INR,15,18,18310,Yes,Yes,3,3,30% Advance + Net 30,24,4.2,11,83,74,No,Japan,Chennai,2026-08-13,56,No,Commercial risk requires review.
+Q00241,RFQ8563,Ingram Micro,Monitors,27-inch QHD,40,54267,INR,2,12,13452,No,Yes,4,10,Net 60,12,4.7,16,80,70,No,Singapore,Noida,2026-09-06,62,No,Commercial risk requires review.
+Q00242,RFQ9278,Wipro,Laptops,EliteBook 860,74,126916,USD,0,5,17011,Yes,Yes,3,3,30% Advance + Net 30,4,4.7,11,81,69,Yes,USA,Mumbai,2026-08-31,94,No,Higher delivery time.
+Q00243,RFQ2997,Google Cloud,Cloud Services,Managed Kubernetes,148,791345,INR,10,12,6648,No,Yes,4,44,Net 60,12,4.6,13,70,76,Yes,USA,Hyderabad,2026-07-19,83,No,Lower compliance score.
+Q00244,RFQ5186,Google Cloud,Storage,AFF A250,84,1629432,INR,15,12,24311,No,No,5,23,Net 45,24,3.9,34,76,91,No,Japan,Bengaluru,2026-09-14,65,No,Higher delivery time.
+Q00245,RFQ6975,HCLTech,Servers,PowerEdge R760,114,225119,USD,15,12,45063,No,No,2,11,Net 60,12,4.7,21,90,68,Yes,India,Bengaluru,2026-07-31,61,No,Higher delivery time.
+Q00246,RFQ2409,Acer Business,Servers,PowerEdge R760,93,533889,INR,10,12,4857,Yes,Yes,1,14,100% Advance,12,4.4,30,88,100,Yes,Germany,Pune,2026-09-26,31,No,Lower compliance score.
+Q00247,RFQ6512,Microsoft,Monitors,24-inch IPS,13,19616,USD,10,12,31638,Yes,Yes,3,23,Net 15,12,3.4,23,84,80,Yes,India,Bengaluru,2026-09-10,47,No,Lower compliance score.
+Q00248,RFQ5080,Acer Business,Cloud Services,Storage,141,117380,USD,5,5,42270,No,Yes,1,37,30% Advance + Net 30,8,3.3,10,76,65,No,Singapore,Bengaluru,2026-09-02,61,No,Higher delivery time.
+Q00249,RFQ9886,Redington,Storage,PowerStore,93,1324327,INR,10,5,11747,Yes,No,1,7,30% Advance + Net 30,12,4.3,32,82,65,No,India,Mumbai,2026-07-20,88,No,Competitive but not the best overall value.
+Q00250,RFQ9904,Infosys,Storage,AFF A250,14,828829,USD,10,18,43711,Yes,Yes,2,18,Net 45,24,4.3,6,82,98,Yes,Singapore,Mumbai,2026-08-24,74,No,Lower compliance score.
+Q00251,RFQ1355,NetApp,Storage,AFF A250,150,1249444,INR,15,18,41899,No,Yes,5,8,Net 30,24,4.9,24,72,71,No,Singapore,Chennai,2026-09-16,86,No,Commercial risk requires review.
+Q00252,RFQ9729,AWS,Laptops,ThinkPad T16,20,88849,INR,5,12,28954,No,Yes,4,27,Net 45,24,3.2,32,77,65,Yes,Germany,Bengaluru,2026-09-17,83,No,Lower compliance score.
+Q00253,RFQ2813,Pure Storage,Servers,ThinkSystem SR650,37,242254,INR,12,5,8907,No,No,5,15,100% Advance,12,3.5,21,82,69,Yes,Singapore,Pune,2026-07-28,87,No,Commercial risk requires review.
+Q00254,RFQ7666,Redington,Servers,ProLiant DL380,21,279491,USD,12,18,46403,Yes,No,3,28,30% Advance + Net 30,4,4.3,5,81,96,Yes,USA,Chennai,2026-08-07,56,No,Commercial risk requires review.
+Q00255,RFQ8676,Pure Storage,Storage,FlashArray,149,1778643,USD,0,5,43881,No,No,1,3,100% Advance,8,4.4,5,79,89,Yes,India,Chennai,2026-08-09,44,No,Higher delivery time.
+Q00256,RFQ8127,Dell Technologies,Monitors,27-inch QHD,67,56447,USD,7,18,48799,No,No,4,11,Net 45,24,3.9,28,76,72,No,USA,Mumbai,2026-09-04,42,No,Lower compliance score.
+Q00257,RFQ1708,HPE,Servers,PowerEdge R760,87,932127,USD,15,12,20724,No,Yes,5,7,Net 60,4,4.5,10,94,60,No,India,Noida,2026-07-26,54,No,Commercial risk requires review.
+Q00258,RFQ2534,Lenovo Enterprise,Servers,PowerEdge R760,149,801761,INR,7,12,41219,No,No,3,35,30% Advance + Net 30,4,4.5,13,70,93,Yes,Germany,Chennai,2026-08-03,8,No,Higher delivery time.
+Q00259,RFQ4324,Cisco,Networking,Aruba Switch,97,376753,USD,0,12,6548,No,No,4,23,Net 30,4,4.5,26,91,78,No,USA,Bengaluru,2026-08-19,38,No,Competitive but not the best overall value.
+Q00260,RFQ8469,HP Enterprise,Laptops,EliteBook 860,92,148468,USD,5,12,4896,Yes,Yes,2,24,Net 30,12,4.1,6,77,65,No,Germany,Bengaluru,2026-07-20,74,No,Lower compliance score.
+Q00261,RFQ3002,Cisco,Networking,Aruba Switch,131,285593,USD,12,18,14452,No,Yes,1,38,30% Advance + Net 30,24,3.7,7,99,89,No,India,Mumbai,2026-08-16,12,No,Higher delivery time.
+Q00262,RFQ9762,Cisco,Storage,PowerStore,13,539836,USD,15,18,6746,Yes,No,3,11,Net 60,8,3.4,30,99,79,No,USA,Pune,2026-07-16,38,No,Competitive but not the best overall value.
+Q00263,RFQ5977,AWS,Laptops,ThinkPad T16,122,151310,INR,10,12,1973,No,No,1,41,30% Advance + Net 30,12,3.4,16,72,70,Yes,India,Bengaluru,2026-08-30,75,No,Commercial risk requires review.
+Q00264,RFQ4887,AWS,Monitors,24-inch IPS,135,43711,INR,7,18,42910,Yes,No,4,23,30% Advance + Net 30,8,3.7,3,80,85,Yes,Singapore,Hyderabad,2026-09-24,69,No,Competitive but not the best overall value.
+Q00265,RFQ3163,Redington,Networking,Aruba Switch,106,621023,USD,0,12,31587,No,Yes,2,29,Net 60,4,4.1,3,78,83,No,Singapore,Chennai,2026-09-28,56,No,Competitive but not the best overall value.
+Q00266,RFQ4173,HP Enterprise,Monitors,24-inch IPS,95,18051,USD,10,5,33622,No,No,4,13,Net 15,24,3.8,14,91,84,Yes,India,Bengaluru,2026-08-15,90,No,Higher delivery time.
+Q00267,RFQ2692,Redington,Laptops,EliteBook 860,47,82721,USD,12,18,12792,Yes,Yes,5,43,Net 60,12,3.7,19,70,60,No,Japan,Chennai,2026-09-13,78,No,Commercial risk requires review.
+Q00268,RFQ7733,AWS,Cloud Services,Compute,147,894523,USD,15,5,20745,Yes,Yes,1,18,100% Advance,12,4.6,33,88,77,No,India,Noida,2026-07-18,58,No,Higher delivery time.
+Q00269,RFQ3423,Ingram Micro,Storage,AFF A250,129,687740,INR,2,5,20500,No,No,3,25,Net 60,24,4.3,33,77,88,No,Singapore,Hyderabad,2026-09-04,64,No,Higher delivery time.
+Q00270,RFQ5132,Dell Technologies,Storage,FlashArray,119,1742374,USD,10,12,5807,No,No,5,5,Net 15,4,3.5,23,71,99,Yes,Japan,Chennai,2026-08-26,40,No,Higher delivery time.
+Q00271,RFQ1389,Pure Storage,Cloud Services,Managed Kubernetes,43,681490,USD,2,5,41560,No,Yes,4,23,30% Advance + Net 30,4,4.7,32,84,61,No,Singapore,Bengaluru,2026-08-19,89,No,Commercial risk requires review.
+Q00272,RFQ5395,Cisco,Storage,FlashArray,129,740630,USD,12,12,32767,Yes,Yes,1,25,Net 60,4,3.4,16,91,100,Yes,India,Bengaluru,2026-09-25,5,No,Higher delivery time.
+Q00273,RFQ2653,HCLTech,Software Licenses,VMware,109,153127,USD,0,5,25876,No,No,5,14,Net 60,4,4.8,6,85,100,No,Singapore,Chennai,2026-09-20,79,No,Higher delivery time.
+Q00274,RFQ2655,AWS,Software Licenses,Microsoft 365,97,122163,INR,5,5,46598,Yes,No,3,40,Net 45,4,4.7,16,73,82,Yes,Singapore,Pune,2026-08-09,68,No,Commercial risk requires review.
+Q00275,RFQ4434,NetApp,Monitors,32-inch 4K,12,50990,USD,7,5,11174,Yes,Yes,1,44,Net 30,24,4.7,24,76,93,No,Singapore,Chennai,2026-09-10,69,No,Competitive but not the best overall value.
+Q00276,RFQ3753,IBM,Cloud Services,Storage,100,766076,USD,15,5,38845,Yes,Yes,3,45,100% Advance,8,3.9,23,98,93,Yes,India,Mumbai,2026-08-04,30,No,Higher delivery time.
+Q00277,RFQ6646,Dell Technologies,Monitors,24-inch IPS,129,46628,INR,15,18,45775,Yes,No,3,3,100% Advance,8,3.3,5,82,91,Yes,Singapore,Hyderabad,2026-07-17,42,No,Commercial risk requires review.
+Q00278,RFQ7216,Tech Mahindra,Monitors,24-inch IPS,110,58404,USD,7,5,16104,No,Yes,1,26,Net 45,12,3.9,30,93,76,No,Japan,Pune,2026-08-15,94,No,Higher delivery time.
+Q00279,RFQ8852,HPE,Servers,ProLiant DL380,71,218525,INR,12,5,37199,Yes,Yes,3,17,Net 15,24,3.2,8,75,60,Yes,Singapore,Hyderabad,2026-09-06,86,No,Lower compliance score.
+Q00280,RFQ8832,Tech Mahindra,Laptops,EliteBook 860,133,125990,USD,2,12,41370,No,Yes,3,5,Net 60,24,3.6,9,74,71,Yes,Japan,Pune,2026-09-28,56,No,Competitive but not the best overall value.
+Q00281,RFQ4052,Google Cloud,Laptops,EliteBook 860,48,77182,USD,2,12,17024,Yes,Yes,2,36,Net 45,4,4.6,31,99,85,No,India,Chennai,2026-08-16,14,Yes,Strong commercial terms with low procurement risk.
+Q00282,RFQ5183,HPE,Cloud Services,Managed Kubernetes,145,607393,INR,12,12,23004,Yes,Yes,2,23,Net 45,4,3.3,22,88,64,No,Germany,Bengaluru,2026-09-08,77,No,Commercial risk requires review.
+Q00283,RFQ7208,Pure Storage,Networking,FortiGate Firewall,99,631667,USD,12,5,15080,No,No,2,18,30% Advance + Net 30,24,4.2,18,100,76,No,USA,Chennai,2026-08-26,74,No,Competitive but not the best overall value.
+Q00284,RFQ8940,HP Enterprise,Laptops,Latitude 7450,110,129051,USD,7,12,2182,No,Yes,3,18,Net 30,4,3.8,29,79,85,Yes,Singapore,Noida,2026-09-06,90,No,Higher delivery time.
+Q00285,RFQ3448,Redington,Software Licenses,Windows Server,134,122476,USD,15,5,45221,No,Yes,4,24,Net 30,8,4.4,25,85,100,Yes,Japan,Noida,2026-08-20,84,No,Higher delivery time.
+Q00286,RFQ4256,Microsoft,Networking,Catalyst Switch,142,168472,USD,7,18,15898,Yes,No,5,8,Net 15,24,3.7,32,91,68,Yes,Germany,Hyderabad,2026-08-17,36,No,Commercial risk requires review.
+Q00287,RFQ4504,Oracle,Networking,Catalyst Switch,44,464396,INR,0,12,26970,Yes,No,3,10,Net 15,12,4.1,34,100,81,No,Singapore,Mumbai,2026-08-23,61,No,Higher delivery time.
+Q00288,RFQ4165,Dell Technologies,Storage,AFF A250,135,1087839,INR,5,12,1136,Yes,No,1,37,Net 15,24,4.5,7,97,88,Yes,India,Pune,2026-08-12,75,No,Lower compliance score.
+Q00289,RFQ1919,Acer Business,Servers,ProLiant DL380,135,849824,USD,7,5,35394,Yes,No,5,5,Net 60,24,4.9,9,84,72,Yes,Japan,Mumbai,2026-08-08,51,No,Competitive but not the best overall value.
+Q00290,RFQ4094,HCLTech,Servers,ThinkSystem SR650,40,452838,USD,10,5,30622,No,Yes,5,17,Net 60,12,4,22,72,85,Yes,Germany,Bengaluru,2026-07-16,41,No,Commercial risk requires review.
+Q00291,RFQ3780,HP Enterprise,Servers,ThinkSystem SR650,141,1052998,INR,15,12,32812,Yes,No,5,9,30% Advance + Net 30,12,4.4,18,90,60,No,Germany,Pune,2026-07-29,20,Yes,Strong commercial terms with low procurement risk.
+Q00292,RFQ9024,NetApp,Monitors,24-inch IPS,19,25413,USD,12,18,32140,No,Yes,5,5,30% Advance + Net 30,4,4.4,25,90,98,Yes,Singapore,Chennai,2026-07-23,5,Yes,Strong commercial terms with low procurement risk.
+Q00293,RFQ1658,Dell Technologies,Monitors,32-inch 4K,108,31242,USD,15,5,9579,Yes,Yes,4,7,30% Advance + Net 30,4,4.6,9,91,99,Yes,India,Bengaluru,2026-09-12,8,Yes,Strong commercial terms with low procurement risk.
+Q00294,RFQ2025,Tech Mahindra,Software Licenses,Windows Server,46,158013,USD,15,12,17260,No,Yes,1,26,Net 15,12,4.6,28,100,81,No,USA,Noida,2026-09-02,93,No,Competitive but not the best overall value.
+Q00295,RFQ6615,Wipro,Monitors,24-inch IPS,84,36837,INR,12,5,5020,No,Yes,1,6,Net 45,4,4.2,3,92,75,Yes,Japan,Pune,2026-09-19,31,No,Competitive but not the best overall value.
+Q00296,RFQ7377,HCLTech,Servers,ProLiant DL380,31,284426,USD,15,12,5499,Yes,No,4,26,Net 60,12,3.5,14,82,71,No,Japan,Hyderabad,2026-09-18,59,No,Lower compliance score.
+Q00297,RFQ7916,Pure Storage,Software Licenses,VMware,122,159603,INR,5,18,49932,Yes,Yes,2,25,Net 45,24,4.2,33,74,100,No,USA,Mumbai,2026-09-28,85,No,Higher delivery time.
+Q00298,RFQ8500,Redington,Servers,ProLiant DL380,56,918623,INR,0,5,37817,No,Yes,1,34,Net 60,8,4.1,8,90,78,No,USA,Mumbai,2026-07-30,24,No,Commercial risk requires review.
+Q00299,RFQ1247,Google Cloud,Networking,FortiGate Firewall,16,500042,USD,10,5,966,No,No,1,17,30% Advance + Net 30,24,3.6,28,99,92,Yes,India,Pune,2026-07-15,68,No,Higher delivery time.
+Q00300,RFQ4136,IBM,Servers,ProLiant DL380,103,194254,INR,7,5,41129,Yes,No,3,34,Net 30,24,3.8,4,77,63,No,India,Pune,2026-09-26,21,No,Higher delivery time.
+Q00301,RFQ9615,HCLTech,Software Licenses,Windows Server,30,183122,INR,5,5,31793,Yes,Yes,3,34,Net 60,24,3.7,6,83,93,Yes,Singapore,Pune,2026-08-23,24,No,Lower compliance score.
+Q00302,RFQ1611,NetApp,Storage,FlashArray,84,536031,USD,10,12,4153,No,Yes,5,22,Net 45,24,4.7,23,97,90,No,Singapore,Mumbai,2026-08-28,32,Yes,Strong commercial terms with low procurement risk.
+Q00303,RFQ5664,Microsoft,Cloud Services,Managed Kubernetes,54,82264,USD,15,18,45920,Yes,Yes,1,30,Net 30,24,4.6,34,91,100,No,Germany,Noida,2026-09-01,15,Yes,Strong commercial terms with low procurement risk.
+Q00304,RFQ5833,Google Cloud,Software Licenses,VMware,119,227139,INR,5,5,42915,Yes,Yes,5,43,30% Advance + Net 30,24,4.3,16,94,80,No,USA,Chennai,2026-07-23,38,No,Higher delivery time.
+Q00305,RFQ2924,NetApp,Storage,AFF A250,53,723833,USD,2,12,29485,Yes,Yes,5,15,Net 15,4,5,17,85,70,No,Singapore,Hyderabad,2026-08-15,46,No,Higher delivery time.
+Q00306,RFQ9654,Infosys,Cloud Services,Managed Kubernetes,142,395368,INR,10,12,26346,No,No,1,39,Net 30,12,3.7,25,98,88,Yes,Germany,Mumbai,2026-08-15,51,No,Lower compliance score.
+Q00307,RFQ3859,Ingram Micro,Software Licenses,Windows Server,7,26742,INR,15,5,1350,Yes,Yes,1,24,30% Advance + Net 30,4,4.6,5,96,84,No,Singapore,Noida,2026-07-26,83,No,Lower compliance score.
+Q00308,RFQ8435,Acer Business,Monitors,32-inch 4K,70,21833,USD,12,12,11117,Yes,Yes,5,22,Net 15,24,3.3,6,80,89,Yes,Singapore,Mumbai,2026-08-14,64,No,Higher delivery time.
+Q00309,RFQ3583,Tech Mahindra,Laptops,EliteBook 860,115,115107,INR,15,12,7553,No,Yes,4,12,Net 45,12,4.1,9,78,99,Yes,Germany,Noida,2026-08-16,87,No,Competitive but not the best overall value.
+Q00310,RFQ7388,Ingram Micro,Laptops,EliteBook 860,74,162146,USD,2,12,2526,No,Yes,4,3,100% Advance,12,4.8,21,79,61,No,India,Chennai,2026-08-18,82,No,Lower compliance score.
+Q00311,RFQ5305,HPE,Servers,ThinkSystem SR650,38,927903,USD,0,18,16870,Yes,No,5,36,30% Advance + Net 30,8,4.1,9,75,75,No,Singapore,Pune,2026-09-11,52,No,Commercial risk requires review.
+Q00312,RFQ5897,Acer Business,Networking,Aruba Switch,109,607820,USD,12,5,26614,Yes,No,1,42,30% Advance + Net 30,8,4.1,16,70,99,No,India,Pune,2026-09-06,72,No,Competitive but not the best overall value.
+Q00313,RFQ6067,Ingram Micro,Laptops,Latitude 7450,109,88084,INR,5,18,43786,No,Yes,3,6,Net 15,8,4.8,20,80,98,Yes,India,Mumbai,2026-09-16,68,No,Lower compliance score.
+Q00314,RFQ7551,Google Cloud,Storage,FlashArray,66,1782550,INR,15,18,47508,No,Yes,5,23,Net 15,24,3.8,26,74,88,Yes,Germany,Bengaluru,2026-08-24,30,No,Commercial risk requires review.
+Q00315,RFQ2996,Oracle,Storage,AFF A250,136,1691550,USD,0,12,19868,Yes,No,1,4,Net 45,8,3.8,15,92,78,No,Singapore,Chennai,2026-08-04,49,No,Higher delivery time.
+Q00316,RFQ4530,ASUS Commercial,Monitors,32-inch 4K,87,60648,INR,7,5,4836,No,Yes,4,37,Net 60,24,3.8,5,100,85,No,USA,Chennai,2026-07-24,34,No,Competitive but not the best overall value.
+Q00317,RFQ7337,AWS,Networking,Aruba Switch,50,94358,INR,2,5,33927,No,No,4,33,Net 45,24,3.4,20,85,83,No,Germany,Mumbai,2026-07-25,81,No,Higher delivery time.
+Q00318,RFQ1941,HP Enterprise,Software Licenses,Microsoft 365,131,49564,INR,2,12,37260,Yes,Yes,5,28,Net 60,8,5,28,97,92,No,Japan,Hyderabad,2026-09-27,74,No,Competitive but not the best overall value.
+Q00319,RFQ4036,Microsoft,Cloud Services,Managed Kubernetes,44,861934,INR,0,12,13558,No,No,5,16,30% Advance + Net 30,24,3.4,6,97,67,No,India,Noida,2026-07-21,67,No,Higher delivery time.
+Q00320,RFQ2830,Google Cloud,Software Licenses,VMware,84,134726,USD,5,5,42091,Yes,Yes,1,35,Net 45,8,3.8,24,86,94,Yes,Japan,Chennai,2026-09-17,11,No,Commercial risk requires review.
+Q00321,RFQ4461,AWS,Software Licenses,Microsoft 365,31,45519,INR,7,12,1304,No,Yes,2,38,100% Advance,8,4.5,29,96,87,Yes,USA,Mumbai,2026-09-03,81,No,Commercial risk requires review.
+Q00322,RFQ2639,Pure Storage,Monitors,24-inch IPS,134,46968,USD,15,12,44160,Yes,No,4,43,Net 45,4,4.3,19,97,62,Yes,Japan,Bengaluru,2026-07-23,37,No,Competitive but not the best overall value.
+Q00323,RFQ9956,ASUS Commercial,Software Licenses,Windows Server,55,143772,USD,0,18,25247,No,Yes,2,24,Net 45,24,3.4,28,95,67,Yes,India,Pune,2026-08-29,95,No,Competitive but not the best overall value.
+Q00324,RFQ7212,Infosys,Laptops,Latitude 7450,141,175495,INR,15,12,17410,No,No,2,43,30% Advance + Net 30,4,4.9,16,86,65,No,Singapore,Pune,2026-08-26,30,No,Competitive but not the best overall value.
+Q00325,RFQ8617,Ingram Micro,Laptops,EliteBook 860,93,151676,USD,7,12,48873,Yes,Yes,5,35,Net 15,4,4.5,3,83,65,Yes,India,Hyderabad,2026-09-10,44,No,Competitive but not the best overall value.
+Q00326,RFQ9680,Pure Storage,Laptops,EliteBook 860,109,140692,INR,2,18,45545,Yes,Yes,3,5,Net 60,24,4,33,79,78,No,India,Noida,2026-08-10,60,No,Commercial risk requires review.
+Q00327,RFQ3191,Microsoft,Storage,PowerStore,18,1284382,INR,15,12,5899,No,No,3,36,100% Advance,12,3.3,22,87,62,Yes,USA,Bengaluru,2026-08-14,20,No,Commercial risk requires review.
+Q00328,RFQ3804,Wipro,Monitors,32-inch 4K,35,54759,INR,0,12,22603,No,No,1,33,Net 30,24,3.8,8,90,83,No,Singapore,Mumbai,2026-08-02,5,No,Higher delivery time.
+Q00329,RFQ2307,AWS,Servers,ThinkSystem SR650,104,853732,INR,12,12,39192,Yes,Yes,2,24,Net 60,12,3.8,35,84,88,No,Singapore,Pune,2026-08-12,48,No,Commercial risk requires review.
+Q00330,RFQ1880,Google Cloud,Storage,FlashArray,86,1731378,USD,7,5,7549,Yes,No,5,9,100% Advance,8,4.4,22,98,94,No,India,Hyderabad,2026-08-12,17,Yes,Strong commercial terms with low procurement risk.
+Q00331,RFQ9958,Dell Technologies,Software Licenses,Windows Server,103,227834,INR,7,18,10792,No,Yes,1,34,Net 60,24,4.3,4,71,69,No,Japan,Bengaluru,2026-09-17,26,No,Lower compliance score.
+Q00332,RFQ9745,HCLTech,Laptops,EliteBook 860,61,112363,USD,12,5,37993,Yes,Yes,4,35,Net 45,4,3.5,5,84,78,Yes,India,Hyderabad,2026-09-02,95,No,Commercial risk requires review.
+Q00333,RFQ1472,Ingram Micro,Cloud Services,Managed Kubernetes,72,646834,USD,0,18,18183,No,Yes,2,10,30% Advance + Net 30,4,3.2,15,92,66,Yes,India,Pune,2026-09-15,26,No,Commercial risk requires review.
+Q00334,RFQ5113,Pure Storage,Laptops,EliteBook 860,74,157183,USD,15,18,5161,Yes,Yes,4,17,Net 30,4,3.9,28,72,61,No,India,Noida,2026-08-17,44,No,Competitive but not the best overall value.
+Q00335,RFQ3971,Lenovo Enterprise,Cloud Services,Storage,92,655722,INR,2,18,2784,No,No,2,26,30% Advance + Net 30,4,4.8,22,90,97,Yes,Germany,Chennai,2026-07-26,91,No,Higher delivery time.
+Q00336,RFQ9964,HCLTech,Monitors,24-inch IPS,111,24377,INR,10,18,32621,No,Yes,4,16,100% Advance,8,3.6,25,82,94,Yes,USA,Bengaluru,2026-08-02,37,No,Higher delivery time.
+Q00337,RFQ1314,NetApp,Software Licenses,Windows Server,74,127293,USD,10,18,11377,Yes,Yes,2,7,Net 45,4,4.9,12,86,79,No,USA,Noida,2026-08-24,31,No,Higher delivery time.
+Q00338,RFQ9382,Acer Business,Cloud Services,Managed Kubernetes,62,447305,INR,0,12,2669,No,No,2,7,100% Advance,24,3.7,34,74,73,Yes,Singapore,Pune,2026-08-29,86,No,Lower compliance score.
+Q00339,RFQ5438,HP Enterprise,Storage,PowerStore,101,1530691,INR,5,18,43866,Yes,Yes,1,32,30% Advance + Net 30,4,4.9,29,85,84,No,India,Chennai,2026-09-26,95,No,Commercial risk requires review.
+Q00340,RFQ6491,Lenovo Enterprise,Storage,FlashArray,27,1383115,USD,12,5,24846,Yes,Yes,1,34,Net 60,24,4.4,30,96,80,Yes,USA,Chennai,2026-09-11,63,No,Higher delivery time.
+Q00341,RFQ7220,IBM,Monitors,32-inch 4K,97,32596,USD,10,12,5794,Yes,No,5,17,Net 60,4,4.1,21,87,83,No,India,Bengaluru,2026-08-12,94,No,Competitive but not the best overall value.
+Q00342,RFQ5645,Oracle,Networking,FortiGate Firewall,104,47439,INR,5,5,32919,No,No,2,31,Net 60,4,3.7,22,93,87,Yes,India,Chennai,2026-08-15,57,No,Higher delivery time.
+Q00343,RFQ7007,Oracle,Monitors,24-inch IPS,88,42514,INR,12,5,22380,No,No,1,32,Net 60,24,4.9,3,93,95,Yes,Singapore,Noida,2026-08-30,55,No,Competitive but not the best overall value.
+Q00344,RFQ7065,Ingram Micro,Monitors,32-inch 4K,138,46834,INR,12,5,36090,No,No,2,21,Net 60,4,3.4,28,94,66,No,USA,Bengaluru,2026-09-01,95,No,Competitive but not the best overall value.
+Q00345,RFQ3107,Pure Storage,Software Licenses,Windows Server,32,116115,USD,15,12,16658,Yes,No,3,30,Net 60,4,4.7,30,77,79,No,Singapore,Noida,2026-07-17,12,No,Competitive but not the best overall value.
+Q00346,RFQ2606,Lenovo Enterprise,Software Licenses,Microsoft 365,59,66762,INR,10,5,22676,No,No,5,15,Net 45,4,3.5,34,71,90,Yes,Japan,Noida,2026-07-30,34,No,Competitive but not the best overall value.
+Q00347,RFQ7637,Infosys,Servers,PowerEdge R760,70,1047989,INR,0,5,206,Yes,No,4,14,Net 30,24,4.3,30,83,63,No,Japan,Bengaluru,2026-09-25,83,No,Lower compliance score.
+Q00348,RFQ8390,Pure Storage,Laptops,ThinkPad T16,95,114056,USD,7,18,2042,Yes,No,5,44,Net 30,8,4,31,80,65,No,USA,Bengaluru,2026-09-21,80,No,Higher delivery time.
+Q00349,RFQ9777,Wipro,Laptops,ThinkPad T16,53,154619,INR,7,5,10281,Yes,No,1,37,30% Advance + Net 30,12,4.3,3,94,61,Yes,Singapore,Chennai,2026-08-07,81,No,Commercial risk requires review.
+Q00350,RFQ7503,Lenovo Enterprise,Storage,FlashArray,22,1522300,INR,5,12,26337,Yes,Yes,2,22,Net 30,12,5,24,95,96,No,India,Chennai,2026-08-19,17,Yes,Strong commercial terms with low procurement risk.
+Q00351,RFQ1388,Wipro,Monitors,27-inch QHD,119,16524,INR,10,18,17450,No,No,4,38,100% Advance,4,4.7,27,96,85,No,India,Chennai,2026-09-28,73,No,Commercial risk requires review.
+Q00352,RFQ8088,HCLTech,Monitors,27-inch QHD,122,50391,INR,5,5,27996,Yes,Yes,1,45,Net 30,24,3.9,12,73,81,Yes,India,Pune,2026-09-10,66,No,Lower compliance score.
+Q00353,RFQ4196,Ingram Micro,Software Licenses,Microsoft 365,85,106237,USD,0,18,17656,No,No,2,27,Net 30,4,4.3,23,91,66,No,Singapore,Chennai,2026-09-26,85,No,Higher delivery time.
+Q00354,RFQ6175,Wipro,Monitors,27-inch QHD,82,35303,USD,5,12,32028,Yes,Yes,2,5,Net 45,24,3.4,10,99,92,No,Singapore,Chennai,2026-07-23,23,No,Competitive but not the best overall value.
+Q00355,RFQ6245,HCLTech,Software Licenses,Windows Server,106,202626,USD,15,5,48625,No,Yes,2,39,100% Advance,12,3.3,22,100,77,Yes,Germany,Mumbai,2026-08-26,65,No,Higher delivery time.
+Q00356,RFQ1757,NetApp,Monitors,24-inch IPS,143,23400,INR,10,18,33927,No,Yes,3,27,Net 60,8,4.2,27,70,74,No,USA,Noida,2026-08-14,11,No,Commercial risk requires review.
+Q00357,RFQ8199,Oracle,Laptops,EliteBook 860,99,154288,INR,7,5,15441,No,Yes,5,33,30% Advance + Net 30,24,3.4,30,84,70,No,Japan,Hyderabad,2026-08-20,37,No,Higher delivery time.
+Q00358,RFQ3901,HPE,Servers,PowerEdge R760,135,1039757,INR,7,12,6323,Yes,Yes,1,27,Net 30,8,4.6,9,89,97,No,Japan,Pune,2026-09-03,59,No,Commercial risk requires review.
+Q00359,RFQ8382,HPE,Cloud Services,Managed Kubernetes,69,630465,INR,0,18,42562,No,Yes,5,29,Net 60,12,3.9,33,88,69,No,Germany,Bengaluru,2026-08-14,77,No,Competitive but not the best overall value.
+Q00360,RFQ2222,Wipro,Servers,PowerEdge R760,145,929785,USD,0,5,43944,Yes,No,1,44,100% Advance,12,3.6,9,96,63,Yes,Germany,Chennai,2026-08-27,43,No,Commercial risk requires review.
+Q00361,RFQ6342,Google Cloud,Servers,PowerEdge R760,115,941302,INR,0,18,41230,No,No,1,16,Net 45,4,4.7,24,73,60,Yes,Japan,Chennai,2026-09-07,92,No,Higher delivery time.
+Q00362,RFQ3514,Dell Technologies,Monitors,32-inch 4K,92,33981,INR,15,12,15342,Yes,Yes,2,31,100% Advance,24,3.4,25,87,80,Yes,India,Chennai,2026-08-28,36,No,Commercial risk requires review.
+Q00363,RFQ6964,Redington,Software Licenses,Windows Server,6,209224,USD,10,18,9359,Yes,No,4,21,100% Advance,4,4.7,30,78,77,Yes,India,Mumbai,2026-08-21,71,No,Lower compliance score.
+Q00364,RFQ8998,Oracle,Laptops,ThinkPad T16,83,117468,USD,2,12,28962,Yes,No,1,20,30% Advance + Net 30,4,4.3,22,84,68,No,USA,Pune,2026-08-29,41,No,Higher delivery time.
+Q00365,RFQ1219,Wipro,Software Licenses,Windows Server,91,140833,USD,0,12,28215,Yes,No,5,31,Net 15,24,3.6,7,88,61,No,India,Mumbai,2026-09-28,31,No,Lower compliance score.
+Q00366,RFQ2764,NetApp,Servers,PowerEdge R760,52,695175,USD,12,5,11605,Yes,No,1,23,Net 45,4,4,5,80,89,No,Singapore,Bengaluru,2026-08-14,86,No,Higher delivery time.
+Q00367,RFQ3447,AWS,Monitors,27-inch QHD,57,60550,INR,0,12,38503,Yes,No,2,33,Net 30,24,4.1,8,90,66,Yes,USA,Chennai,2026-08-07,78,No,Commercial risk requires review.
+Q00368,RFQ2304,Lenovo Enterprise,Monitors,27-inch QHD,20,31937,USD,10,12,14433,No,No,3,7,Net 45,12,5,6,81,68,No,Singapore,Chennai,2026-07-18,84,No,Higher delivery time.
+Q00369,RFQ3163,Wipro,Monitors,32-inch 4K,7,50715,INR,12,12,7795,No,Yes,5,11,30% Advance + Net 30,12,4.1,34,82,82,No,Germany,Hyderabad,2026-09-10,29,No,Competitive but not the best overall value.
+Q00370,RFQ1041,Dell Technologies,Cloud Services,Compute,53,475862,USD,10,12,14496,No,No,2,3,Net 45,24,3.3,8,81,72,Yes,Japan,Hyderabad,2026-07-29,28,No,Competitive but not the best overall value.
+Q00371,RFQ6908,Infosys,Storage,PowerStore,116,256346,USD,15,12,2058,Yes,No,3,27,Net 15,4,3.5,6,89,92,Yes,Germany,Mumbai,2026-07-17,71,No,Lower compliance score.
+Q00372,RFQ6256,Redington,Monitors,27-inch QHD,74,16133,INR,2,5,2011,No,Yes,2,26,Net 60,12,4,11,76,99,No,USA,Mumbai,2026-08-04,62,No,Commercial risk requires review.
+Q00373,RFQ2788,Microsoft,Monitors,27-inch QHD,138,62989,USD,7,12,43359,Yes,No,3,39,Net 45,24,4,18,82,79,No,India,Mumbai,2026-09-05,6,No,Competitive but not the best overall value.
+Q00374,RFQ2174,Cisco,Software Licenses,VMware,63,187496,USD,0,5,16204,No,No,2,32,30% Advance + Net 30,8,4.2,22,88,87,Yes,USA,Hyderabad,2026-09-02,17,No,Commercial risk requires review.
+Q00375,RFQ4567,Wipro,Monitors,27-inch QHD,100,59781,USD,15,12,10611,No,No,3,28,Net 15,4,3.3,24,70,89,Yes,USA,Hyderabad,2026-09-26,21,No,Commercial risk requires review.
+Q00376,RFQ1884,Tech Mahindra,Software Licenses,Microsoft 365,21,196382,INR,15,12,1685,Yes,Yes,4,7,Net 45,24,4.3,10,98,75,Yes,USA,Chennai,2026-08-10,8,No,Competitive but not the best overall value.
+Q00377,RFQ3138,Infosys,Storage,PowerStore,10,630694,USD,15,5,28822,Yes,No,2,7,Net 45,12,4.2,7,80,85,Yes,USA,Hyderabad,2026-07-31,84,No,Higher delivery time.
+Q00378,RFQ3054,Dell Technologies,Networking,FortiGate Firewall,113,284655,INR,5,18,35024,No,No,3,24,30% Advance + Net 30,12,4.8,12,86,100,No,India,Pune,2026-08-13,7,No,Commercial risk requires review.
+Q00379,RFQ3771,Lenovo Enterprise,Laptops,Latitude 7450,142,77976,INR,0,5,38788,No,Yes,1,3,Net 30,4,3.6,22,71,89,Yes,Japan,Pune,2026-09-15,37,No,Commercial risk requires review.
+Q00380,RFQ7292,HP Enterprise,Storage,AFF A250,33,805502,USD,15,18,9456,No,Yes,1,17,100% Advance,8,4.3,33,77,86,Yes,Germany,Hyderabad,2026-08-07,36,No,Commercial risk requires review.
+Q00381,RFQ6517,HCLTech,Cloud Services,Compute,96,714505,INR,7,5,18763,Yes,Yes,2,24,Net 15,8,4.8,19,86,61,Yes,Japan,Chennai,2026-07-24,14,No,Commercial risk requires review.
+Q00382,RFQ2365,IBM,Software Licenses,VMware,81,176378,INR,12,18,35810,No,No,1,36,Net 60,12,3.8,20,84,83,Yes,India,Bengaluru,2026-09-21,76,No,Higher delivery time.
+Q00383,RFQ5770,Wipro,Laptops,EliteBook 860,6,175870,INR,12,12,41966,Yes,Yes,2,21,30% Advance + Net 30,12,3.9,24,73,91,Yes,USA,Chennai,2026-07-30,80,No,Higher delivery time.
+Q00384,RFQ8894,Dell Technologies,Cloud Services,Compute,122,209577,INR,2,12,39364,No,No,5,12,Net 15,24,4.8,13,99,92,No,Japan,Pune,2026-08-14,47,No,Commercial risk requires review.
+Q00385,RFQ4604,AWS,Storage,PowerStore,108,1123254,INR,2,5,15976,No,No,4,39,Net 30,24,4.2,21,97,64,Yes,India,Pune,2026-07-23,84,No,Lower compliance score.
+Q00386,RFQ9394,NetApp,Laptops,Latitude 7450,143,163648,INR,5,5,13201,Yes,No,1,33,Net 45,24,3.2,18,86,90,No,Singapore,Noida,2026-08-13,33,No,Higher delivery time.
+Q00387,RFQ7289,HCLTech,Software Licenses,VMware,149,195005,USD,12,18,13856,Yes,No,1,9,Net 45,4,3.5,31,84,70,No,India,Hyderabad,2026-08-31,20,No,Lower compliance score.
+Q00388,RFQ1376,Acer Business,Networking,FortiGate Firewall,11,179799,USD,7,12,34823,Yes,No,3,32,100% Advance,4,4,11,96,74,Yes,USA,Noida,2026-09-17,20,No,Lower compliance score.
+Q00389,RFQ3109,Acer Business,Networking,FortiGate Firewall,35,130725,INR,0,18,31486,Yes,Yes,4,41,Net 30,24,4.8,6,96,75,No,Germany,Bengaluru,2026-08-25,74,No,Commercial risk requires review.
+Q00390,RFQ6208,AWS,Laptops,ThinkPad T16,45,108451,INR,7,18,10592,No,No,2,4,Net 15,12,3.6,25,86,84,No,Singapore,Chennai,2026-08-12,67,No,Higher delivery time.
+Q00391,RFQ2129,HPE,Networking,Aruba Switch,25,163505,USD,15,12,21475,Yes,No,2,44,Net 45,8,4.7,24,90,94,No,India,Noida,2026-09-20,49,No,Higher delivery time.
+Q00392,RFQ7937,Acer Business,Laptops,ThinkPad T16,28,69156,USD,10,5,8190,No,No,4,38,Net 60,8,5,16,95,85,No,USA,Pune,2026-07-27,49,No,Competitive but not the best overall value.
+Q00393,RFQ1550,Ingram Micro,Networking,Catalyst Switch,112,316970,INR,0,12,30576,No,Yes,1,34,30% Advance + Net 30,24,3.9,11,82,60,Yes,Japan,Mumbai,2026-09-16,40,No,Commercial risk requires review.
+Q00394,RFQ2719,Ingram Micro,Storage,FlashArray,69,1035148,INR,0,5,26045,No,No,5,12,Net 15,8,4.6,6,73,68,No,USA,Bengaluru,2026-08-16,55,No,Competitive but not the best overall value.
+Q00395,RFQ4770,HCLTech,Servers,PowerEdge R760,33,1174971,USD,7,12,19824,No,No,3,19,30% Advance + Net 30,12,4.4,17,80,62,Yes,Japan,Bengaluru,2026-08-06,72,No,Higher delivery time.
+Q00396,RFQ9577,Infosys,Cloud Services,Compute,14,890987,USD,12,5,17375,No,Yes,4,24,100% Advance,8,4.8,13,88,87,Yes,Singapore,Pune,2026-08-24,64,No,Commercial risk requires review.
+Q00397,RFQ6499,Cisco,Storage,AFF A250,92,1254087,INR,15,5,7617,No,No,1,44,30% Advance + Net 30,24,4.6,19,82,74,No,USA,Pune,2026-09-16,31,No,Competitive but not the best overall value.
+Q00398,RFQ3154,Wipro,Software Licenses,Microsoft 365,100,218862,USD,10,18,18096,Yes,Yes,4,38,100% Advance,12,3.2,33,70,72,No,Germany,Hyderabad,2026-09-13,55,No,Commercial risk requires review.
+Q00399,RFQ4190,Wipro,Software Licenses,Windows Server,115,36051,INR,7,18,23570,No,Yes,1,11,Net 15,24,3.6,8,78,74,No,Germany,Hyderabad,2026-07-28,62,No,Lower compliance score.
+Q00400,RFQ4757,ASUS Commercial,Storage,FlashArray,39,1359642,USD,15,5,46910,Yes,No,3,36,Net 30,24,4.7,9,99,89,Yes,Japan,Noida,2026-08-31,46,No,Commercial risk requires review.
+Q00401,RFQ1892,Redington,Software Licenses,Windows Server,60,19432,INR,10,5,25669,Yes,Yes,3,29,Net 15,4,4.1,17,97,95,Yes,Germany,Noida,2026-07-24,62,No,Competitive but not the best overall value.
+Q00402,RFQ4957,HP Enterprise,Networking,Catalyst Switch,141,486071,INR,0,12,539,No,Yes,3,14,Net 45,8,4.9,9,88,90,Yes,Singapore,Pune,2026-09-19,64,No,Higher delivery time.
+Q00403,RFQ6014,Acer Business,Networking,Aruba Switch,42,597531,INR,2,18,965,No,Yes,5,32,Net 30,24,3.6,30,91,89,Yes,India,Hyderabad,2026-07-23,38,No,Commercial risk requires review.
+Q00404,RFQ3880,Lenovo Enterprise,Servers,ProLiant DL380,127,1179855,USD,5,18,37703,No,No,2,27,30% Advance + Net 30,8,4.7,20,96,66,No,Singapore,Noida,2026-07-25,18,Yes,Strong commercial terms with low procurement risk.
+Q00405,RFQ5735,Redington,Software Licenses,VMware,103,176690,USD,12,18,45852,Yes,No,2,17,Net 60,8,4.7,19,98,86,Yes,USA,Mumbai,2026-08-09,81,No,Competitive but not the best overall value.
+Q00406,RFQ9464,Pure Storage,Cloud Services,Compute,144,609482,USD,15,12,31676,No,No,5,39,30% Advance + Net 30,4,4,18,96,97,No,Germany,Chennai,2026-09-01,52,No,Higher delivery time.
+Q00407,RFQ5795,Oracle,Servers,ProLiant DL380,115,1170934,INR,7,12,11980,No,Yes,2,11,100% Advance,4,3.4,26,84,78,No,Singapore,Chennai,2026-07-25,73,No,Competitive but not the best overall value.
+Q00408,RFQ5734,ASUS Commercial,Software Licenses,Windows Server,18,33662,INR,7,12,18383,No,Yes,3,9,30% Advance + Net 30,8,4.7,17,90,87,No,Singapore,Chennai,2026-08-16,37,No,Commercial risk requires review.
+Q00409,RFQ4819,Tech Mahindra,Servers,ThinkSystem SR650,84,956455,USD,7,18,15891,Yes,Yes,2,3,Net 15,12,4.4,12,83,70,No,India,Mumbai,2026-09-04,84,No,Commercial risk requires review.
+Q00410,RFQ3182,Pure Storage,Laptops,Latitude 7450,142,101068,INR,12,12,22574,No,No,3,3,Net 15,24,3.8,34,93,77,No,India,Chennai,2026-07-28,72,No,Competitive but not the best overall value.
+Q00411,RFQ1367,Tech Mahindra,Storage,FlashArray,23,545837,USD,5,12,6138,No,No,1,16,30% Advance + Net 30,24,3.6,10,75,72,Yes,India,Bengaluru,2026-08-30,79,No,Lower compliance score.
+Q00412,RFQ7797,Tech Mahindra,Monitors,24-inch IPS,72,58627,USD,15,12,20077,No,No,3,39,100% Advance,12,4.2,24,82,77,Yes,Germany,Noida,2026-09-20,49,No,Higher delivery time.
+Q00413,RFQ3558,Oracle,Storage,AFF A250,143,304971,INR,2,5,3614,No,Yes,2,11,100% Advance,12,4.8,3,74,70,No,Germany,Noida,2026-07-28,36,No,Lower compliance score.
+Q00414,RFQ6822,Ingram Micro,Networking,Aruba Switch,23,370886,INR,2,5,24201,Yes,No,4,5,Net 60,8,3.7,8,97,71,Yes,Japan,Chennai,2026-07-26,94,No,Lower compliance score.
+Q00415,RFQ7450,HPE,Servers,PowerEdge R760,34,606050,INR,0,18,14313,Yes,No,1,32,100% Advance,8,3.5,3,90,80,Yes,USA,Chennai,2026-08-15,26,No,Competitive but not the best overall value.
+Q00416,RFQ3849,Ingram Micro,Servers,ThinkSystem SR650,23,815475,INR,0,5,18917,No,Yes,1,13,Net 60,4,3.4,13,82,77,Yes,USA,Pune,2026-08-16,66,No,Commercial risk requires review.
+Q00417,RFQ9583,HPE,Networking,Aruba Switch,8,529725,INR,2,12,42616,No,Yes,3,42,100% Advance,8,4.1,6,91,82,No,Germany,Bengaluru,2026-09-20,9,No,Lower compliance score.
+Q00418,RFQ9208,AWS,Software Licenses,Windows Server,16,23353,USD,15,18,44739,Yes,No,1,13,Net 45,24,4.1,30,70,72,Yes,India,Mumbai,2026-08-30,55,No,Commercial risk requires review.
+Q00419,RFQ2354,HPE,Networking,Aruba Switch,44,125110,INR,10,18,6434,No,Yes,5,20,Net 30,24,3.5,13,97,92,Yes,Germany,Hyderabad,2026-09-20,80,No,Commercial risk requires review.
+Q00420,RFQ7509,AWS,Servers,ThinkSystem SR650,27,553823,USD,5,12,40739,No,No,5,14,Net 45,8,3.5,5,80,88,No,Japan,Chennai,2026-09-22,46,No,Higher delivery time.
+Q00421,RFQ5967,AWS,Cloud Services,Managed Kubernetes,59,207217,USD,5,5,3990,No,Yes,5,28,30% Advance + Net 30,12,3.7,4,82,79,No,Germany,Mumbai,2026-09-21,33,No,Lower compliance score.
+Q00422,RFQ9856,HCLTech,Cloud Services,Managed Kubernetes,81,383813,USD,5,5,13417,No,No,2,31,Net 15,12,4,3,71,80,No,Germany,Bengaluru,2026-08-11,42,No,Competitive but not the best overall value.
+Q00423,RFQ8940,Acer Business,Storage,AFF A250,102,1209190,USD,7,12,32299,No,Yes,3,10,Net 15,4,3.9,18,84,95,No,Singapore,Hyderabad,2026-09-28,80,No,Lower compliance score.
+Q00424,RFQ6019,Cisco,Monitors,24-inch IPS,82,21641,INR,12,12,36743,Yes,No,2,24,Net 60,8,4.9,14,70,100,No,USA,Hyderabad,2026-07-17,61,No,Commercial risk requires review.
+Q00425,RFQ6849,Lenovo Enterprise,Storage,PowerStore,9,1001057,USD,0,12,16869,No,Yes,3,14,30% Advance + Net 30,8,4.1,33,82,62,No,Germany,Noida,2026-07-20,74,No,Competitive but not the best overall value.
+Q00426,RFQ7886,HCLTech,Laptops,Latitude 7450,145,96491,INR,15,18,12360,Yes,No,4,29,Net 15,4,4.9,12,77,63,Yes,Germany,Pune,2026-08-07,58,No,Competitive but not the best overall value.
+Q00427,RFQ1606,ASUS Commercial,Laptops,ThinkPad T16,33,152562,USD,5,5,3659,Yes,Yes,5,37,100% Advance,8,4,26,70,78,No,India,Pune,2026-07-24,74,No,Commercial risk requires review.
+Q00428,RFQ6351,Acer Business,Monitors,24-inch IPS,111,43735,INR,15,18,15380,No,Yes,2,17,Net 45,24,5,35,77,93,Yes,Japan,Pune,2026-09-15,82,No,Competitive but not the best overall value.
+Q00429,RFQ6016,ASUS Commercial,Monitors,32-inch 4K,33,64910,INR,10,18,49837,No,Yes,2,35,30% Advance + Net 30,24,3.5,24,90,95,Yes,Singapore,Bengaluru,2026-09-09,5,No,Lower compliance score.
+Q00430,RFQ3197,Acer Business,Software Licenses,VMware,147,218559,INR,5,5,34842,No,Yes,2,7,Net 45,8,4.5,23,78,70,Yes,Germany,Hyderabad,2026-09-27,41,No,Higher delivery time.
+Q00431,RFQ7869,Lenovo Enterprise,Software Licenses,Windows Server,95,224500,USD,0,18,39778,Yes,No,1,26,Net 60,8,5,25,71,63,No,Japan,Bengaluru,2026-08-04,37,No,Lower compliance score.
+Q00432,RFQ5979,Google Cloud,Storage,PowerStore,7,1653985,INR,15,5,14830,Yes,No,2,8,Net 15,24,4.3,30,93,60,No,India,Hyderabad,2026-09-04,85,No,Commercial risk requires review.
+Q00433,RFQ7806,Cisco,Storage,PowerStore,126,950297,INR,5,5,21431,No,No,5,29,Net 30,4,4.6,17,93,60,No,India,Bengaluru,2026-09-18,51,No,Lower compliance score.
+Q00434,RFQ1387,Wipro,Networking,Aruba Switch,50,411166,USD,5,5,15759,Yes,No,3,32,Net 30,4,4.4,32,85,64,No,Germany,Noida,2026-08-26,11,No,Competitive but not the best overall value.
+Q00435,RFQ7005,IBM,Software Licenses,VMware,53,79011,INR,15,5,26655,No,No,3,12,30% Advance + Net 30,8,3.9,31,97,97,No,Singapore,Chennai,2026-09-11,31,No,Higher delivery time.
+Q00436,RFQ9260,Wipro,Servers,PowerEdge R760,11,1180808,INR,15,12,38794,Yes,No,2,27,Net 45,12,4.9,21,78,94,Yes,Germany,Pune,2026-08-21,14,No,Competitive but not the best overall value.
+Q00437,RFQ9498,Google Cloud,Laptops,EliteBook 860,53,178628,USD,2,5,10466,No,Yes,3,33,Net 45,12,4.9,3,73,67,Yes,USA,Mumbai,2026-08-01,5,No,Lower compliance score.
+Q00438,RFQ3037,Tech Mahindra,Servers,ProLiant DL380,126,335399,USD,12,5,43105,Yes,Yes,2,27,Net 60,12,4.9,35,98,81,Yes,Singapore,Noida,2026-08-07,73,No,Lower compliance score.
+Q00439,RFQ6645,Google Cloud,Software Licenses,Microsoft 365,138,177033,INR,10,18,37554,No,Yes,2,19,100% Advance,12,3.3,34,81,96,Yes,Singapore,Chennai,2026-08-25,63,No,Higher delivery time.
+Q00440,RFQ5993,HPE,Cloud Services,Compute,50,52583,USD,0,5,3418,No,Yes,5,27,Net 15,4,3.8,4,83,84,Yes,Japan,Hyderabad,2026-07-15,63,No,Competitive but not the best overall value.
+Q00441,RFQ5545,Microsoft,Software Licenses,Windows Server,82,116775,INR,15,12,37123,No,No,3,38,30% Advance + Net 30,12,4.6,13,89,67,No,USA,Pune,2026-09-28,59,No,Lower compliance score.
+Q00442,RFQ4905,IBM,Cloud Services,Managed Kubernetes,16,405644,INR,7,5,13720,Yes,No,4,5,Net 45,12,3.8,7,78,90,Yes,Japan,Pune,2026-07-31,12,No,Lower compliance score.
+Q00443,RFQ9426,NetApp,Laptops,Latitude 7450,68,129639,INR,15,12,29341,No,No,5,34,Net 60,4,4,11,75,66,Yes,Singapore,Mumbai,2026-08-29,28,No,Lower compliance score.
+Q00444,RFQ8650,Google Cloud,Servers,PowerEdge R760,141,485570,USD,15,12,2452,No,Yes,2,12,30% Advance + Net 30,4,5,26,77,71,No,India,Noida,2026-08-30,82,No,Lower compliance score.
+Q00445,RFQ2495,Google Cloud,Cloud Services,Compute,67,493073,INR,2,12,17751,No,Yes,5,26,Net 30,4,4.3,34,85,91,Yes,India,Hyderabad,2026-08-30,44,No,Lower compliance score.
+Q00446,RFQ2399,Infosys,Servers,ThinkSystem SR650,122,714655,INR,0,18,768,No,Yes,5,31,100% Advance,12,4.6,3,87,97,No,India,Pune,2026-09-09,64,No,Competitive but not the best overall value.
+Q00447,RFQ8479,Pure Storage,Servers,ProLiant DL380,39,1163237,USD,2,12,13231,No,Yes,2,17,100% Advance,12,4.1,16,97,78,Yes,Singapore,Pune,2026-07-23,16,No,Commercial risk requires review.
+Q00448,RFQ3959,Tech Mahindra,Storage,FlashArray,37,512432,INR,2,5,34255,No,Yes,4,16,100% Advance,8,4.2,8,78,86,No,Singapore,Hyderabad,2026-09-02,56,No,Higher delivery time.
+Q00449,RFQ7050,NetApp,Cloud Services,Storage,127,629909,USD,12,18,15481,Yes,Yes,2,11,Net 30,12,4.3,18,75,90,No,USA,Pune,2026-09-13,12,No,Lower compliance score.
+Q00450,RFQ9826,Google Cloud,Cloud Services,Managed Kubernetes,15,161816,INR,15,5,48907,Yes,No,4,9,30% Advance + Net 30,24,3.9,25,100,82,Yes,Japan,Noida,2026-08-13,88,No,Higher delivery time.
+Q00451,RFQ9235,Microsoft,Monitors,27-inch QHD,110,21447,USD,7,12,29347,No,No,1,43,Net 60,4,4.1,11,96,66,No,India,Mumbai,2026-07-21,62,No,Commercial risk requires review.
+Q00452,RFQ2539,HPE,Cloud Services,Compute,80,502852,USD,0,18,8439,No,No,2,13,Net 30,8,4,35,70,76,No,India,Pune,2026-08-14,45,No,Competitive but not the best overall value.
+Q00453,RFQ3957,Ingram Micro,Storage,PowerStore,142,451639,INR,10,12,2891,Yes,No,1,22,Net 60,24,4.3,34,88,71,Yes,Singapore,Hyderabad,2026-08-27,36,No,Commercial risk requires review.
+Q00454,RFQ4418,Acer Business,Servers,ProLiant DL380,2,657231,INR,15,12,39806,No,No,4,23,Net 30,12,4.2,4,94,88,No,Germany,Chennai,2026-09-25,6,No,Competitive but not the best overall value.
+Q00455,RFQ7454,Lenovo Enterprise,Servers,ThinkSystem SR650,128,1026609,INR,12,5,5936,Yes,Yes,1,19,Net 45,12,4.4,17,75,87,Yes,USA,Mumbai,2026-08-10,28,No,Commercial risk requires review.
+Q00456,RFQ8502,Infosys,Storage,PowerStore,101,285535,USD,10,5,6651,Yes,Yes,3,32,100% Advance,8,3.3,23,74,66,No,India,Pune,2026-07-22,43,No,Higher delivery time.
+Q00457,RFQ1469,AWS,Storage,AFF A250,85,601333,USD,0,5,49482,Yes,Yes,2,8,Net 30,8,4.8,10,100,95,Yes,Singapore,Chennai,2026-09-03,27,Yes,Strong commercial terms with low procurement risk.
+Q00458,RFQ5995,Ingram Micro,Storage,AFF A250,3,1686414,INR,15,12,46555,Yes,No,1,9,100% Advance,24,3.7,32,81,76,No,USA,Mumbai,2026-09-02,89,No,Lower compliance score.
+Q00459,RFQ5956,Infosys,Software Licenses,Microsoft 365,14,52889,INR,2,5,26288,No,Yes,5,7,100% Advance,8,4,25,73,78,Yes,Japan,Pune,2026-08-30,30,No,Competitive but not the best overall value.
+Q00460,RFQ8055,Wipro,Monitors,27-inch QHD,145,45947,INR,12,18,40225,Yes,Yes,4,9,30% Advance + Net 30,4,3.6,31,81,80,No,Singapore,Hyderabad,2026-08-24,47,No,Higher delivery time.
+Q00461,RFQ4122,Wipro,Storage,AFF A250,55,463925,INR,5,12,24418,Yes,Yes,5,22,30% Advance + Net 30,4,3.6,12,88,75,Yes,Japan,Pune,2026-07-15,54,No,Higher delivery time.
+Q00462,RFQ8170,AWS,Cloud Services,Managed Kubernetes,84,681878,INR,7,12,9256,Yes,No,2,28,Net 60,12,4.4,32,71,88,Yes,USA,Bengaluru,2026-09-10,78,No,Lower compliance score.
+Q00463,RFQ6657,ASUS Commercial,Monitors,27-inch QHD,38,32573,INR,2,18,20146,Yes,No,5,24,Net 30,12,4.9,6,95,60,Yes,Japan,Bengaluru,2026-08-21,93,No,Lower compliance score.
+Q00464,RFQ3331,Acer Business,Networking,FortiGate Firewall,5,433778,INR,5,18,33782,No,No,3,40,Net 15,24,4.6,34,98,86,Yes,India,Bengaluru,2026-07-30,82,No,Competitive but not the best overall value.
+Q00465,RFQ3668,Tech Mahindra,Cloud Services,Compute,122,673348,USD,7,12,29758,Yes,No,2,6,30% Advance + Net 30,4,4.3,5,97,72,Yes,India,Chennai,2026-08-10,90,No,Higher delivery time.
+Q00466,RFQ8416,Dell Technologies,Cloud Services,Storage,57,382299,USD,15,5,30310,No,No,5,18,Net 45,12,3.4,22,70,83,No,India,Hyderabad,2026-07-15,66,No,Commercial risk requires review.
+Q00467,RFQ8100,Wipro,Software Licenses,Microsoft 365,94,143692,INR,7,12,26196,Yes,Yes,4,30,30% Advance + Net 30,12,4,34,82,69,No,India,Bengaluru,2026-09-16,87,No,Lower compliance score.
+Q00468,RFQ1889,HCLTech,Storage,PowerStore,42,1741377,INR,7,18,38063,No,No,4,39,30% Advance + Net 30,12,4.9,9,94,83,Yes,Germany,Mumbai,2026-07-16,41,No,Lower compliance score.
+Q00469,RFQ1960,HPE,Networking,Aruba Switch,73,513447,INR,15,18,11862,Yes,No,2,30,100% Advance,8,3.7,7,76,67,Yes,India,Hyderabad,2026-08-03,45,No,Competitive but not the best overall value.
+Q00470,RFQ5440,Redington,Cloud Services,Managed Kubernetes,132,54920,USD,12,5,32209,Yes,Yes,2,14,Net 15,4,3.9,17,88,69,No,India,Chennai,2026-07-18,54,No,Commercial risk requires review.
+Q00471,RFQ4793,IBM,Software Licenses,Microsoft 365,10,44378,INR,15,5,5893,No,No,5,13,Net 45,12,4.8,33,81,70,No,Germany,Noida,2026-08-21,23,No,Competitive but not the best overall value.
+Q00472,RFQ1487,Lenovo Enterprise,Monitors,24-inch IPS,105,64770,INR,0,12,31672,No,No,4,36,Net 30,4,4.8,11,78,93,Yes,India,Bengaluru,2026-09-09,36,No,Commercial risk requires review.
+Q00473,RFQ9810,Oracle,Servers,PowerEdge R760,91,607527,USD,10,12,23830,Yes,Yes,3,36,Net 15,4,4.1,34,97,90,No,USA,Pune,2026-07-22,52,No,Higher delivery time.
+Q00474,RFQ4731,Tech Mahindra,Servers,ThinkSystem SR650,133,210750,USD,15,12,14095,No,No,4,30,Net 30,12,4.9,16,79,74,Yes,Singapore,Noida,2026-08-12,25,No,Lower compliance score.
+Q00475,RFQ3769,Cisco,Cloud Services,Storage,1,295893,USD,10,12,49629,Yes,Yes,1,14,100% Advance,12,4.4,11,100,99,Yes,India,Chennai,2026-07-27,74,No,Commercial risk requires review.
+Q00476,RFQ6844,ASUS Commercial,Monitors,32-inch 4K,143,16078,INR,10,18,30911,Yes,No,4,26,Net 15,12,3.9,10,73,98,No,Japan,Hyderabad,2026-09-09,51,No,Competitive but not the best overall value.
+Q00477,RFQ6656,IBM,Networking,Aruba Switch,131,495514,INR,12,5,17500,No,No,1,33,Net 30,4,3.8,22,73,63,Yes,USA,Pune,2026-08-24,8,No,Commercial risk requires review.
+Q00478,RFQ3806,Dell Technologies,Servers,PowerEdge R760,77,829686,INR,15,5,36665,No,No,2,40,100% Advance,24,4.1,11,85,92,Yes,Singapore,Pune,2026-08-15,74,No,Commercial risk requires review.
+Q00479,RFQ7013,Oracle,Cloud Services,Storage,65,389718,USD,15,5,23892,Yes,Yes,2,32,Net 45,12,4.8,15,78,65,No,Germany,Chennai,2026-08-10,59,No,Competitive but not the best overall value.
+Q00480,RFQ1709,Wipro,Servers,ThinkSystem SR650,59,323650,USD,12,18,11063,Yes,Yes,3,33,30% Advance + Net 30,24,3.3,9,76,77,No,Singapore,Hyderabad,2026-07-24,92,No,Higher delivery time.
+Q00481,RFQ4703,Microsoft,Software Licenses,Windows Server,59,242526,INR,10,18,49402,No,Yes,1,9,Net 45,8,3.3,34,95,94,Yes,Singapore,Noida,2026-07-17,78,No,Competitive but not the best overall value.
+Q00482,RFQ6072,Wipro,Storage,AFF A250,105,342385,INR,7,18,22147,Yes,No,2,45,Net 60,12,3.3,25,78,63,No,Germany,Pune,2026-08-16,72,No,Lower compliance score.
+Q00483,RFQ5591,Infosys,Cloud Services,Storage,98,167217,USD,7,18,36643,Yes,No,2,22,30% Advance + Net 30,8,3.6,25,74,96,Yes,Japan,Mumbai,2026-08-31,6,No,Commercial risk requires review.
+Q00484,RFQ3279,Tech Mahindra,Cloud Services,Storage,24,749310,USD,15,5,14749,Yes,No,3,3,Net 15,4,4.4,19,94,75,No,Singapore,Chennai,2026-08-25,60,No,Commercial risk requires review.
+Q00485,RFQ1830,Oracle,Storage,AFF A250,141,383115,USD,10,18,41202,No,No,4,17,Net 15,4,3.4,28,83,98,Yes,Singapore,Noida,2026-07-23,62,No,Commercial risk requires review.
+Q00486,RFQ7876,Ingram Micro,Laptops,Latitude 7450,136,109431,INR,0,18,14701,Yes,Yes,3,8,Net 45,12,3.3,20,74,82,Yes,India,Pune,2026-08-09,64,No,Higher delivery time.
+Q00487,RFQ5840,ASUS Commercial,Storage,PowerStore,77,471454,INR,12,5,26823,Yes,Yes,5,16,Net 45,8,3.8,9,78,76,Yes,Germany,Noida,2026-07-28,65,No,Higher delivery time.
+Q00488,RFQ4671,Lenovo Enterprise,Servers,PowerEdge R760,37,525568,USD,10,12,43860,Yes,No,2,34,Net 60,4,5,25,75,74,No,Japan,Hyderabad,2026-07-15,48,No,Higher delivery time.
+Q00489,RFQ7899,Oracle,Laptops,ThinkPad T16,70,122023,INR,2,18,20191,Yes,No,1,8,Net 15,8,3.8,29,70,93,Yes,India,Bengaluru,2026-08-28,40,No,Lower compliance score.
+Q00490,RFQ1667,Acer Business,Servers,ThinkSystem SR650,98,399835,USD,15,18,22923,Yes,No,2,5,30% Advance + Net 30,4,3.5,10,77,81,Yes,Singapore,Bengaluru,2026-09-25,16,No,Higher delivery time.
+Q00491,RFQ9136,Oracle,Monitors,32-inch 4K,45,54177,USD,5,18,47599,Yes,No,4,15,Net 60,8,3.5,9,84,90,No,Japan,Hyderabad,2026-07-16,45,No,Higher delivery time.
+Q00492,RFQ9857,Infosys,Servers,ThinkSystem SR650,84,500693,USD,15,18,38309,Yes,Yes,4,32,100% Advance,8,4.4,30,78,96,Yes,Japan,Noida,2026-08-09,28,No,Competitive but not the best overall value.
+Q00493,RFQ6747,Redington,Networking,Aruba Switch,79,290826,USD,0,5,30718,No,No,1,27,Net 45,12,3.5,7,71,74,No,Singapore,Chennai,2026-08-19,53,No,Lower compliance score.
+Q00494,RFQ7733,Oracle,Laptops,EliteBook 860,76,58490,INR,12,12,45764,Yes,Yes,1,38,Net 60,4,4.5,19,79,92,No,USA,Noida,2026-07-16,77,No,Commercial risk requires review.
+Q00495,RFQ7000,Cisco,Software Licenses,VMware,112,249061,INR,2,5,11939,Yes,Yes,5,12,100% Advance,12,3.5,16,89,90,No,USA,Hyderabad,2026-08-27,14,No,Competitive but not the best overall value.
+Q00496,RFQ7146,Acer Business,Laptops,ThinkPad T16,143,168353,INR,2,12,16849,Yes,No,5,26,30% Advance + Net 30,4,4.4,30,98,100,No,India,Mumbai,2026-08-02,25,Yes,Strong commercial terms with low procurement risk.
+Q00497,RFQ1010,HCLTech,Cloud Services,Compute,22,361362,INR,15,12,36179,Yes,No,4,15,Net 60,12,3.8,28,78,63,Yes,Singapore,Hyderabad,2026-07-23,8,No,Lower compliance score.
+Q00498,RFQ9643,Pure Storage,Laptops,Latitude 7450,115,142261,USD,0,5,40444,No,Yes,4,39,100% Advance,24,4.2,4,88,90,Yes,Japan,Pune,2026-07-24,44,No,Lower compliance score.
+Q00499,RFQ7247,IBM,Networking,FortiGate Firewall,57,597966,INR,0,5,30844,No,No,4,19,Net 15,8,4.6,29,84,78,Yes,USA,Bengaluru,2026-09-01,57,No,Competitive but not the best overall value.
+Q00500,RFQ8517,ASUS Commercial,Laptops,EliteBook 860,49,177253,USD,15,18,24758,No,Yes,4,23,Net 15,4,4.7,7,99,82,Yes,Germany,Pune,2026-09-18,27,Yes,Strong commercial terms with low procurement risk.
+Q00501,RFQ4893,HP Enterprise,Networking,FortiGate Firewall,86,55534,USD,12,18,14844,Yes,No,1,21,Net 60,24,3.5,24,96,96,No,Germany,Mumbai,2026-09-09,45,No,Higher delivery time.
+Q00502,RFQ4837,Redington,Cloud Services,Managed Kubernetes,52,275483,INR,12,12,36009,No,Yes,4,26,Net 60,4,4.3,28,81,94,Yes,Germany,Noida,2026-08-17,66,No,Competitive but not the best overall value.
+Q00503,RFQ2685,HPE,Monitors,24-inch IPS,119,26599,INR,12,12,31476,Yes,Yes,3,32,30% Advance + Net 30,8,4.1,10,75,97,Yes,Singapore,Noida,2026-09-25,23,No,Lower compliance score.
+Q00504,RFQ6103,Microsoft,Monitors,24-inch IPS,90,32808,INR,15,18,38163,No,Yes,1,39,100% Advance,24,3.8,27,79,96,No,India,Bengaluru,2026-08-20,70,No,Lower compliance score.
+Q00505,RFQ2363,NetApp,Laptops,ThinkPad T16,9,145771,USD,7,5,25822,Yes,No,1,44,100% Advance,24,3.3,6,100,76,No,USA,Hyderabad,2026-09-11,68,No,Competitive but not the best overall value.
+Q00506,RFQ7585,Microsoft,Storage,FlashArray,96,768957,INR,2,5,6781,Yes,No,4,27,30% Advance + Net 30,12,4.4,4,100,76,No,USA,Mumbai,2026-08-15,51,No,Competitive but not the best overall value.
+Q00507,RFQ1637,Pure Storage,Storage,AFF A250,33,1245110,USD,7,5,19144,No,No,5,26,30% Advance + Net 30,4,3.6,30,74,76,No,Germany,Hyderabad,2026-08-01,28,No,Competitive but not the best overall value.
+Q00508,RFQ6306,Wipro,Cloud Services,Compute,86,305994,INR,5,5,21089,Yes,Yes,4,42,Net 30,12,4.5,32,89,79,No,Singapore,Bengaluru,2026-08-29,82,No,Higher delivery time.
+Q00509,RFQ5301,HPE,Networking,Catalyst Switch,73,409320,USD,12,12,27554,Yes,No,1,7,Net 60,4,4.4,30,81,86,No,USA,Noida,2026-09-12,55,No,Higher delivery time.
+Q00510,RFQ2563,HPE,Cloud Services,Managed Kubernetes,44,787990,USD,15,12,6098,No,Yes,3,3,Net 15,4,3.5,32,91,79,No,Japan,Noida,2026-08-13,65,No,Higher delivery time.
+Q00511,RFQ2363,Wipro,Networking,Aruba Switch,77,56047,USD,2,5,31278,Yes,No,3,3,Net 60,24,4.1,26,89,82,Yes,India,Hyderabad,2026-09-17,49,No,Higher delivery time.
+Q00512,RFQ5826,Wipro,Networking,Aruba Switch,119,79304,USD,12,12,25171,Yes,Yes,1,38,30% Advance + Net 30,4,3.9,17,76,88,No,India,Noida,2026-09-12,12,No,Commercial risk requires review.
+Q00513,RFQ5133,Lenovo Enterprise,Networking,FortiGate Firewall,40,531406,USD,2,5,18037,Yes,No,1,19,100% Advance,4,3.2,29,70,74,No,Germany,Chennai,2026-09-24,28,No,Commercial risk requires review.
+Q00514,RFQ3170,Tech Mahindra,Monitors,24-inch IPS,12,35109,INR,7,12,27984,Yes,No,2,19,Net 30,8,4,32,90,87,No,Singapore,Hyderabad,2026-08-19,92,No,Higher delivery time.
+Q00515,RFQ1132,Cisco,Software Licenses,Microsoft 365,67,224334,INR,5,12,17515,No,No,4,21,30% Advance + Net 30,8,3.5,9,90,72,No,Singapore,Noida,2026-09-08,30,No,Competitive but not the best overall value.
+Q00516,RFQ3020,Oracle,Servers,ProLiant DL380,49,653569,USD,2,18,15377,No,No,3,19,Net 60,8,4.5,17,95,70,Yes,Singapore,Chennai,2026-09-18,16,Yes,Strong commercial terms with low procurement risk.
+Q00517,RFQ7597,AWS,Monitors,24-inch IPS,115,57269,INR,15,5,23649,Yes,No,3,40,100% Advance,8,3.8,27,83,75,No,Singapore,Bengaluru,2026-09-11,42,No,Commercial risk requires review.
+Q00518,RFQ7439,Microsoft,Monitors,32-inch 4K,38,56881,INR,0,12,45639,Yes,Yes,3,13,30% Advance + Net 30,12,4.1,9,89,80,Yes,Germany,Hyderabad,2026-08-02,55,No,Lower compliance score.
+Q00519,RFQ2618,HP Enterprise,Networking,Catalyst Switch,135,467254,INR,5,12,23588,No,Yes,4,4,Net 60,12,3.9,8,76,83,Yes,Singapore,Chennai,2026-09-05,58,No,Competitive but not the best overall value.
+Q00520,RFQ7991,AWS,Software Licenses,Microsoft 365,59,45519,INR,0,18,45707,Yes,Yes,1,12,100% Advance,24,4.4,3,70,85,Yes,India,Chennai,2026-08-25,61,No,Commercial risk requires review.
+Q00521,RFQ5869,Lenovo Enterprise,Storage,FlashArray,108,310129,USD,10,5,13634,Yes,Yes,5,38,Net 60,12,3.8,29,71,72,No,Singapore,Bengaluru,2026-09-17,47,No,Lower compliance score.
+Q00522,RFQ2590,Google Cloud,Networking,Catalyst Switch,73,228425,INR,12,18,46247,Yes,No,1,31,100% Advance,4,4.9,29,84,91,Yes,Germany,Chennai,2026-07-19,78,No,Lower compliance score.
+Q00523,RFQ6203,Lenovo Enterprise,Storage,AFF A250,57,936761,INR,15,18,7139,Yes,No,4,35,Net 15,4,4,10,100,89,Yes,Germany,Hyderabad,2026-08-06,6,No,Higher delivery time.
+Q00524,RFQ6177,Oracle,Servers,PowerEdge R760,12,1199507,USD,12,18,39675,No,No,2,7,Net 45,12,4.3,11,74,90,Yes,India,Mumbai,2026-08-04,88,No,Competitive but not the best overall value.
+Q00525,RFQ3176,HCLTech,Networking,FortiGate Firewall,34,624522,USD,7,12,21826,Yes,Yes,3,36,Net 30,4,4.9,16,92,79,Yes,India,Chennai,2026-09-03,27,Yes,Strong commercial terms with low procurement risk.
+Q00526,RFQ3546,HPE,Software Licenses,VMware,2,43506,USD,2,5,126,Yes,No,1,17,Net 30,12,4.2,13,82,60,No,Singapore,Hyderabad,2026-07-26,38,No,Lower compliance score.
+Q00527,RFQ6410,NetApp,Software Licenses,Windows Server,39,20322,USD,15,5,47586,No,Yes,5,30,Net 30,8,3.3,25,90,68,No,USA,Chennai,2026-08-15,92,No,Competitive but not the best overall value.
+Q00528,RFQ9121,HP Enterprise,Networking,FortiGate Firewall,71,402841,USD,7,12,22443,Yes,No,2,31,30% Advance + Net 30,24,3.4,11,86,69,No,Singapore,Mumbai,2026-09-17,92,No,Competitive but not the best overall value.
+Q00529,RFQ1792,HPE,Laptops,Latitude 7450,95,87280,INR,12,12,22379,No,No,2,37,30% Advance + Net 30,8,3.7,10,81,76,Yes,Singapore,Noida,2026-09-23,15,No,Lower compliance score.
+Q00530,RFQ2721,HPE,Monitors,32-inch 4K,37,62852,USD,7,12,27045,No,Yes,4,12,Net 60,12,4.2,7,74,74,Yes,Germany,Mumbai,2026-09-20,8,No,Lower compliance score.
+Q00531,RFQ1269,Acer Business,Software Licenses,VMware,131,179827,INR,10,12,21222,Yes,No,3,22,Net 45,12,3.4,19,88,66,Yes,USA,Chennai,2026-08-30,17,No,Commercial risk requires review.
+Q00532,RFQ1974,Wipro,Networking,FortiGate Firewall,67,371873,USD,12,12,14277,No,No,3,3,Net 30,8,3.4,32,73,68,Yes,India,Chennai,2026-07-29,24,No,Commercial risk requires review.
+Q00533,RFQ5697,Cisco,Monitors,27-inch QHD,133,27314,INR,5,18,9465,No,No,3,22,30% Advance + Net 30,8,4.7,24,70,80,Yes,India,Chennai,2026-07-27,18,No,Commercial risk requires review.
+Q00534,RFQ8461,NetApp,Storage,PowerStore,26,255091,INR,2,5,6259,Yes,No,5,31,30% Advance + Net 30,24,4.7,15,83,91,Yes,Germany,Chennai,2026-08-06,70,No,Competitive but not the best overall value.
+Q00535,RFQ6723,Ingram Micro,Laptops,ThinkPad T16,107,55939,INR,7,18,25885,Yes,Yes,1,34,30% Advance + Net 30,4,5,23,99,80,No,Japan,Hyderabad,2026-09-18,57,No,Commercial risk requires review.
+Q00536,RFQ7974,Cisco,Software Licenses,VMware,5,145212,USD,2,12,23735,No,No,1,42,100% Advance,24,3.5,29,98,84,Yes,Japan,Hyderabad,2026-08-10,10,No,Competitive but not the best overall value.
+Q00537,RFQ2213,Cisco,Monitors,32-inch 4K,69,55496,USD,10,18,33213,No,No,3,4,Net 45,12,3.8,30,84,77,No,Japan,Mumbai,2026-09-13,24,No,Higher delivery time.
+Q00538,RFQ3857,Pure Storage,Monitors,24-inch IPS,63,57829,INR,0,5,27387,No,No,5,17,Net 30,8,4.7,4,100,79,No,USA,Noida,2026-09-24,61,No,Lower compliance score.
+Q00539,RFQ9411,Cisco,Cloud Services,Storage,115,813033,INR,2,18,47528,No,Yes,2,23,Net 15,12,3.2,5,93,65,No,India,Noida,2026-07-21,87,No,Commercial risk requires review.
+Q00540,RFQ4335,Infosys,Storage,AFF A250,71,1462347,INR,7,18,37303,Yes,Yes,5,6,Net 30,24,3.2,29,79,93,Yes,Japan,Pune,2026-08-28,10,No,Commercial risk requires review.
+Q00541,RFQ8205,Dell Technologies,Servers,ThinkSystem SR650,58,714710,INR,12,12,39086,No,Yes,1,4,Net 60,8,3.5,9,88,67,Yes,Japan,Pune,2026-07-22,55,No,Higher delivery time.
+Q00542,RFQ4021,Pure Storage,Software Licenses,Windows Server,33,100562,INR,15,5,2909,Yes,Yes,4,13,30% Advance + Net 30,4,4.2,14,90,94,Yes,Germany,Bengaluru,2026-09-19,64,No,Lower compliance score.
+Q00543,RFQ5223,ASUS Commercial,Storage,AFF A250,57,994737,USD,5,12,11482,No,Yes,3,43,Net 15,4,4.9,8,87,73,Yes,Singapore,Chennai,2026-08-18,68,No,Commercial risk requires review.
+Q00544,RFQ8483,Ingram Micro,Laptops,ThinkPad T16,118,56788,INR,15,12,9458,No,No,3,42,30% Advance + Net 30,12,4,17,72,81,No,Japan,Bengaluru,2026-09-28,42,No,Competitive but not the best overall value.
+Q00545,RFQ9837,Microsoft,Storage,PowerStore,2,1684545,USD,12,12,20691,Yes,No,4,17,Net 15,4,4.6,28,91,68,Yes,India,Chennai,2026-09-18,55,No,Competitive but not the best overall value.
+Q00546,RFQ1174,Google Cloud,Networking,Catalyst Switch,147,467660,INR,12,5,12143,No,Yes,5,44,100% Advance,8,4,29,98,85,Yes,Singapore,Noida,2026-08-20,6,No,Higher delivery time.
+Q00547,RFQ1823,HPE,Servers,ProLiant DL380,56,310830,USD,0,12,546,Yes,Yes,5,22,30% Advance + Net 30,24,4.9,34,75,80,Yes,Germany,Hyderabad,2026-09-03,69,No,Competitive but not the best overall value.
+Q00548,RFQ5080,Microsoft,Cloud Services,Managed Kubernetes,79,716184,USD,2,5,21564,No,Yes,2,4,Net 30,8,3.4,27,99,94,No,India,Pune,2026-08-10,33,No,Competitive but not the best overall value.
+Q00549,RFQ8437,Ingram Micro,Software Licenses,Windows Server,27,177652,INR,2,18,6399,No,No,4,20,Net 45,4,3.4,13,80,85,No,Germany,Hyderabad,2026-07-22,63,No,Commercial risk requires review.
+Q00550,RFQ4582,NetApp,Software Licenses,VMware,133,193349,INR,10,12,11448,No,No,5,3,Net 60,24,3.3,32,86,62,Yes,Japan,Hyderabad,2026-07-23,33,No,Higher delivery time.
+Q00551,RFQ6423,NetApp,Servers,ThinkSystem SR650,40,974205,INR,0,5,9787,No,No,1,45,Net 60,4,3.3,6,76,83,No,India,Chennai,2026-09-11,95,No,Commercial risk requires review.
+Q00552,RFQ4988,Oracle,Storage,FlashArray,39,1193768,USD,15,18,1428,No,Yes,2,14,30% Advance + Net 30,4,4.5,28,86,80,No,Germany,Chennai,2026-08-27,33,No,Lower compliance score.
+Q00553,RFQ9063,IBM,Cloud Services,Managed Kubernetes,89,724164,USD,5,12,37571,No,No,1,5,Net 45,24,4.8,32,84,92,Yes,India,Bengaluru,2026-09-15,66,No,Commercial risk requires review.
+Q00554,RFQ9281,HCLTech,Monitors,27-inch QHD,31,24331,INR,7,18,23873,Yes,Yes,4,29,Net 45,4,4,11,93,88,Yes,Japan,Chennai,2026-09-26,17,No,Commercial risk requires review.
+Q00555,RFQ2301,AWS,Storage,AFF A250,30,128847,INR,12,5,34902,Yes,No,1,5,Net 30,8,3.7,6,70,81,Yes,Singapore,Mumbai,2026-08-24,84,No,Lower compliance score.
+Q00556,RFQ9105,Oracle,Storage,PowerStore,95,723345,USD,10,18,25432,No,Yes,2,15,Net 60,24,3.5,17,87,63,No,Japan,Bengaluru,2026-09-27,77,No,Competitive but not the best overall value.
+Q00557,RFQ2128,HCLTech,Monitors,27-inch QHD,69,51423,USD,12,18,22964,Yes,Yes,4,14,Net 60,24,4.6,9,91,79,Yes,Singapore,Mumbai,2026-08-23,71,No,Higher delivery time.
+Q00558,RFQ4726,HPE,Laptops,ThinkPad T16,111,87953,USD,10,5,16846,Yes,Yes,4,8,Net 60,24,3.9,34,92,80,Yes,Japan,Pune,2026-08-16,48,No,Competitive but not the best overall value.
+Q00559,RFQ1091,Dell Technologies,Monitors,32-inch 4K,105,58104,INR,5,12,41554,Yes,No,3,9,100% Advance,24,3.4,23,77,100,No,Singapore,Hyderabad,2026-08-01,67,No,Higher delivery time.
+Q00560,RFQ5964,Dell Technologies,Monitors,24-inch IPS,144,46625,USD,2,18,5396,No,Yes,3,18,Net 60,4,4.1,27,83,94,Yes,Singapore,Bengaluru,2026-08-28,83,No,Commercial risk requires review.
+Q00561,RFQ5311,Oracle,Monitors,27-inch QHD,77,59530,INR,15,12,14669,No,Yes,3,19,Net 45,24,3.7,17,89,61,No,USA,Noida,2026-08-19,61,No,Competitive but not the best overall value.
+Q00562,RFQ9084,HPE,Servers,PowerEdge R760,82,1140600,USD,0,5,43940,Yes,Yes,5,23,100% Advance,4,3.6,25,85,76,Yes,India,Bengaluru,2026-08-03,29,No,Higher delivery time.
+Q00563,RFQ2071,Cisco,Cloud Services,Compute,121,197428,INR,12,5,14042,Yes,No,2,25,30% Advance + Net 30,8,3.6,33,71,72,Yes,India,Hyderabad,2026-09-22,6,No,Lower compliance score.
+Q00564,RFQ4393,Cisco,Networking,Aruba Switch,39,312968,INR,2,12,20865,No,Yes,3,14,Net 45,4,3.7,13,73,92,No,Germany,Mumbai,2026-09-12,20,No,Commercial risk requires review.
+Q00565,RFQ3665,Tech Mahindra,Cloud Services,Managed Kubernetes,63,264620,INR,0,12,34580,No,Yes,5,45,100% Advance,12,4.7,20,74,74,No,USA,Mumbai,2026-08-14,22,No,Higher delivery time.
+Q00566,RFQ3384,Pure Storage,Laptops,Latitude 7450,89,76445,INR,7,5,29364,No,No,2,38,Net 60,8,4.1,19,87,82,No,Singapore,Chennai,2026-08-09,55,No,Higher delivery time.
+Q00567,RFQ6935,Cisco,Laptops,Latitude 7450,134,73281,USD,0,12,16468,No,Yes,5,31,100% Advance,8,3.7,10,79,86,No,Singapore,Mumbai,2026-07-17,23,No,Lower compliance score.
+Q00568,RFQ3811,Lenovo Enterprise,Cloud Services,Managed Kubernetes,81,539826,INR,0,5,48220,No,No,3,10,Net 60,24,3.2,34,72,93,No,USA,Bengaluru,2026-09-23,63,No,Lower compliance score.
+Q00569,RFQ2131,Google Cloud,Networking,Catalyst Switch,7,588561,USD,12,18,28430,No,Yes,4,40,Net 30,12,4.8,15,83,71,No,India,Hyderabad,2026-08-27,17,No,Commercial risk requires review.
+Q00570,RFQ8125,IBM,Software Licenses,Microsoft 365,116,245703,INR,10,12,33306,No,Yes,2,12,Net 15,12,4.5,15,79,87,No,Germany,Bengaluru,2026-07-24,79,No,Commercial risk requires review.
+Q00571,RFQ2359,Microsoft,Storage,PowerStore,106,1264445,INR,12,18,42594,No,Yes,4,36,Net 60,24,4.5,30,92,84,No,Singapore,Noida,2026-08-05,52,No,Lower compliance score.
+Q00572,RFQ6232,HP Enterprise,Software Licenses,VMware,96,116274,USD,15,18,24705,Yes,Yes,5,39,Net 30,12,3.5,10,99,96,Yes,USA,Bengaluru,2026-07-30,7,No,Competitive but not the best overall value.
+Q00573,RFQ4978,IBM,Networking,FortiGate Firewall,85,170887,USD,12,18,30488,No,Yes,2,24,Net 60,24,3.6,33,87,96,No,Singapore,Noida,2026-09-16,77,No,Lower compliance score.
+Q00574,RFQ9782,Cisco,Laptops,ThinkPad T16,130,101963,USD,12,5,5928,No,Yes,5,27,Net 45,4,4.1,3,94,93,No,USA,Mumbai,2026-08-31,6,No,Lower compliance score.
+Q00575,RFQ1096,Oracle,Cloud Services,Compute,134,601689,USD,7,5,39043,Yes,Yes,3,44,30% Advance + Net 30,24,4.5,13,76,88,No,Singapore,Bengaluru,2026-07-21,35,No,Higher delivery time.
+Q00576,RFQ1824,Wipro,Monitors,27-inch QHD,121,43801,INR,5,18,3528,No,No,1,18,Net 60,8,4.9,32,74,83,No,USA,Pune,2026-07-16,85,No,Higher delivery time.
+Q00577,RFQ7246,Wipro,Laptops,EliteBook 860,150,152003,INR,5,5,24597,No,No,5,41,Net 60,12,4,3,73,96,Yes,Germany,Pune,2026-09-25,42,No,Lower compliance score.
+Q00578,RFQ2490,AWS,Storage,AFF A250,117,521858,INR,0,5,47765,No,No,3,17,100% Advance,24,4.6,20,74,95,Yes,Singapore,Bengaluru,2026-08-22,16,No,Lower compliance score.
+Q00579,RFQ3853,Pure Storage,Storage,FlashArray,54,1275230,USD,10,5,23599,Yes,No,3,35,Net 45,4,4.3,27,91,85,Yes,Singapore,Chennai,2026-07-31,14,No,Lower compliance score.
+Q00580,RFQ6663,NetApp,Cloud Services,Storage,132,575718,INR,10,18,36180,Yes,Yes,5,6,100% Advance,12,3.4,33,95,88,Yes,USA,Hyderabad,2026-08-02,25,No,Higher delivery time.
+Q00581,RFQ2657,Microsoft,Software Licenses,Microsoft 365,84,61416,INR,10,5,20503,Yes,Yes,5,4,Net 60,8,4.1,32,87,65,No,Japan,Noida,2026-09-23,61,No,Commercial risk requires review.
+Q00582,RFQ9089,Microsoft,Servers,ThinkSystem SR650,89,1062069,USD,2,12,49748,No,Yes,4,37,Net 30,24,3.9,23,76,89,Yes,Japan,Mumbai,2026-08-27,48,No,Competitive but not the best overall value.
+Q00583,RFQ9895,IBM,Servers,PowerEdge R760,42,573449,INR,7,12,45494,Yes,No,5,11,Net 30,24,4.5,26,96,94,No,Singapore,Chennai,2026-08-27,49,No,Higher delivery time.
+Q00584,RFQ2941,Cisco,Software Licenses,VMware,34,84572,USD,0,5,21242,Yes,No,3,13,100% Advance,24,3.2,26,99,90,Yes,Singapore,Hyderabad,2026-07-23,54,No,Higher delivery time.
+Q00585,RFQ3018,Infosys,Monitors,24-inch IPS,82,18438,INR,0,12,2831,Yes,No,1,18,Net 15,24,3.3,35,99,100,Yes,Singapore,Noida,2026-07-20,79,No,Lower compliance score.
+Q00586,RFQ3614,Oracle,Networking,FortiGate Firewall,66,365833,INR,0,18,34595,Yes,No,3,7,100% Advance,8,3.3,11,78,99,Yes,USA,Noida,2026-07-31,5,No,Lower compliance score.
+Q00587,RFQ4545,Pure Storage,Storage,AFF A250,131,850955,INR,10,12,29309,Yes,No,1,27,30% Advance + Net 30,12,4.7,24,91,97,Yes,Singapore,Bengaluru,2026-08-02,65,No,Competitive but not the best overall value.
+Q00588,RFQ4165,Cisco,Monitors,32-inch 4K,30,59498,USD,15,12,22762,No,Yes,2,43,Net 60,24,3.5,9,90,82,Yes,Singapore,Mumbai,2026-07-18,47,No,Higher delivery time.
+Q00589,RFQ4303,HPE,Cloud Services,Storage,129,184802,INR,15,12,6110,Yes,Yes,2,31,Net 60,8,3.4,20,99,62,Yes,India,Chennai,2026-08-19,52,No,Commercial risk requires review.
+Q00590,RFQ5200,Dell Technologies,Laptops,EliteBook 860,102,79595,USD,2,12,17029,No,No,1,11,Net 45,24,3.9,22,72,68,No,Japan,Pune,2026-08-18,48,No,Commercial risk requires review.
+Q00591,RFQ3540,Dell Technologies,Laptops,ThinkPad T16,53,166180,INR,2,18,23215,Yes,No,1,5,Net 45,8,3.5,33,78,63,Yes,Singapore,Bengaluru,2026-08-30,82,No,Lower compliance score.
+Q00592,RFQ8877,Ingram Micro,Laptops,EliteBook 860,105,98249,USD,15,18,332,Yes,Yes,2,32,30% Advance + Net 30,12,4.3,4,98,61,Yes,Germany,Bengaluru,2026-09-06,55,No,Commercial risk requires review.
+Q00593,RFQ9833,HPE,Networking,Catalyst Switch,1,109141,USD,5,18,44790,Yes,Yes,1,23,30% Advance + Net 30,24,3.5,3,97,82,Yes,Singapore,Pune,2026-08-17,72,No,Lower compliance score.
+Q00594,RFQ5763,Cisco,Software Licenses,Microsoft 365,2,50885,INR,15,18,18726,Yes,No,4,21,Net 45,24,4.2,3,77,78,No,Germany,Noida,2026-09-24,6,No,Higher delivery time.
+Q00595,RFQ9076,NetApp,Cloud Services,Managed Kubernetes,50,802032,USD,15,18,19754,Yes,Yes,4,26,Net 30,8,3.4,6,74,91,Yes,USA,Mumbai,2026-07-23,88,No,Lower compliance score.
+Q00596,RFQ2316,Wipro,Storage,FlashArray,90,805883,USD,15,18,47692,Yes,No,5,17,Net 60,8,4.1,5,87,94,No,India,Noida,2026-08-11,59,No,Higher delivery time.
+Q00597,RFQ7171,Ingram Micro,Software Licenses,VMware,37,35411,USD,2,18,38514,Yes,No,2,10,Net 60,4,4.1,22,96,83,No,India,Mumbai,2026-08-13,43,No,Commercial risk requires review.
+Q00598,RFQ6231,HP Enterprise,Laptops,Latitude 7450,135,142311,INR,7,18,17071,Yes,Yes,1,41,Net 60,4,3.3,13,76,91,No,USA,Chennai,2026-09-22,10,No,Higher delivery time.
+Q00599,RFQ6267,Lenovo Enterprise,Software Licenses,VMware,72,112503,INR,10,18,9504,Yes,No,1,37,100% Advance,8,4.5,28,99,96,No,Germany,Pune,2026-09-28,30,Yes,Strong commercial terms with low procurement risk.
+Q00600,RFQ4951,HP Enterprise,Cloud Services,Managed Kubernetes,19,627446,INR,7,5,6193,Yes,No,3,42,100% Advance,8,4,10,81,86,No,Singapore,Bengaluru,2026-08-08,78,No,Higher delivery time.
+Q00601,RFQ5883,Acer Business,Laptops,Latitude 7450,46,160100,USD,0,12,47593,No,Yes,5,38,30% Advance + Net 30,12,4.3,31,98,63,No,Japan,Chennai,2026-08-04,12,No,Lower compliance score.
+Q00602,RFQ9077,Infosys,Storage,AFF A250,87,1721641,USD,0,5,1491,No,No,4,20,Net 30,12,3.9,27,77,67,Yes,USA,Chennai,2026-07-18,27,No,Competitive but not the best overall value.
+Q00603,RFQ9563,HPE,Storage,AFF A250,146,1297745,INR,0,5,45007,No,No,5,33,30% Advance + Net 30,24,3.3,11,84,100,No,India,Noida,2026-09-03,48,No,Commercial risk requires review.
+Q00604,RFQ9984,NetApp,Networking,Aruba Switch,29,118098,INR,10,12,1698,No,No,3,32,Net 15,4,4.3,15,90,97,No,Singapore,Mumbai,2026-08-21,26,No,Lower compliance score.
+Q00605,RFQ1479,Tech Mahindra,Networking,Catalyst Switch,45,557724,USD,15,5,9348,No,No,2,25,100% Advance,4,3.6,20,95,77,Yes,USA,Bengaluru,2026-09-10,21,No,Competitive but not the best overall value.
+Q00606,RFQ1051,Redington,Monitors,27-inch QHD,22,40045,INR,7,18,37153,Yes,Yes,4,44,Net 60,24,3.2,29,74,65,Yes,India,Bengaluru,2026-09-02,10,No,Higher delivery time.
+Q00607,RFQ8979,IBM,Networking,FortiGate Firewall,62,272810,USD,15,18,41344,Yes,Yes,2,22,Net 60,24,3.3,8,77,80,No,USA,Pune,2026-09-20,56,No,Commercial risk requires review.
+Q00608,RFQ8245,Microsoft,Cloud Services,Managed Kubernetes,150,317490,INR,5,5,17600,Yes,No,2,35,Net 60,8,3.7,10,73,77,No,Singapore,Hyderabad,2026-09-25,34,No,Commercial risk requires review.
+Q00609,RFQ5349,Tech Mahindra,Software Licenses,VMware,74,118278,USD,7,12,49973,Yes,Yes,4,17,30% Advance + Net 30,12,3.3,34,81,65,Yes,Germany,Hyderabad,2026-08-27,58,No,Higher delivery time.
+Q00610,RFQ7057,Oracle,Cloud Services,Compute,5,232987,INR,10,5,5288,No,No,4,3,Net 45,24,3.5,34,91,63,Yes,Germany,Pune,2026-09-10,10,No,Competitive but not the best overall value.
+Q00611,RFQ1639,Dell Technologies,Storage,FlashArray,138,778642,INR,15,12,49245,No,No,3,19,Net 15,8,3.8,4,94,75,No,Germany,Pune,2026-09-22,71,No,Higher delivery time.
+Q00612,RFQ2383,Wipro,Storage,PowerStore,5,449041,INR,7,5,44667,No,Yes,3,31,Net 45,8,4,32,96,67,Yes,Singapore,Chennai,2026-08-19,82,No,Lower compliance score.
+Q00613,RFQ6516,Google Cloud,Servers,ProLiant DL380,48,295208,INR,12,5,30211,Yes,No,3,22,Net 45,12,4.9,16,81,64,No,USA,Mumbai,2026-07-19,17,No,Higher delivery time.
+Q00614,RFQ8461,HCLTech,Monitors,27-inch QHD,86,27007,INR,0,12,27708,Yes,Yes,3,32,100% Advance,12,4.2,33,78,78,No,Germany,Mumbai,2026-09-16,89,No,Commercial risk requires review.
+Q00615,RFQ1372,ASUS Commercial,Storage,FlashArray,118,1221553,USD,2,12,5582,Yes,Yes,4,5,30% Advance + Net 30,8,3.5,17,91,91,Yes,Singapore,Bengaluru,2026-09-18,9,No,Commercial risk requires review.
+Q00616,RFQ8201,NetApp,Networking,Aruba Switch,121,281414,INR,7,12,8415,No,No,4,23,Net 15,4,3.7,6,88,85,No,USA,Noida,2026-07-20,36,No,Lower compliance score.
+Q00617,RFQ7983,ASUS Commercial,Software Licenses,VMware,32,134948,USD,2,5,44318,No,Yes,1,34,30% Advance + Net 30,12,3.3,31,82,91,Yes,Japan,Hyderabad,2026-09-22,39,No,Competitive but not the best overall value.
+Q00618,RFQ9554,Google Cloud,Cloud Services,Storage,96,773174,INR,2,5,40024,No,No,5,8,Net 15,4,4.4,33,92,90,No,Germany,Mumbai,2026-08-10,41,No,Higher delivery time.
+Q00619,RFQ9011,Oracle,Networking,Catalyst Switch,45,124858,USD,2,18,45068,No,Yes,5,27,Net 15,8,3.4,15,74,80,Yes,Japan,Pune,2026-08-02,25,No,Commercial risk requires review.
+Q00620,RFQ4529,Google Cloud,Laptops,Latitude 7450,147,89246,INR,15,5,16017,No,No,5,6,30% Advance + Net 30,12,4.4,26,80,86,No,Singapore,Noida,2026-09-23,89,No,Lower compliance score.
+Q00621,RFQ4858,NetApp,Software Licenses,Windows Server,29,180196,USD,15,12,38545,No,Yes,4,13,Net 15,4,4.3,13,87,71,Yes,Japan,Hyderabad,2026-08-03,94,No,Commercial risk requires review.
+Q00622,RFQ9396,Cisco,Servers,ProLiant DL380,46,1173746,USD,7,12,21851,Yes,No,2,7,Net 60,24,3.8,8,81,77,Yes,India,Mumbai,2026-08-23,32,No,Lower compliance score.
+Q00623,RFQ6685,Tech Mahindra,Monitors,32-inch 4K,108,18281,USD,0,18,43767,No,Yes,3,6,Net 45,4,4.3,23,92,82,Yes,USA,Chennai,2026-09-26,29,No,Higher delivery time.
+Q00624,RFQ4057,IBM,Networking,Catalyst Switch,30,603996,USD,12,18,37268,No,Yes,3,17,30% Advance + Net 30,4,4.5,12,77,97,No,Japan,Chennai,2026-09-02,88,No,Lower compliance score.
+Q00625,RFQ8783,Redington,Servers,ThinkSystem SR650,119,576995,INR,10,5,20355,No,No,4,4,100% Advance,8,4.3,21,70,73,Yes,India,Noida,2026-08-01,17,No,Competitive but not the best overall value.
+Q00626,RFQ9982,Google Cloud,Networking,FortiGate Firewall,122,344985,USD,0,18,35653,Yes,No,3,22,Net 60,4,4.2,23,97,72,No,Germany,Bengaluru,2026-09-06,46,No,Competitive but not the best overall value.
+Q00627,RFQ4997,Oracle,Laptops,Latitude 7450,79,153447,USD,0,12,33960,Yes,No,3,39,30% Advance + Net 30,4,3.3,32,89,60,Yes,India,Noida,2026-09-15,65,No,Commercial risk requires review.
+Q00628,RFQ6986,Wipro,Monitors,24-inch IPS,100,30983,USD,12,12,40681,Yes,No,1,17,Net 45,12,3.8,22,82,64,Yes,India,Mumbai,2026-08-01,46,No,Lower compliance score.
+Q00629,RFQ7545,ASUS Commercial,Storage,AFF A250,14,1042326,USD,12,12,47861,No,No,1,3,100% Advance,12,3.3,18,93,83,No,Japan,Pune,2026-08-22,5,No,Higher delivery time.
+Q00630,RFQ3779,Pure Storage,Laptops,Latitude 7450,24,108243,USD,15,5,37541,No,Yes,5,21,Net 30,12,4,28,85,82,No,Japan,Hyderabad,2026-07-31,37,No,Competitive but not the best overall value.
+Q00631,RFQ6932,NetApp,Monitors,32-inch 4K,75,59470,USD,7,12,799,No,Yes,4,13,100% Advance,12,4.4,31,88,78,Yes,USA,Chennai,2026-08-14,87,No,Lower compliance score.
+Q00632,RFQ1983,Oracle,Cloud Services,Storage,127,310338,USD,0,12,33512,No,Yes,2,24,Net 15,12,3.6,24,78,96,No,Singapore,Bengaluru,2026-09-11,80,No,Lower compliance score.
+Q00633,RFQ4613,AWS,Servers,ThinkSystem SR650,45,623059,USD,2,12,37017,Yes,No,3,7,Net 15,4,4.7,25,79,65,No,Japan,Mumbai,2026-08-25,94,No,Competitive but not the best overall value.
+Q00634,RFQ4524,Pure Storage,Cloud Services,Managed Kubernetes,94,571499,INR,10,12,40981,No,Yes,5,45,Net 60,24,3.7,24,94,92,Yes,Japan,Noida,2026-09-11,16,No,Higher delivery time.
+Q00635,RFQ1766,Cisco,Servers,ThinkSystem SR650,93,1123872,USD,5,18,48375,No,No,3,41,Net 30,12,3.9,4,82,60,Yes,Germany,Mumbai,2026-07-26,72,No,Commercial risk requires review.
+Q00636,RFQ4447,Google Cloud,Monitors,24-inch IPS,125,12279,USD,15,12,44841,No,No,2,24,Net 30,12,4.2,12,74,66,Yes,Singapore,Noida,2026-09-25,61,No,Competitive but not the best overall value.
+Q00637,RFQ1861,NetApp,Monitors,24-inch IPS,119,53058,INR,7,5,24611,No,No,3,32,Net 60,8,4.4,31,85,72,Yes,India,Pune,2026-07-21,49,No,Commercial risk requires review.
+Q00638,RFQ3833,Lenovo Enterprise,Cloud Services,Managed Kubernetes,54,95732,USD,10,5,19856,No,Yes,3,26,30% Advance + Net 30,24,4.1,14,100,65,No,USA,Pune,2026-08-16,12,No,Competitive but not the best overall value.
+Q00639,RFQ2561,Redington,Laptops,EliteBook 860,109,156530,USD,2,5,21730,Yes,Yes,3,23,100% Advance,8,4.5,30,77,64,Yes,India,Hyderabad,2026-09-10,67,No,Lower compliance score.
+Q00640,RFQ6436,ASUS Commercial,Software Licenses,VMware,57,221974,USD,5,12,731,Yes,Yes,4,36,100% Advance,24,3.5,24,94,88,No,Japan,Pune,2026-08-19,40,No,Lower compliance score.
+Q00641,RFQ6632,Tech Mahindra,Networking,Aruba Switch,107,477437,INR,7,5,25455,No,Yes,3,33,Net 45,24,4.2,26,89,70,Yes,India,Pune,2026-09-05,54,No,Higher delivery time.
+Q00642,RFQ4337,Google Cloud,Software Licenses,Windows Server,84,214301,USD,0,18,951,Yes,Yes,4,8,30% Advance + Net 30,24,4.7,17,83,68,Yes,USA,Chennai,2026-07-27,14,No,Competitive but not the best overall value.
+Q00643,RFQ5050,Microsoft,Networking,Aruba Switch,74,514696,INR,15,18,18038,No,Yes,5,24,Net 60,12,3.8,18,94,62,Yes,Germany,Hyderabad,2026-08-24,6,No,Higher delivery time.
+Q00644,RFQ2535,Ingram Micro,Servers,PowerEdge R760,9,283352,USD,12,18,40274,Yes,No,4,29,Net 45,8,4.7,9,86,82,No,India,Hyderabad,2026-08-12,44,No,Competitive but not the best overall value.
+Q00645,RFQ4346,ASUS Commercial,Software Licenses,VMware,100,217880,INR,5,18,2527,No,No,2,22,30% Advance + Net 30,8,4.5,25,72,62,Yes,USA,Hyderabad,2026-07-21,80,No,Lower compliance score.
+Q00646,RFQ9579,Cisco,Software Licenses,Microsoft 365,85,234355,USD,5,12,1632,No,No,1,39,Net 15,8,3.7,19,89,90,Yes,USA,Mumbai,2026-08-26,41,No,Lower compliance score.
+Q00647,RFQ8283,IBM,Cloud Services,Compute,12,66463,USD,5,18,3979,No,Yes,4,14,Net 30,4,3.6,18,80,79,No,Germany,Chennai,2026-08-20,46,No,Commercial risk requires review.
+Q00648,RFQ7076,IBM,Software Licenses,VMware,99,232637,USD,5,18,27768,No,Yes,2,36,30% Advance + Net 30,24,3.5,29,80,67,Yes,Singapore,Noida,2026-08-25,27,No,Commercial risk requires review.
+Q00649,RFQ2428,Oracle,Storage,PowerStore,117,699553,USD,0,18,41154,Yes,Yes,4,21,Net 15,4,3.9,19,93,89,Yes,Germany,Hyderabad,2026-08-23,61,No,Lower compliance score.
+Q00650,RFQ8370,AWS,Laptops,EliteBook 860,143,121490,INR,10,12,27649,Yes,Yes,5,8,Net 15,12,4.6,13,99,84,Yes,USA,Mumbai,2026-09-20,48,No,Commercial risk requires review.
+Q00651,RFQ8360,Tech Mahindra,Monitors,27-inch QHD,145,13324,USD,2,12,5539,No,No,5,23,Net 60,8,4.1,30,94,85,Yes,India,Mumbai,2026-07-25,6,No,Higher delivery time.
+Q00652,RFQ7706,Dell Technologies,Laptops,EliteBook 860,112,117274,USD,15,18,40830,No,No,1,19,Net 15,8,3.8,35,75,61,Yes,India,Noida,2026-09-16,7,No,Commercial risk requires review.
+Q00653,RFQ5647,Tech Mahindra,Networking,FortiGate Firewall,42,613752,USD,5,18,34441,No,Yes,1,26,30% Advance + Net 30,12,4.3,27,85,90,Yes,Japan,Noida,2026-08-09,71,No,Lower compliance score.
+Q00654,RFQ4436,Cisco,Cloud Services,Compute,40,595420,USD,7,18,4916,Yes,Yes,2,44,Net 15,12,3.7,31,70,91,No,Germany,Chennai,2026-08-11,61,No,Lower compliance score.
+Q00655,RFQ3432,Wipro,Laptops,EliteBook 860,89,55382,USD,15,18,21238,Yes,Yes,1,26,Net 15,8,3.9,14,93,79,No,Singapore,Chennai,2026-08-23,54,No,Competitive but not the best overall value.
+Q00656,RFQ3291,HP Enterprise,Software Licenses,VMware,27,177869,INR,0,18,28213,No,Yes,2,10,Net 45,12,4.7,30,93,80,Yes,Singapore,Hyderabad,2026-09-24,57,No,Competitive but not the best overall value.
+Q00657,RFQ6054,Redington,Servers,ThinkSystem SR650,117,1095347,INR,12,18,49797,Yes,Yes,2,33,Net 30,24,3.4,19,78,82,Yes,Singapore,Chennai,2026-08-17,39,No,Competitive but not the best overall value.
+Q00658,RFQ6011,HP Enterprise,Networking,FortiGate Firewall,20,298355,USD,15,12,18790,No,Yes,4,35,Net 30,24,4.2,35,70,77,No,USA,Noida,2026-08-17,94,No,Commercial risk requires review.
+Q00659,RFQ1356,Redington,Software Licenses,Microsoft 365,34,63839,INR,7,18,39566,Yes,Yes,2,23,Net 60,8,5,13,72,84,Yes,USA,Chennai,2026-07-29,79,No,Commercial risk requires review.
+Q00660,RFQ4362,Lenovo Enterprise,Laptops,EliteBook 860,76,77467,INR,2,18,41022,Yes,Yes,3,6,Net 30,12,3.2,28,89,63,No,USA,Chennai,2026-09-18,41,No,Commercial risk requires review.
+Q00661,RFQ5210,Tech Mahindra,Networking,FortiGate Firewall,120,221545,USD,2,12,5012,No,Yes,4,11,Net 15,12,4.9,28,81,96,Yes,Singapore,Chennai,2026-07-24,52,No,Commercial risk requires review.
+Q00662,RFQ4335,Redington,Storage,AFF A250,118,1660499,INR,10,12,26717,No,Yes,3,18,100% Advance,8,4.1,34,76,63,No,Singapore,Bengaluru,2026-09-11,22,No,Competitive but not the best overall value.
+Q00663,RFQ6767,Acer Business,Networking,Aruba Switch,145,263008,USD,15,12,37517,No,No,5,43,100% Advance,8,4.2,6,97,67,No,USA,Pune,2026-07-23,69,No,Competitive but not the best overall value.
+Q00664,RFQ5198,IBM,Networking,FortiGate Firewall,103,510643,INR,12,18,21162,Yes,No,1,12,30% Advance + Net 30,12,3.2,14,70,78,Yes,Japan,Mumbai,2026-07-16,94,No,Higher delivery time.
+Q00665,RFQ8092,Dell Technologies,Monitors,27-inch QHD,45,29961,USD,15,5,46372,Yes,No,3,19,Net 15,24,4.3,12,72,80,No,Japan,Bengaluru,2026-09-05,18,No,Lower compliance score.
+Q00666,RFQ8248,AWS,Servers,ThinkSystem SR650,137,730200,INR,15,12,31064,Yes,Yes,1,28,Net 15,12,3.5,6,78,82,Yes,Germany,Noida,2026-09-25,93,No,Higher delivery time.
+Q00667,RFQ3973,AWS,Networking,Catalyst Switch,38,84859,INR,12,12,47424,No,No,5,19,Net 60,8,4.8,17,92,67,No,USA,Chennai,2026-08-11,95,No,Competitive but not the best overall value.
+Q00668,RFQ1272,Redington,Networking,FortiGate Firewall,134,617591,INR,12,5,11240,No,Yes,3,4,30% Advance + Net 30,8,3.9,24,84,80,No,Japan,Pune,2026-07-28,84,No,Commercial risk requires review.
+Q00669,RFQ6436,HCLTech,Software Licenses,Microsoft 365,39,216988,USD,5,18,42981,No,No,2,32,100% Advance,12,4.9,27,91,91,No,Japan,Noida,2026-08-18,29,Yes,Strong commercial terms with low procurement risk.
+Q00670,RFQ7797,Infosys,Servers,ProLiant DL380,51,185465,INR,12,5,29887,Yes,Yes,2,42,30% Advance + Net 30,8,4.8,4,83,90,Yes,USA,Pune,2026-07-17,88,No,Higher delivery time.
+Q00671,RFQ3559,Dell Technologies,Monitors,24-inch IPS,25,44377,INR,7,12,13197,No,Yes,4,17,Net 15,8,3.2,21,93,78,Yes,Japan,Hyderabad,2026-08-14,7,No,Commercial risk requires review.
+Q00672,RFQ5458,Pure Storage,Networking,Catalyst Switch,39,152630,USD,5,12,38338,Yes,Yes,5,36,Net 30,24,4.3,3,82,64,No,Japan,Mumbai,2026-08-04,8,No,Commercial risk requires review.
+Q00673,RFQ4382,Lenovo Enterprise,Software Licenses,VMware,112,194207,INR,7,5,33428,Yes,Yes,1,27,30% Advance + Net 30,4,4.1,12,97,82,No,Singapore,Bengaluru,2026-09-16,51,No,Lower compliance score.
+Q00674,RFQ2782,ASUS Commercial,Servers,PowerEdge R760,66,768074,USD,15,5,30180,No,Yes,5,21,Net 15,4,3.4,8,95,66,Yes,USA,Pune,2026-08-22,79,No,Higher delivery time.
+Q00675,RFQ1167,Oracle,Servers,ThinkSystem SR650,65,1195029,INR,7,12,26014,Yes,No,4,27,Net 60,24,3.5,28,70,100,Yes,Germany,Noida,2026-09-07,25,No,Higher delivery time.
+Q00676,RFQ9199,Lenovo Enterprise,Storage,PowerStore,61,672541,USD,15,12,9917,Yes,No,1,41,Net 30,8,3.8,18,100,69,No,Germany,Bengaluru,2026-09-19,6,No,Competitive but not the best overall value.
+Q00677,RFQ9735,Cisco,Networking,FortiGate Firewall,53,186261,INR,2,12,21939,Yes,Yes,2,25,Net 15,4,4.5,5,98,76,No,Singapore,Chennai,2026-09-02,30,Yes,Strong commercial terms with low procurement risk.
+Q00678,RFQ5785,HCLTech,Storage,FlashArray,99,883416,INR,5,12,7034,No,No,1,38,Net 30,12,4.5,4,73,65,No,India,Hyderabad,2026-09-07,24,No,Higher delivery time.
+Q00679,RFQ4502,Redington,Laptops,Latitude 7450,97,129121,INR,15,12,23693,Yes,Yes,1,38,100% Advance,4,4.6,10,74,86,No,USA,Pune,2026-07-30,78,No,Higher delivery time.
+Q00680,RFQ8937,Dell Technologies,Networking,Catalyst Switch,16,223400,INR,15,12,13332,No,Yes,5,28,100% Advance,8,4.1,21,79,84,Yes,Singapore,Noida,2026-09-06,48,No,Lower compliance score.
+Q00681,RFQ5818,Oracle,Cloud Services,Storage,48,435100,USD,0,12,40361,Yes,No,1,25,30% Advance + Net 30,12,4.8,34,99,62,Yes,Japan,Bengaluru,2026-08-10,78,No,Competitive but not the best overall value.
+Q00682,RFQ5718,NetApp,Monitors,24-inch IPS,68,51240,USD,0,5,25306,No,Yes,4,40,Net 30,24,3.6,22,94,64,No,USA,Mumbai,2026-09-24,57,No,Lower compliance score.
+Q00683,RFQ9726,Redington,Monitors,24-inch IPS,97,36326,INR,7,5,37049,Yes,Yes,5,30,30% Advance + Net 30,8,4.2,26,96,96,No,USA,Hyderabad,2026-08-08,70,No,Competitive but not the best overall value.
+Q00684,RFQ3897,Pure Storage,Servers,ThinkSystem SR650,88,902039,INR,10,18,4120,No,Yes,5,5,Net 45,4,3.4,20,92,93,No,Germany,Pune,2026-09-02,89,No,Lower compliance score.
+Q00685,RFQ7702,Google Cloud,Laptops,ThinkPad T16,108,149071,INR,0,12,11826,Yes,No,4,14,Net 30,4,4.9,30,96,85,No,Germany,Noida,2026-08-18,80,No,Commercial risk requires review.
+Q00686,RFQ3798,Oracle,Servers,PowerEdge R760,28,867732,USD,15,18,29089,No,No,4,23,Net 60,12,4.9,5,80,78,Yes,USA,Pune,2026-08-26,63,No,Commercial risk requires review.
+Q00687,RFQ3722,NetApp,Monitors,27-inch QHD,75,29245,USD,2,18,12434,No,No,3,15,Net 60,12,4.2,12,96,95,No,Japan,Bengaluru,2026-07-26,32,No,Lower compliance score.
+Q00688,RFQ3859,Lenovo Enterprise,Cloud Services,Storage,70,428951,USD,0,12,14558,Yes,Yes,3,27,Net 45,4,3.3,20,96,67,No,Germany,Mumbai,2026-08-14,65,No,Lower compliance score.
+Q00689,RFQ8777,Wipro,Servers,ThinkSystem SR650,49,833594,USD,2,18,40915,Yes,No,5,3,Net 30,12,4.8,31,89,73,No,Germany,Mumbai,2026-08-08,71,No,Competitive but not the best overall value.
+Q00690,RFQ3375,Infosys,Storage,AFF A250,91,654758,INR,12,12,42945,No,Yes,5,41,Net 60,12,4.2,22,72,82,No,India,Mumbai,2026-08-18,6,No,Lower compliance score.
+Q00691,RFQ3254,HCLTech,Monitors,27-inch QHD,81,45870,INR,10,5,44235,No,Yes,5,12,Net 15,24,4.4,12,73,87,Yes,Germany,Bengaluru,2026-08-28,66,No,Higher delivery time.
+Q00692,RFQ6473,Ingram Micro,Servers,ThinkSystem SR650,82,694934,USD,10,5,47253,No,Yes,1,18,Net 45,4,3.8,33,97,90,Yes,USA,Bengaluru,2026-09-22,91,No,Commercial risk requires review.
+Q00693,RFQ5203,Wipro,Monitors,24-inch IPS,69,63897,USD,15,18,15233,No,Yes,3,13,Net 30,8,4.7,24,95,78,No,India,Hyderabad,2026-07-15,77,No,Lower compliance score.
+Q00694,RFQ1254,HPE,Laptops,EliteBook 860,114,93020,INR,2,18,8609,No,Yes,4,36,100% Advance,24,4.6,34,73,74,Yes,USA,Bengaluru,2026-08-14,68,No,Higher delivery time.
+Q00695,RFQ1824,Lenovo Enterprise,Laptops,Latitude 7450,28,91198,USD,0,12,8223,Yes,No,2,22,Net 30,24,3.3,8,77,64,No,Japan,Bengaluru,2026-08-22,31,No,Lower compliance score.
+Q00696,RFQ9561,Microsoft,Laptops,Latitude 7450,3,127023,INR,12,5,36871,Yes,Yes,3,9,Net 15,4,4.4,30,94,85,No,Japan,Mumbai,2026-08-23,72,No,Lower compliance score.
+Q00697,RFQ7384,HCLTech,Storage,FlashArray,113,1533878,INR,0,18,2295,Yes,No,3,36,100% Advance,8,3.6,18,99,90,Yes,India,Chennai,2026-07-27,42,No,Competitive but not the best overall value.
+Q00698,RFQ2480,Redington,Storage,AFF A250,36,463028,USD,0,12,32091,Yes,Yes,1,33,100% Advance,8,4.4,10,84,60,Yes,USA,Noida,2026-09-23,52,No,Commercial risk requires review.
+Q00699,RFQ7912,Infosys,Cloud Services,Compute,142,620438,USD,0,5,11761,Yes,Yes,3,26,100% Advance,8,4.9,5,77,97,No,India,Pune,2026-09-25,62,No,Higher delivery time.
+Q00700,RFQ1883,Google Cloud,Networking,FortiGate Firewall,123,172040,INR,10,5,35095,No,No,2,24,Net 30,4,4.5,33,92,79,No,India,Mumbai,2026-08-07,87,No,Lower compliance score.
+Q00701,RFQ1372,Infosys,Servers,ProLiant DL380,91,1179585,USD,0,18,9683,No,No,5,15,Net 15,4,4,20,78,68,No,Singapore,Mumbai,2026-08-29,19,No,Commercial risk requires review.
+Q00702,RFQ2521,HCLTech,Servers,ProLiant DL380,145,1199030,USD,12,5,45337,Yes,No,2,30,Net 15,4,3.3,29,71,84,No,Japan,Chennai,2026-08-08,60,No,Competitive but not the best overall value.
+Q00703,RFQ5364,Ingram Micro,Servers,PowerEdge R760,3,333586,USD,12,12,28050,Yes,Yes,5,38,Net 30,24,3.7,7,99,77,No,Japan,Hyderabad,2026-08-04,52,No,Lower compliance score.
+Q00704,RFQ7669,NetApp,Software Licenses,Microsoft 365,80,46049,INR,12,12,40746,No,No,3,11,Net 60,4,4.8,28,85,64,No,USA,Pune,2026-08-29,21,No,Lower compliance score.
+Q00705,RFQ1806,Ingram Micro,Servers,PowerEdge R760,25,426811,INR,10,5,35691,No,Yes,5,32,Net 30,8,3.9,35,76,80,No,India,Chennai,2026-07-15,59,No,Lower compliance score.
+Q00706,RFQ6321,IBM,Software Licenses,VMware,30,130970,USD,2,12,994,No,Yes,5,6,Net 30,4,5,3,71,85,Yes,Singapore,Pune,2026-09-09,27,No,Commercial risk requires review.
+Q00707,RFQ6605,Cisco,Servers,ThinkSystem SR650,106,1144447,USD,12,12,47561,Yes,No,1,22,Net 30,12,4.1,15,84,61,No,India,Bengaluru,2026-09-25,41,No,Competitive but not the best overall value.
+Q00708,RFQ9075,Acer Business,Monitors,24-inch IPS,5,36027,INR,2,12,33779,Yes,No,4,40,30% Advance + Net 30,24,4.4,24,78,72,Yes,USA,Chennai,2026-08-19,55,No,Lower compliance score.
+Q00709,RFQ7369,Acer Business,Software Licenses,Microsoft 365,59,136218,USD,0,12,10132,No,No,5,39,Net 45,24,4.3,30,87,96,No,Germany,Mumbai,2026-07-27,9,No,Higher delivery time.
+Q00710,RFQ8265,Tech Mahindra,Software Licenses,VMware,119,76555,INR,7,12,29607,Yes,Yes,4,44,Net 45,12,3.4,25,83,65,Yes,Germany,Pune,2026-09-24,14,No,Commercial risk requires review.
+Q00711,RFQ5465,HP Enterprise,Cloud Services,Managed Kubernetes,22,536441,USD,10,5,31255,Yes,Yes,4,16,30% Advance + Net 30,8,3.5,10,98,81,No,USA,Bengaluru,2026-07-27,30,No,Higher delivery time.
+Q00712,RFQ3708,ASUS Commercial,Storage,PowerStore,85,1620816,USD,10,18,49332,No,Yes,3,4,Net 30,8,4.3,17,97,97,No,Japan,Bengaluru,2026-09-11,18,No,Higher delivery time.
+Q00713,RFQ6349,HPE,Networking,Aruba Switch,41,42153,INR,2,12,44103,Yes,No,5,33,Net 30,12,3.8,35,77,71,Yes,Japan,Bengaluru,2026-09-28,45,No,Competitive but not the best overall value.
+Q00714,RFQ8613,HPE,Software Licenses,Microsoft 365,23,218123,INR,2,12,18275,Yes,Yes,1,21,30% Advance + Net 30,8,3.9,19,82,92,No,Germany,Hyderabad,2026-08-21,14,No,Lower compliance score.
+Q00715,RFQ7779,Pure Storage,Software Licenses,VMware,63,193340,INR,2,18,13278,No,No,1,40,30% Advance + Net 30,8,4.5,5,84,73,Yes,Singapore,Pune,2026-07-18,72,No,Higher delivery time.
+Q00716,RFQ1926,HPE,Laptops,ThinkPad T16,101,119910,INR,5,18,5881,Yes,No,3,5,30% Advance + Net 30,4,4.2,20,73,70,Yes,Japan,Pune,2026-09-26,88,No,Higher delivery time.
+Q00717,RFQ6114,IBM,Servers,PowerEdge R760,57,585094,USD,0,5,10926,No,No,4,28,Net 15,12,4.3,26,86,96,Yes,Singapore,Pune,2026-08-27,36,No,Lower compliance score.
+Q00718,RFQ9662,Wipro,Storage,FlashArray,132,1422755,INR,5,5,37827,Yes,Yes,4,17,Net 60,4,4.2,23,95,93,Yes,India,Chennai,2026-08-18,15,No,Higher delivery time.
+Q00719,RFQ5450,Lenovo Enterprise,Networking,Aruba Switch,101,327406,INR,10,5,16961,Yes,No,4,8,30% Advance + Net 30,8,3.4,10,82,60,Yes,India,Noida,2026-09-24,39,No,Lower compliance score.
+Q00720,RFQ3156,Tech Mahindra,Monitors,24-inch IPS,38,64758,USD,15,5,48598,No,Yes,5,45,100% Advance,8,4,30,87,64,Yes,Japan,Bengaluru,2026-09-02,61,No,Commercial risk requires review.
+Q00721,RFQ3363,Infosys,Software Licenses,Windows Server,35,92590,USD,0,12,8113,Yes,No,5,10,Net 30,24,4.8,18,87,87,No,Japan,Mumbai,2026-09-02,75,No,Lower compliance score.
+Q00722,RFQ5693,AWS,Cloud Services,Compute,144,493102,INR,12,5,43291,No,No,2,3,Net 60,4,3.5,29,74,71,No,USA,Chennai,2026-08-12,12,No,Commercial risk requires review.
+Q00723,RFQ2419,HPE,Storage,FlashArray,25,585970,USD,0,12,25771,Yes,No,3,44,Net 15,12,3.9,33,85,80,Yes,Japan,Hyderabad,2026-08-13,68,No,Higher delivery time.
+Q00724,RFQ4145,Microsoft,Software Licenses,Microsoft 365,26,41682,USD,5,12,49272,Yes,Yes,4,7,Net 60,8,4.3,6,80,71,No,USA,Noida,2026-08-17,49,No,Competitive but not the best overall value.
+Q00725,RFQ3586,NetApp,Servers,PowerEdge R760,80,701949,INR,5,12,5595,No,No,4,26,Net 45,24,4.8,9,93,95,Yes,India,Mumbai,2026-09-23,32,Yes,Strong commercial terms with low procurement risk.
+Q00726,RFQ3781,AWS,Networking,Aruba Switch,124,478922,USD,2,5,44108,No,Yes,5,41,30% Advance + Net 30,8,5,14,95,76,Yes,USA,Chennai,2026-07-18,56,No,Higher delivery time.
+Q00727,RFQ1681,Dell Technologies,Networking,FortiGate Firewall,33,348723,INR,10,12,14068,Yes,Yes,1,37,30% Advance + Net 30,24,3.6,30,98,75,Yes,USA,Pune,2026-07-18,68,No,Commercial risk requires review.
+Q00728,RFQ6145,HCLTech,Cloud Services,Managed Kubernetes,59,141636,INR,7,12,36609,No,No,4,40,100% Advance,12,3.8,5,86,76,Yes,Germany,Hyderabad,2026-07-21,54,No,Commercial risk requires review.
+Q00729,RFQ6824,NetApp,Storage,PowerStore,35,1650534,USD,5,12,10129,No,Yes,2,45,Net 45,12,5,9,94,70,No,India,Noida,2026-07-20,46,No,Lower compliance score.
+Q00730,RFQ1948,HPE,Networking,Aruba Switch,63,164070,INR,12,18,26952,Yes,Yes,2,7,30% Advance + Net 30,12,3.8,30,76,93,Yes,Singapore,Chennai,2026-09-11,88,No,Higher delivery time.
+Q00731,RFQ3299,Dell Technologies,Networking,Catalyst Switch,19,65711,INR,12,5,34267,Yes,No,4,27,Net 15,24,3.7,18,87,93,No,USA,Mumbai,2026-09-21,35,No,Competitive but not the best overall value.
+Q00732,RFQ1189,HCLTech,Cloud Services,Storage,25,781960,INR,5,18,49600,No,Yes,2,32,Net 60,12,3.6,33,76,83,Yes,Singapore,Noida,2026-08-07,88,No,Commercial risk requires review.
+Q00733,RFQ1003,Microsoft,Laptops,EliteBook 860,100,176284,USD,12,18,3055,No,No,5,9,Net 60,4,4.9,22,92,76,Yes,USA,Mumbai,2026-08-19,38,No,Competitive but not the best overall value.
+Q00734,RFQ9497,Acer Business,Software Licenses,Windows Server,140,82088,USD,2,18,5626,No,Yes,5,10,Net 15,24,3.9,17,81,96,Yes,Singapore,Mumbai,2026-09-28,80,No,Commercial risk requires review.
+Q00735,RFQ3126,Ingram Micro,Networking,FortiGate Firewall,48,468755,INR,7,5,45974,No,Yes,3,19,30% Advance + Net 30,12,3.5,32,80,86,Yes,Japan,Hyderabad,2026-07-22,79,No,Higher delivery time.
+Q00736,RFQ9880,Lenovo Enterprise,Networking,Aruba Switch,21,274229,INR,5,5,21102,Yes,No,1,33,100% Advance,12,3.5,17,79,81,No,India,Hyderabad,2026-09-15,49,No,Higher delivery time.
+Q00737,RFQ5656,Dell Technologies,Cloud Services,Managed Kubernetes,72,838827,INR,2,18,39416,Yes,No,3,13,Net 15,24,4.5,6,100,86,Yes,Germany,Chennai,2026-07-15,93,No,Higher delivery time.
+Q00738,RFQ5677,Oracle,Servers,ProLiant DL380,74,199667,USD,12,12,30452,No,No,2,13,100% Advance,8,3.2,12,87,65,No,Germany,Hyderabad,2026-08-14,82,No,Commercial risk requires review.
+Q00739,RFQ9670,Redington,Software Licenses,VMware,74,185725,USD,0,5,38497,Yes,No,5,16,30% Advance + Net 30,24,4.7,11,74,70,Yes,Singapore,Chennai,2026-09-23,54,No,Lower compliance score.
+Q00740,RFQ1199,Microsoft,Networking,FortiGate Firewall,29,419152,INR,12,5,7096,No,No,4,29,Net 45,12,4.7,12,79,84,Yes,Singapore,Hyderabad,2026-07-30,70,No,Lower compliance score.
+Q00741,RFQ3839,HCLTech,Software Licenses,Microsoft 365,97,234354,USD,2,5,263,No,Yes,1,38,Net 60,8,3.6,13,71,78,Yes,India,Noida,2026-09-18,86,No,Lower compliance score.
+Q00742,RFQ6877,Oracle,Software Licenses,VMware,114,70353,USD,0,12,7575,No,Yes,2,6,Net 30,4,4.4,31,77,97,Yes,Singapore,Noida,2026-08-27,54,No,Lower compliance score.
+Q00743,RFQ8834,Redington,Cloud Services,Compute,26,484769,INR,5,18,22251,No,Yes,4,35,Net 15,24,4.8,22,94,76,Yes,India,Noida,2026-09-27,81,No,Competitive but not the best overall value.
+Q00744,RFQ7085,ASUS Commercial,Software Licenses,VMware,114,133238,INR,7,12,42837,Yes,Yes,4,9,Net 60,12,4,10,89,86,No,USA,Mumbai,2026-09-04,24,No,Competitive but not the best overall value.
+Q00745,RFQ3242,HCLTech,Servers,ProLiant DL380,137,1012203,USD,12,5,46975,Yes,Yes,2,23,100% Advance,4,4.8,30,78,76,No,USA,Chennai,2026-08-04,67,No,Commercial risk requires review.
+Q00746,RFQ5663,Wipro,Cloud Services,Storage,93,140015,INR,5,5,4485,Yes,Yes,4,32,Net 60,12,3.4,8,96,66,No,Japan,Pune,2026-09-17,58,No,Lower compliance score.
+Q00747,RFQ4089,Oracle,Cloud Services,Storage,31,396118,USD,10,5,6704,Yes,No,4,42,Net 45,8,3.7,14,86,80,No,Singapore,Bengaluru,2026-09-16,53,No,Commercial risk requires review.
+Q00748,RFQ7810,Acer Business,Cloud Services,Storage,37,857994,USD,15,5,33921,No,Yes,1,19,Net 15,12,5,19,80,67,No,Japan,Mumbai,2026-08-13,95,No,Commercial risk requires review.
+Q00749,RFQ1980,HP Enterprise,Laptops,Latitude 7450,44,147897,INR,5,5,21610,Yes,No,4,42,100% Advance,4,4.6,13,99,82,No,Japan,Bengaluru,2026-08-23,59,No,Competitive but not the best overall value.
+Q00750,RFQ9543,Cisco,Servers,PowerEdge R760,125,938803,USD,2,5,16646,Yes,No,1,26,Net 15,24,3.3,7,72,80,Yes,India,Pune,2026-09-28,10,No,Competitive but not the best overall value.
+Q00751,RFQ3433,HPE,Cloud Services,Managed Kubernetes,23,521496,INR,10,12,40103,Yes,Yes,2,34,30% Advance + Net 30,24,3.8,27,72,73,No,USA,Hyderabad,2026-09-04,53,No,Competitive but not the best overall value.
+Q00752,RFQ1424,NetApp,Laptops,Latitude 7450,50,101354,INR,2,18,14600,No,Yes,5,36,Net 45,24,5,15,80,78,Yes,Germany,Mumbai,2026-09-06,77,No,Higher delivery time.
+Q00753,RFQ9554,HCLTech,Monitors,32-inch 4K,122,47689,INR,5,5,9665,Yes,Yes,4,30,Net 30,12,3.2,4,70,87,Yes,India,Chennai,2026-09-05,62,No,Higher delivery time.
+Q00754,RFQ1504,Tech Mahindra,Servers,ThinkSystem SR650,119,1033246,USD,7,12,21922,Yes,No,1,9,Net 15,8,4.9,9,95,74,No,Singapore,Chennai,2026-08-05,49,No,Lower compliance score.
+Q00755,RFQ7838,Tech Mahindra,Servers,ThinkSystem SR650,123,1004829,USD,7,5,17832,Yes,Yes,3,5,Net 15,12,3.4,24,70,67,Yes,India,Mumbai,2026-08-16,19,No,Lower compliance score.
+Q00756,RFQ2215,HPE,Laptops,EliteBook 860,127,115417,INR,12,12,24462,Yes,No,1,31,Net 30,8,3.7,23,95,79,Yes,Singapore,Bengaluru,2026-08-08,61,No,Commercial risk requires review.
+Q00757,RFQ5694,Microsoft,Networking,Catalyst Switch,125,37911,USD,2,12,34210,No,Yes,5,9,Net 60,12,4,6,98,77,No,USA,Noida,2026-08-21,88,No,Higher delivery time.
+Q00758,RFQ7083,Lenovo Enterprise,Laptops,ThinkPad T16,96,94789,INR,5,12,9343,Yes,Yes,5,37,Net 15,24,3.8,33,84,78,No,USA,Hyderabad,2026-09-10,82,No,Higher delivery time.
+Q00759,RFQ7361,Google Cloud,Servers,PowerEdge R760,69,526759,INR,5,5,33708,No,Yes,2,36,Net 45,8,3.5,31,99,72,Yes,USA,Pune,2026-09-01,19,No,Higher delivery time.
+Q00760,RFQ1433,ASUS Commercial,Networking,FortiGate Firewall,146,203006,INR,0,18,20925,Yes,No,5,32,Net 30,12,3.4,34,95,71,Yes,Japan,Bengaluru,2026-08-17,80,No,Commercial risk requires review.
+Q00761,RFQ8019,IBM,Software Licenses,Microsoft 365,75,220611,USD,12,12,33679,Yes,No,5,35,Net 15,12,4.3,17,84,63,Yes,USA,Pune,2026-08-24,31,No,Lower compliance score.
+Q00762,RFQ2981,HP Enterprise,Networking,Aruba Switch,49,337631,USD,15,12,33368,Yes,Yes,3,37,Net 15,4,3.4,3,74,87,No,Germany,Bengaluru,2026-07-31,80,No,Commercial risk requires review.
+Q00763,RFQ3955,Tech Mahindra,Monitors,27-inch QHD,31,31102,USD,15,18,35001,Yes,Yes,2,8,Net 45,12,4,27,77,85,No,India,Mumbai,2026-08-27,62,No,Higher delivery time.
+Q00764,RFQ7461,Dell Technologies,Software Licenses,VMware,114,156260,USD,12,12,6757,No,No,5,20,30% Advance + Net 30,4,3.7,32,71,64,Yes,USA,Pune,2026-08-10,52,No,Competitive but not the best overall value.
+Q00765,RFQ2748,Dell Technologies,Software Licenses,VMware,129,148262,USD,10,18,18377,No,No,5,33,Net 60,12,3.8,10,78,92,No,Singapore,Bengaluru,2026-08-25,40,No,Lower compliance score.
+Q00766,RFQ2391,AWS,Software Licenses,Windows Server,111,77732,USD,10,12,48825,Yes,Yes,4,29,30% Advance + Net 30,24,4.4,34,89,88,No,USA,Chennai,2026-07-15,78,No,Commercial risk requires review.
+Q00767,RFQ6795,HP Enterprise,Software Licenses,VMware,120,109436,INR,5,18,45520,Yes,No,2,40,Net 60,4,4.9,14,98,90,No,Japan,Hyderabad,2026-09-20,9,Yes,Strong commercial terms with low procurement risk.
+Q00768,RFQ8430,ASUS Commercial,Servers,PowerEdge R760,134,889152,USD,10,12,44420,Yes,Yes,3,23,Net 30,12,4,7,70,62,Yes,India,Hyderabad,2026-07-24,52,No,Competitive but not the best overall value.
+Q00769,RFQ4413,Oracle,Laptops,Latitude 7450,47,113699,USD,2,5,18749,Yes,Yes,4,38,Net 60,8,4,26,97,77,No,India,Noida,2026-07-30,15,No,Commercial risk requires review.
+Q00770,RFQ1695,Tech Mahindra,Cloud Services,Storage,38,185676,USD,5,12,12401,Yes,Yes,3,5,Net 30,4,3.5,31,77,94,No,USA,Mumbai,2026-08-26,62,No,Higher delivery time.
+Q00771,RFQ1278,ASUS Commercial,Networking,Aruba Switch,150,86055,USD,15,18,41569,No,No,2,30,Net 15,24,4.3,33,85,61,Yes,India,Bengaluru,2026-08-14,74,No,Lower compliance score.
+Q00772,RFQ2556,Tech Mahindra,Servers,ProLiant DL380,88,517154,INR,15,12,30595,Yes,Yes,2,23,Net 15,12,5,7,93,65,No,USA,Hyderabad,2026-08-06,65,No,Commercial risk requires review.
+Q00773,RFQ8309,IBM,Storage,AFF A250,38,484168,INR,10,12,34860,Yes,Yes,5,43,Net 15,12,4.5,15,78,100,No,USA,Pune,2026-07-22,60,No,Higher delivery time.
+Q00774,RFQ8690,ASUS Commercial,Servers,ThinkSystem SR650,67,624653,USD,0,18,4614,Yes,Yes,2,5,Net 45,24,4.3,12,84,76,No,USA,Noida,2026-09-21,93,No,Higher delivery time.
+Q00775,RFQ7489,Lenovo Enterprise,Cloud Services,Managed Kubernetes,34,400092,USD,5,18,45873,No,No,2,5,Net 60,12,4.1,21,94,77,No,Singapore,Pune,2026-08-16,67,No,Lower compliance score.
+Q00776,RFQ2960,Tech Mahindra,Monitors,24-inch IPS,70,36536,USD,0,5,27510,Yes,Yes,4,18,Net 15,8,4.5,5,84,89,Yes,India,Mumbai,2026-08-31,77,No,Commercial risk requires review.
+Q00777,RFQ5481,HP Enterprise,Storage,PowerStore,140,1251974,USD,5,18,41306,No,Yes,4,35,100% Advance,12,4.9,12,70,62,No,Germany,Chennai,2026-08-04,22,No,Commercial risk requires review.
+Q00778,RFQ4564,HPE,Cloud Services,Managed Kubernetes,87,227882,INR,7,18,30518,Yes,No,3,29,Net 45,12,3.6,35,72,93,Yes,Japan,Hyderabad,2026-08-26,32,No,Competitive but not the best overall value.
+Q00779,RFQ4892,HP Enterprise,Monitors,24-inch IPS,27,16731,USD,5,18,36094,No,Yes,2,6,Net 60,12,4,18,90,72,Yes,Singapore,Noida,2026-07-20,10,No,Competitive but not the best overall value.
+Q00780,RFQ2554,HCLTech,Cloud Services,Managed Kubernetes,55,139528,USD,10,5,12728,Yes,No,1,3,Net 15,8,4.1,18,84,80,No,India,Bengaluru,2026-09-04,62,No,Commercial risk requires review.
+Q00781,RFQ4068,Cisco,Servers,ProLiant DL380,6,382673,INR,0,12,16023,No,No,4,31,30% Advance + Net 30,24,4,14,100,82,No,Japan,Hyderabad,2026-08-31,68,No,Competitive but not the best overall value.
+Q00782,RFQ1690,Dell Technologies,Storage,AFF A250,53,627859,USD,12,5,8418,No,Yes,3,3,30% Advance + Net 30,4,4.2,26,87,62,Yes,Germany,Hyderabad,2026-09-09,36,No,Commercial risk requires review.
+Q00783,RFQ4153,Dell Technologies,Storage,FlashArray,40,884624,INR,5,5,50,No,Yes,2,23,100% Advance,4,4.9,34,83,92,Yes,India,Noida,2026-08-22,17,No,Higher delivery time.
+Q00784,RFQ7238,Infosys,Servers,ProLiant DL380,13,511381,USD,0,12,38171,No,Yes,1,39,100% Advance,4,3.2,12,97,61,No,USA,Chennai,2026-07-26,16,No,Lower compliance score.
+Q00785,RFQ2074,Oracle,Monitors,27-inch QHD,21,25626,USD,0,5,45739,Yes,No,2,40,Net 45,8,4.4,21,95,65,No,USA,Hyderabad,2026-08-31,48,No,Lower compliance score.
+Q00786,RFQ2629,Google Cloud,Monitors,32-inch 4K,84,60247,USD,7,12,14065,No,No,2,16,Net 60,12,3.4,18,95,61,Yes,Japan,Noida,2026-08-04,26,No,Lower compliance score.
+Q00787,RFQ3914,Dell Technologies,Storage,PowerStore,34,1746777,INR,0,5,19538,No,Yes,1,42,Net 15,12,3.3,19,78,97,Yes,Germany,Bengaluru,2026-09-15,95,No,Higher delivery time.
+Q00788,RFQ3636,Ingram Micro,Servers,ProLiant DL380,13,1136419,INR,2,18,46969,No,No,2,36,100% Advance,4,4.2,19,96,82,No,India,Chennai,2026-08-14,7,No,Lower compliance score.
+Q00789,RFQ6279,Google Cloud,Monitors,24-inch IPS,26,24143,USD,0,5,37570,Yes,Yes,4,25,Net 15,24,3.9,13,71,80,Yes,USA,Pune,2026-09-17,20,No,Higher delivery time.
+Q00790,RFQ2013,Acer Business,Monitors,32-inch 4K,144,54174,USD,15,18,43686,Yes,No,1,7,Net 45,8,3.3,15,79,99,No,Germany,Pune,2026-07-31,67,No,Commercial risk requires review.
+Q00791,RFQ3425,HPE,Storage,FlashArray,104,846092,USD,7,18,49356,Yes,No,2,28,Net 60,24,4.8,29,73,83,Yes,India,Chennai,2026-09-20,33,No,Competitive but not the best overall value.
+Q00792,RFQ7589,Pure Storage,Laptops,EliteBook 860,100,70096,INR,12,12,49954,No,No,2,9,30% Advance + Net 30,4,3.8,22,93,87,No,Germany,Mumbai,2026-09-17,46,No,Higher delivery time.
+Q00793,RFQ7677,Redington,Servers,PowerEdge R760,61,1005775,USD,7,18,15027,No,Yes,3,8,30% Advance + Net 30,8,3.4,7,76,76,Yes,Singapore,Mumbai,2026-08-16,49,No,Higher delivery time.
+Q00794,RFQ2874,IBM,Cloud Services,Managed Kubernetes,97,797941,USD,7,5,24492,Yes,No,2,21,30% Advance + Net 30,24,5,9,97,98,No,USA,Mumbai,2026-09-09,30,Yes,Strong commercial terms with low procurement risk.
+Q00795,RFQ8635,Lenovo Enterprise,Networking,Catalyst Switch,113,609223,INR,0,18,10097,Yes,Yes,5,42,Net 60,8,4.5,21,78,91,No,USA,Chennai,2026-08-22,50,No,Lower compliance score.
+Q00796,RFQ4234,Redington,Laptops,ThinkPad T16,136,112304,INR,10,12,40237,No,Yes,5,42,100% Advance,4,3.7,9,99,92,No,Singapore,Chennai,2026-09-04,24,No,Commercial risk requires review.
+Q00797,RFQ7293,Tech Mahindra,Storage,PowerStore,72,664066,USD,10,5,27935,No,No,2,17,Net 60,12,4.7,12,70,96,No,USA,Hyderabad,2026-09-18,83,No,Lower compliance score.
+Q00798,RFQ7202,HP Enterprise,Laptops,Latitude 7450,11,172512,INR,7,5,10722,No,Yes,3,3,100% Advance,12,4.7,21,84,69,No,Japan,Noida,2026-09-06,75,No,Commercial risk requires review.
+Q00799,RFQ5044,HCLTech,Laptops,Latitude 7450,61,111930,USD,7,12,9244,No,Yes,2,25,Net 60,24,3.5,23,89,75,No,India,Bengaluru,2026-08-16,16,No,Commercial risk requires review.
+Q00800,RFQ9950,Google Cloud,Networking,Catalyst Switch,31,423455,USD,12,18,1646,Yes,Yes,2,12,Net 60,8,3.2,33,79,84,No,Germany,Chennai,2026-09-25,70,No,Commercial risk requires review.
+Q00801,RFQ5811,HP Enterprise,Software Licenses,Microsoft 365,130,215869,USD,15,5,28436,Yes,Yes,1,12,30% Advance + Net 30,24,4.7,24,72,63,No,USA,Chennai,2026-08-07,94,No,Competitive but not the best overall value.
+Q00802,RFQ1586,Tech Mahindra,Networking,Catalyst Switch,147,496091,USD,7,12,6582,No,Yes,2,29,Net 15,12,4,10,78,74,Yes,USA,Bengaluru,2026-08-15,6,No,Commercial risk requires review.
+Q00803,RFQ9757,Lenovo Enterprise,Monitors,24-inch IPS,13,18346,USD,15,18,49743,Yes,Yes,2,45,Net 45,4,4.7,30,83,67,No,Germany,Hyderabad,2026-07-20,21,No,Competitive but not the best overall value.
+Q00804,RFQ1751,Dell Technologies,Networking,FortiGate Firewall,12,189654,INR,10,18,49362,Yes,Yes,4,26,100% Advance,4,5,27,81,84,Yes,USA,Hyderabad,2026-09-14,55,No,Lower compliance score.
+Q00805,RFQ2907,ASUS Commercial,Cloud Services,Storage,110,643496,INR,15,12,36255,No,Yes,1,6,30% Advance + Net 30,12,3.2,33,75,75,No,Japan,Mumbai,2026-09-17,87,No,Higher delivery time.
+Q00806,RFQ8883,Pure Storage,Cloud Services,Storage,92,766306,INR,2,18,12740,Yes,Yes,3,17,Net 30,8,4.1,16,99,81,Yes,Japan,Bengaluru,2026-09-27,5,No,Higher delivery time.
+Q00807,RFQ6670,Redington,Laptops,EliteBook 860,122,179336,INR,0,5,41083,No,Yes,2,38,Net 45,12,4.4,34,83,91,Yes,Japan,Bengaluru,2026-08-31,55,No,Competitive but not the best overall value.
+Q00808,RFQ5035,HPE,Laptops,Latitude 7450,35,108676,INR,5,18,3946,No,No,4,41,Net 45,12,4.2,31,86,84,Yes,Japan,Noida,2026-08-05,70,No,Higher delivery time.
+Q00809,RFQ4304,Google Cloud,Networking,Aruba Switch,82,628062,USD,0,5,38761,No,No,4,27,30% Advance + Net 30,24,4.3,30,77,98,Yes,Germany,Noida,2026-09-07,55,No,Commercial risk requires review.
+Q00810,RFQ7693,Dell Technologies,Software Licenses,Microsoft 365,79,76206,INR,5,18,20647,Yes,Yes,5,17,Net 15,8,3.7,9,81,80,Yes,Germany,Mumbai,2026-07-21,46,No,Commercial risk requires review.
+Q00811,RFQ2018,Acer Business,Networking,Catalyst Switch,7,637565,INR,7,18,19183,No,No,3,29,100% Advance,4,3.6,28,77,62,Yes,Singapore,Noida,2026-08-03,32,No,Lower compliance score.
+Q00812,RFQ8638,Oracle,Software Licenses,Windows Server,122,96023,INR,10,18,28694,No,Yes,5,24,Net 45,4,4.1,19,80,62,No,Japan,Hyderabad,2026-07-31,74,No,Commercial risk requires review.
+Q00813,RFQ2142,Redington,Cloud Services,Storage,110,414224,INR,7,12,6676,Yes,No,3,15,Net 15,4,4.5,4,91,92,Yes,Japan,Bengaluru,2026-08-10,44,No,Lower compliance score.
+Q00814,RFQ4503,ASUS Commercial,Monitors,27-inch QHD,116,33841,USD,2,18,3034,No,No,4,4,Net 15,4,4.7,18,70,86,Yes,India,Pune,2026-07-19,47,No,Competitive but not the best overall value.
+Q00815,RFQ7730,Ingram Micro,Software Licenses,Windows Server,83,191325,INR,15,5,24204,No,No,2,21,30% Advance + Net 30,4,3.3,23,88,88,Yes,India,Chennai,2026-09-10,76,No,Higher delivery time.
+Q00816,RFQ2774,Tech Mahindra,Cloud Services,Storage,123,321572,USD,5,18,36742,Yes,No,2,30,Net 45,12,4.8,27,72,86,Yes,Germany,Pune,2026-09-09,5,No,Competitive but not the best overall value.
+Q00817,RFQ1219,Microsoft,Servers,PowerEdge R760,79,702401,INR,5,5,27048,Yes,Yes,4,12,100% Advance,12,4.3,25,70,82,No,Japan,Bengaluru,2026-07-27,94,No,Competitive but not the best overall value.
+Q00818,RFQ3980,NetApp,Storage,AFF A250,45,1026505,USD,5,18,3229,Yes,Yes,5,4,Net 30,4,4.6,26,100,61,Yes,India,Bengaluru,2026-09-26,13,Yes,Strong commercial terms with low procurement risk.
+Q00819,RFQ3734,HPE,Networking,Catalyst Switch,60,560386,INR,15,18,40556,Yes,Yes,1,12,Net 30,12,3.3,3,71,81,Yes,Germany,Mumbai,2026-09-20,41,No,Lower compliance score.
+Q00820,RFQ7190,IBM,Laptops,EliteBook 860,67,176181,INR,15,5,34442,Yes,Yes,1,23,30% Advance + Net 30,8,4.3,23,93,89,No,USA,Noida,2026-07-23,82,No,Competitive but not the best overall value.
+Q00821,RFQ4541,Tech Mahindra,Storage,FlashArray,119,262283,INR,5,18,25830,No,No,5,41,Net 45,12,3.9,6,92,83,No,USA,Noida,2026-08-05,93,No,Commercial risk requires review.
+Q00822,RFQ1406,NetApp,Servers,PowerEdge R760,77,405754,USD,5,18,29387,Yes,Yes,5,6,Net 30,12,4.9,26,81,72,No,Japan,Noida,2026-07-29,15,No,Competitive but not the best overall value.
+Q00823,RFQ4151,Google Cloud,Software Licenses,VMware,74,49272,INR,2,12,28118,Yes,Yes,2,19,100% Advance,12,4.2,6,93,82,Yes,USA,Mumbai,2026-09-26,63,No,Competitive but not the best overall value.
+Q00824,RFQ1366,ASUS Commercial,Software Licenses,Windows Server,41,140985,USD,7,18,9165,Yes,Yes,4,10,Net 30,8,4.5,25,89,91,Yes,USA,Bengaluru,2026-08-24,52,No,Lower compliance score.
+Q00825,RFQ3100,Lenovo Enterprise,Software Licenses,Microsoft 365,113,100829,USD,12,5,34248,Yes,No,5,41,Net 15,8,4.3,25,77,62,Yes,USA,Chennai,2026-08-13,19,No,Commercial risk requires review.
+Q00826,RFQ5948,Tech Mahindra,Cloud Services,Storage,100,742905,INR,5,12,38445,Yes,No,1,42,Net 60,4,3.5,14,79,63,No,Germany,Chennai,2026-09-28,49,No,Lower compliance score.
+Q00827,RFQ7973,AWS,Networking,Catalyst Switch,12,475275,INR,2,12,32731,No,Yes,3,42,Net 60,24,3.3,10,96,67,Yes,Singapore,Chennai,2026-07-18,6,No,Competitive but not the best overall value.
+Q00828,RFQ4946,HPE,Laptops,EliteBook 860,22,106422,INR,5,18,23850,No,Yes,3,31,30% Advance + Net 30,12,3.2,21,79,91,Yes,USA,Hyderabad,2026-07-24,21,No,Competitive but not the best overall value.
+Q00829,RFQ7174,HP Enterprise,Monitors,27-inch QHD,5,46917,INR,10,18,42785,No,No,5,20,Net 15,4,4.5,3,75,80,No,Germany,Noida,2026-09-07,63,No,Competitive but not the best overall value.
+Q00830,RFQ2814,HP Enterprise,Cloud Services,Managed Kubernetes,115,878065,USD,12,12,42174,No,Yes,2,39,Net 45,8,3.3,21,94,75,No,Germany,Hyderabad,2026-09-16,49,No,Higher delivery time.
+Q00831,RFQ7916,Ingram Micro,Networking,Catalyst Switch,45,71785,INR,12,18,4250,No,Yes,3,21,Net 30,4,4.4,35,89,97,No,Japan,Pune,2026-09-11,50,No,Commercial risk requires review.
+Q00832,RFQ7495,Redington,Cloud Services,Storage,60,144578,USD,2,12,36788,Yes,No,3,6,Net 60,24,4.8,13,80,71,No,Singapore,Noida,2026-09-25,22,No,Commercial risk requires review.
+Q00833,RFQ2641,Google Cloud,Storage,PowerStore,93,945400,USD,10,12,1016,Yes,Yes,2,33,Net 60,12,4.2,13,98,100,No,India,Hyderabad,2026-07-26,95,No,Higher delivery time.
+Q00834,RFQ7754,Oracle,Networking,Aruba Switch,14,465046,INR,2,5,18871,No,No,3,27,Net 30,12,3.9,22,87,71,Yes,India,Noida,2026-07-18,30,No,Commercial risk requires review.
+Q00835,RFQ6237,Pure Storage,Laptops,Latitude 7450,6,151135,INR,12,5,35111,Yes,Yes,2,44,Net 15,8,4.5,8,79,60,Yes,Germany,Pune,2026-08-17,84,No,Competitive but not the best overall value.
+Q00836,RFQ4732,Acer Business,Networking,FortiGate Firewall,99,336001,USD,5,18,38652,Yes,Yes,1,43,30% Advance + Net 30,24,4.9,11,88,95,No,Germany,Pune,2026-08-17,5,No,Competitive but not the best overall value.
+Q00837,RFQ9613,Microsoft,Monitors,32-inch 4K,55,15694,USD,7,5,49578,Yes,Yes,1,10,Net 45,24,4.5,32,82,73,No,USA,Noida,2026-07-28,67,No,Commercial risk requires review.
+Q00838,RFQ1543,IBM,Laptops,EliteBook 860,93,155094,USD,15,18,20570,No,No,1,24,100% Advance,12,3.5,22,83,98,No,Germany,Mumbai,2026-08-10,89,No,Commercial risk requires review.
+Q00839,RFQ8830,Infosys,Monitors,24-inch IPS,77,45112,USD,2,12,185,Yes,Yes,3,31,Net 15,24,4.6,16,87,88,No,Singapore,Hyderabad,2026-08-18,30,No,Commercial risk requires review.
+Q00840,RFQ4956,Oracle,Servers,ProLiant DL380,22,319689,INR,15,12,44980,Yes,No,1,7,30% Advance + Net 30,24,4,19,78,72,Yes,Japan,Mumbai,2026-07-22,70,No,Competitive but not the best overall value.
+Q00841,RFQ4493,IBM,Servers,PowerEdge R760,58,1185181,INR,15,12,25068,No,Yes,4,20,30% Advance + Net 30,4,4.9,14,100,69,No,Singapore,Bengaluru,2026-07-31,20,Yes,Strong commercial terms with low procurement risk.
+Q00842,RFQ3099,Oracle,Storage,PowerStore,113,1752470,INR,10,18,25365,Yes,Yes,2,27,30% Advance + Net 30,4,3.4,29,87,99,No,India,Pune,2026-07-23,9,No,Competitive but not the best overall value.
+Q00843,RFQ2691,AWS,Cloud Services,Compute,149,639617,INR,7,12,18166,No,Yes,1,35,100% Advance,24,4.7,14,90,63,Yes,India,Bengaluru,2026-08-21,61,No,Lower compliance score.
+Q00844,RFQ7996,HPE,Servers,ProLiant DL380,1,980198,USD,10,12,28875,No,Yes,5,6,100% Advance,4,4.5,9,77,75,No,India,Hyderabad,2026-09-21,86,No,Lower compliance score.
+Q00845,RFQ8248,Lenovo Enterprise,Cloud Services,Storage,3,519759,INR,7,5,38079,Yes,No,3,5,Net 45,8,4.3,20,94,80,Yes,Germany,Bengaluru,2026-08-26,61,No,Commercial risk requires review.
+Q00846,RFQ2068,Dell Technologies,Storage,PowerStore,59,549844,INR,5,18,26326,Yes,No,3,39,Net 30,8,4.4,25,99,82,Yes,India,Chennai,2026-08-17,64,No,Commercial risk requires review.
+Q00847,RFQ5001,Tech Mahindra,Networking,FortiGate Firewall,38,392627,USD,7,5,21881,Yes,No,2,9,Net 30,4,5,7,96,76,No,USA,Bengaluru,2026-07-18,25,Yes,Strong commercial terms with low procurement risk.
+Q00848,RFQ6340,Dell Technologies,Servers,PowerEdge R760,88,558057,INR,5,5,49456,Yes,No,4,34,Net 15,8,4.2,32,89,67,Yes,Singapore,Bengaluru,2026-08-10,95,No,Competitive but not the best overall value.
+Q00849,RFQ1733,Cisco,Cloud Services,Managed Kubernetes,13,817782,USD,5,12,34811,Yes,Yes,2,23,Net 15,8,3.9,8,89,84,Yes,Singapore,Chennai,2026-09-14,95,No,Higher delivery time.
+Q00850,RFQ7169,HPE,Servers,PowerEdge R760,48,909704,USD,7,5,36036,Yes,No,4,37,Net 60,24,3.8,32,87,77,Yes,Germany,Mumbai,2026-09-11,5,No,Higher delivery time.
+Q00851,RFQ4936,Wipro,Cloud Services,Storage,99,581519,INR,10,18,39573,No,Yes,3,40,Net 45,24,4.1,35,99,60,Yes,Singapore,Noida,2026-09-25,7,No,Competitive but not the best overall value.
+Q00852,RFQ2395,AWS,Laptops,ThinkPad T16,23,106008,USD,2,5,6877,No,Yes,1,20,100% Advance,8,4.1,26,77,96,No,India,Chennai,2026-09-22,24,No,Competitive but not the best overall value.
+Q00853,RFQ5672,Cisco,Laptops,ThinkPad T16,137,118050,INR,7,18,36206,No,Yes,2,18,Net 45,4,3.3,18,77,86,Yes,Japan,Bengaluru,2026-08-03,14,No,Competitive but not the best overall value.
+Q00854,RFQ3102,Wipro,Monitors,27-inch QHD,48,21117,USD,10,5,5986,Yes,Yes,4,24,Net 30,8,4.1,19,78,68,Yes,USA,Mumbai,2026-08-24,46,No,Competitive but not the best overall value.
+Q00855,RFQ4389,Ingram Micro,Storage,AFF A250,143,272445,USD,10,18,5169,No,Yes,5,39,Net 30,24,4.6,15,91,97,No,Singapore,Mumbai,2026-07-27,87,No,Competitive but not the best overall value.
+Q00856,RFQ1461,ASUS Commercial,Laptops,Latitude 7450,57,147588,INR,0,18,25965,No,No,1,27,Net 45,12,4.9,17,85,64,Yes,Japan,Mumbai,2026-08-24,30,No,Higher delivery time.
+Q00857,RFQ4369,ASUS Commercial,Laptops,Latitude 7450,100,116909,INR,2,12,5266,No,Yes,3,5,Net 45,12,3.6,16,78,85,Yes,USA,Mumbai,2026-09-17,24,No,Commercial risk requires review.
+Q00858,RFQ6238,AWS,Laptops,ThinkPad T16,55,102742,INR,5,18,23327,Yes,No,1,38,Net 15,4,4.6,34,89,87,Yes,Japan,Pune,2026-09-17,68,No,Commercial risk requires review.
+Q00859,RFQ4981,Cisco,Servers,ThinkSystem SR650,127,262089,INR,5,5,15736,No,Yes,1,25,30% Advance + Net 30,24,4.2,15,85,82,No,Germany,Noida,2026-08-03,54,No,Competitive but not the best overall value.
+Q00860,RFQ6970,HPE,Networking,Aruba Switch,106,537102,USD,7,18,39001,No,No,1,41,Net 30,4,4.1,28,92,83,Yes,Singapore,Hyderabad,2026-07-17,75,No,Higher delivery time.
+Q00861,RFQ3652,IBM,Laptops,EliteBook 860,136,130878,INR,5,18,13524,No,No,4,28,Net 15,4,4.3,4,77,80,No,Singapore,Chennai,2026-07-22,19,No,Higher delivery time.
+Q00862,RFQ9371,ASUS Commercial,Storage,AFF A250,57,544677,USD,15,18,33771,Yes,Yes,5,3,Net 45,8,4.1,6,93,98,No,Germany,Bengaluru,2026-08-09,23,No,Lower compliance score.
+Q00863,RFQ8755,Pure Storage,Monitors,27-inch QHD,85,38322,USD,10,12,11272,Yes,Yes,2,10,Net 15,24,4.6,6,71,64,No,Japan,Noida,2026-07-30,32,No,Competitive but not the best overall value.
+Q00864,RFQ6900,Google Cloud,Software Licenses,Microsoft 365,49,120158,USD,0,12,32758,Yes,No,2,26,100% Advance,24,3.8,7,90,60,Yes,Singapore,Pune,2026-07-17,42,No,Higher delivery time.
+Q00865,RFQ9844,Cisco,Storage,PowerStore,79,836478,USD,15,5,19775,Yes,No,1,29,30% Advance + Net 30,12,4.8,11,78,90,Yes,Singapore,Bengaluru,2026-09-25,15,No,Lower compliance score.
+Q00866,RFQ3166,Cisco,Software Licenses,Windows Server,64,47734,USD,2,12,725,No,Yes,2,36,Net 45,8,3.8,30,73,79,No,Japan,Bengaluru,2026-09-20,34,No,Higher delivery time.
+Q00867,RFQ6009,Tech Mahindra,Networking,Catalyst Switch,44,313306,USD,12,18,12375,No,Yes,5,3,Net 60,12,4.1,27,72,71,Yes,Germany,Hyderabad,2026-07-31,17,No,Commercial risk requires review.
+Q00868,RFQ7528,Pure Storage,Servers,PowerEdge R760,28,1044514,USD,12,5,3000,No,No,1,22,Net 30,24,3.7,14,78,85,Yes,Germany,Noida,2026-09-24,10,No,Commercial risk requires review.
+Q00869,RFQ5238,Pure Storage,Laptops,Latitude 7450,34,75900,INR,0,12,7185,Yes,No,2,23,Net 30,4,4.3,9,95,76,Yes,USA,Noida,2026-08-02,85,No,Lower compliance score.
+Q00870,RFQ7997,Cisco,Software Licenses,Microsoft 365,82,128156,USD,15,18,9165,No,No,2,20,Net 45,4,3.4,32,99,74,Yes,Singapore,Noida,2026-07-25,71,No,Commercial risk requires review.
+Q00871,RFQ9012,ASUS Commercial,Software Licenses,VMware,80,117560,USD,5,12,12384,Yes,No,3,19,Net 60,8,3.9,28,73,94,No,Germany,Pune,2026-07-18,54,No,Higher delivery time.
+Q00872,RFQ2906,Cisco,Storage,FlashArray,127,339685,USD,5,18,36105,No,No,2,11,Net 30,8,4.2,23,95,94,No,Japan,Hyderabad,2026-07-29,69,No,Competitive but not the best overall value.
+Q00873,RFQ1548,Wipro,Laptops,Latitude 7450,5,125612,USD,2,18,49465,Yes,Yes,3,24,Net 45,4,4,33,79,85,No,Singapore,Mumbai,2026-08-27,61,No,Higher delivery time.
+Q00874,RFQ3105,Wipro,Cloud Services,Managed Kubernetes,23,297164,INR,5,5,30376,No,No,5,19,Net 15,12,4.8,18,85,62,Yes,India,Noida,2026-08-10,85,No,Higher delivery time.
+Q00875,RFQ4025,Dell Technologies,Cloud Services,Compute,107,698260,INR,5,5,18496,No,Yes,3,25,100% Advance,24,3.7,32,75,72,Yes,India,Noida,2026-09-24,79,No,Lower compliance score.
+Q00876,RFQ7531,Lenovo Enterprise,Networking,Catalyst Switch,29,474698,INR,15,18,33804,Yes,No,2,15,Net 30,12,3.3,4,92,71,No,India,Noida,2026-09-11,44,No,Competitive but not the best overall value.
+Q00877,RFQ6065,Pure Storage,Monitors,32-inch 4K,64,47189,USD,0,18,34451,Yes,No,3,31,Net 30,24,4.9,19,78,69,No,Germany,Chennai,2026-09-04,34,No,Higher delivery time.
+Q00878,RFQ7428,Ingram Micro,Laptops,ThinkPad T16,25,124684,USD,7,12,28646,No,No,5,42,Net 45,12,3.3,4,91,83,No,India,Pune,2026-09-26,32,No,Competitive but not the best overall value.
+Q00879,RFQ2997,Acer Business,Servers,PowerEdge R760,62,364963,USD,0,5,45062,Yes,No,5,7,Net 15,8,4.3,21,82,91,Yes,Japan,Bengaluru,2026-07-31,81,No,Competitive but not the best overall value.
+Q00880,RFQ6971,Oracle,Storage,FlashArray,144,1333309,INR,2,18,7059,Yes,Yes,5,42,Net 30,4,4.1,14,81,66,No,Germany,Mumbai,2026-07-24,53,No,Higher delivery time.
+Q00881,RFQ1791,AWS,Cloud Services,Managed Kubernetes,124,426718,INR,15,12,13238,Yes,Yes,5,7,Net 15,12,4.1,11,73,95,Yes,Singapore,Hyderabad,2026-09-02,62,No,Lower compliance score.
+Q00882,RFQ3531,HCLTech,Laptops,EliteBook 860,108,55503,INR,10,18,30605,No,No,1,30,Net 60,24,4.1,12,83,67,Yes,Singapore,Hyderabad,2026-08-15,32,No,Higher delivery time.
+Q00883,RFQ7220,HP Enterprise,Software Licenses,Windows Server,70,41536,INR,5,5,39861,No,No,4,18,Net 15,4,4.2,3,75,77,No,Japan,Mumbai,2026-07-23,82,No,Lower compliance score.
+Q00884,RFQ2177,Pure Storage,Servers,PowerEdge R760,47,391427,USD,0,18,7007,No,No,1,8,Net 30,8,4,35,77,70,No,Germany,Chennai,2026-09-02,30,No,Competitive but not the best overall value.
+Q00885,RFQ9626,Lenovo Enterprise,Networking,Aruba Switch,73,169053,INR,10,12,6286,Yes,Yes,3,45,100% Advance,24,3.9,10,98,88,No,Singapore,Mumbai,2026-09-12,33,No,Lower compliance score.
+Q00886,RFQ1011,Redington,Networking,FortiGate Firewall,41,308254,USD,5,18,45402,Yes,Yes,5,19,Net 60,8,3.5,10,98,79,No,Singapore,Noida,2026-09-11,46,No,Competitive but not the best overall value.
+Q00887,RFQ8899,AWS,Monitors,27-inch QHD,19,18692,USD,2,5,20928,Yes,No,4,3,Net 45,24,3.7,29,84,75,Yes,India,Chennai,2026-08-25,89,No,Higher delivery time.
+Q00888,RFQ2766,Ingram Micro,Monitors,27-inch QHD,136,31080,USD,10,5,16674,No,No,4,35,30% Advance + Net 30,4,4.8,29,83,88,No,USA,Chennai,2026-08-14,25,No,Higher delivery time.
+Q00889,RFQ1234,NetApp,Software Licenses,VMware,102,147284,USD,10,12,11654,Yes,No,3,37,Net 15,24,3.9,20,93,89,No,India,Bengaluru,2026-07-25,83,No,Lower compliance score.
+Q00890,RFQ6127,Microsoft,Storage,FlashArray,137,891403,USD,5,18,559,No,No,4,8,Net 60,24,5,13,100,86,Yes,Singapore,Bengaluru,2026-08-30,33,Yes,Strong commercial terms with low procurement risk.
+Q00891,RFQ6247,HP Enterprise,Software Licenses,Microsoft 365,4,246440,INR,2,12,42691,Yes,Yes,4,4,Net 60,8,4.4,12,88,72,Yes,USA,Noida,2026-08-14,8,No,Competitive but not the best overall value.
+Q00892,RFQ5692,Ingram Micro,Laptops,Latitude 7450,72,108763,USD,0,5,45849,No,No,5,45,Net 60,8,4.4,22,99,77,Yes,India,Pune,2026-07-27,33,Yes,Strong commercial terms with low procurement risk.
+Q00893,RFQ7857,Cisco,Cloud Services,Managed Kubernetes,70,378924,USD,2,5,12760,Yes,Yes,2,26,Net 45,12,3.9,32,86,69,Yes,Germany,Pune,2026-09-12,9,No,Higher delivery time.
+Q00894,RFQ6940,Oracle,Monitors,27-inch QHD,84,40349,INR,12,12,10423,No,Yes,1,24,Net 30,24,3.4,11,70,88,No,Germany,Mumbai,2026-08-13,62,No,Competitive but not the best overall value.
+Q00895,RFQ4092,ASUS Commercial,Monitors,24-inch IPS,16,59051,USD,15,18,22308,No,Yes,1,23,100% Advance,12,3.5,18,74,63,Yes,Singapore,Hyderabad,2026-08-28,38,No,Competitive but not the best overall value.
+Q00896,RFQ9797,Oracle,Networking,Aruba Switch,63,573292,USD,15,18,20228,No,Yes,4,29,Net 30,24,4.5,17,77,84,No,Japan,Hyderabad,2026-08-16,15,No,Higher delivery time.
+Q00897,RFQ1634,Tech Mahindra,Cloud Services,Storage,100,181010,INR,5,5,12555,Yes,Yes,5,31,100% Advance,12,3.2,8,75,100,Yes,USA,Noida,2026-07-26,89,No,Lower compliance score.
+Q00898,RFQ6361,Lenovo Enterprise,Software Licenses,VMware,113,195178,USD,15,18,30518,Yes,No,1,17,Net 30,4,4.1,34,81,80,Yes,India,Noida,2026-07-30,66,No,Commercial risk requires review.
+Q00899,RFQ5936,Tech Mahindra,Servers,ThinkSystem SR650,83,215604,USD,10,12,3951,No,Yes,1,16,30% Advance + Net 30,24,4.6,27,73,60,Yes,India,Hyderabad,2026-08-22,11,No,Higher delivery time.
+Q00900,RFQ4392,Wipro,Servers,ThinkSystem SR650,143,891557,INR,7,18,36973,No,Yes,2,36,30% Advance + Net 30,8,4.8,14,99,60,No,Singapore,Chennai,2026-07-27,22,Yes,Strong commercial terms with low procurement risk.
+Q00901,RFQ7277,HPE,Servers,PowerEdge R760,108,821713,USD,12,12,37244,No,No,1,35,Net 45,24,3.4,25,70,78,No,Japan,Pune,2026-07-28,44,No,Competitive but not the best overall value.
+Q00902,RFQ2214,HCLTech,Laptops,ThinkPad T16,121,163433,USD,15,12,1279,Yes,Yes,4,35,Net 60,12,3.9,8,82,61,No,Japan,Bengaluru,2026-07-17,23,No,Lower compliance score.
+Q00903,RFQ5021,Lenovo Enterprise,Cloud Services,Managed Kubernetes,55,66679,USD,10,18,31339,No,Yes,5,3,30% Advance + Net 30,8,3.8,10,86,60,Yes,Singapore,Hyderabad,2026-08-05,91,No,Lower compliance score.
+Q00904,RFQ5976,HP Enterprise,Monitors,32-inch 4K,59,15656,USD,12,18,23088,Yes,No,4,26,30% Advance + Net 30,12,4.5,17,87,94,Yes,Singapore,Hyderabad,2026-07-23,86,No,Competitive but not the best overall value.
+Q00905,RFQ6164,Cisco,Servers,PowerEdge R760,14,518547,INR,7,5,2260,No,No,4,30,Net 60,24,4.8,35,98,68,No,USA,Chennai,2026-08-17,37,No,Higher delivery time.
+Q00906,RFQ7226,Wipro,Cloud Services,Storage,1,354079,USD,5,5,4386,Yes,No,2,38,30% Advance + Net 30,12,3.4,28,81,80,Yes,India,Hyderabad,2026-08-03,89,No,Lower compliance score.
+Q00907,RFQ4354,Pure Storage,Cloud Services,Managed Kubernetes,42,874672,USD,12,5,34588,No,No,1,44,Net 60,12,4.9,11,74,73,No,Japan,Hyderabad,2026-07-18,20,No,Higher delivery time.
+Q00908,RFQ9101,Pure Storage,Storage,FlashArray,101,204104,INR,15,5,5102,Yes,Yes,2,41,Net 15,4,4,14,92,85,Yes,Singapore,Noida,2026-08-02,23,No,Lower compliance score.
+Q00909,RFQ6433,HP Enterprise,Laptops,ThinkPad T16,3,104326,INR,0,5,22169,Yes,No,1,15,Net 30,24,3.3,3,85,69,Yes,Singapore,Pune,2026-09-07,58,No,Lower compliance score.
+Q00910,RFQ9246,Tech Mahindra,Networking,Catalyst Switch,135,268450,INR,15,12,13250,No,Yes,2,31,100% Advance,24,4.8,26,96,73,Yes,India,Bengaluru,2026-08-28,70,No,Commercial risk requires review.
+Q00911,RFQ8052,Pure Storage,Cloud Services,Compute,135,262836,INR,15,12,37765,Yes,Yes,1,35,Net 15,12,4.5,19,90,73,Yes,India,Pune,2026-07-19,95,No,Competitive but not the best overall value.
+Q00912,RFQ8779,NetApp,Storage,FlashArray,113,149183,INR,2,12,5919,No,Yes,5,32,100% Advance,8,4,25,86,62,No,India,Noida,2026-09-10,6,No,Higher delivery time.
+Q00913,RFQ9633,ASUS Commercial,Monitors,32-inch 4K,92,53607,INR,12,18,7762,Yes,Yes,5,33,100% Advance,12,3.4,35,82,68,No,Singapore,Pune,2026-09-05,51,No,Lower compliance score.
+Q00914,RFQ6344,Acer Business,Networking,Aruba Switch,5,633046,USD,5,5,31859,Yes,Yes,2,44,Net 45,12,4.1,31,81,100,Yes,Singapore,Mumbai,2026-09-24,24,No,Higher delivery time.
+Q00915,RFQ9418,HPE,Cloud Services,Storage,108,617178,USD,10,18,23116,No,No,1,28,Net 45,4,4.5,33,94,88,No,Germany,Noida,2026-08-11,76,No,Lower compliance score.
+Q00916,RFQ8730,Dell Technologies,Storage,FlashArray,8,1555555,INR,2,5,14451,Yes,No,5,11,Net 30,8,4,26,90,81,No,USA,Bengaluru,2026-09-03,50,No,Competitive but not the best overall value.
+Q00917,RFQ8533,Redington,Monitors,24-inch IPS,147,23971,USD,5,12,41721,No,No,5,33,Net 60,12,4.5,6,85,66,Yes,Japan,Mumbai,2026-09-28,79,No,Lower compliance score.
+Q00918,RFQ5340,NetApp,Software Licenses,Windows Server,96,198347,USD,2,12,44883,Yes,No,3,42,Net 30,12,3.2,9,75,83,No,Singapore,Mumbai,2026-07-20,87,No,Commercial risk requires review.
+Q00919,RFQ3534,Dell Technologies,Storage,PowerStore,106,669516,INR,15,12,14947,Yes,Yes,2,34,100% Advance,8,4.1,9,77,84,Yes,India,Bengaluru,2026-09-09,29,No,Competitive but not the best overall value.
+Q00920,RFQ5665,Lenovo Enterprise,Storage,FlashArray,22,227135,USD,2,18,47738,Yes,No,2,32,30% Advance + Net 30,4,3.7,32,91,69,Yes,Singapore,Hyderabad,2026-07-19,75,No,Commercial risk requires review.
+Q00921,RFQ3988,Cisco,Cloud Services,Storage,105,513628,INR,7,5,6311,No,Yes,2,31,Net 60,12,4.1,5,91,95,Yes,USA,Bengaluru,2026-08-06,93,No,Lower compliance score.
+Q00922,RFQ1087,Infosys,Networking,Aruba Switch,28,259510,USD,12,5,41436,Yes,Yes,2,36,Net 30,8,4.2,12,86,80,No,India,Pune,2026-08-11,77,No,Commercial risk requires review.
+Q00923,RFQ6093,Acer Business,Networking,FortiGate Firewall,16,238940,INR,7,18,44453,No,No,2,4,Net 60,4,4,24,86,92,Yes,Germany,Mumbai,2026-08-12,66,No,Competitive but not the best overall value.
+Q00924,RFQ5286,Acer Business,Storage,AFF A250,91,1630862,INR,7,18,359,Yes,Yes,3,12,Net 15,12,4.4,18,73,89,No,Germany,Hyderabad,2026-08-16,67,No,Lower compliance score.
+Q00925,RFQ4897,HP Enterprise,Laptops,ThinkPad T16,86,145716,INR,10,5,38968,No,Yes,4,27,100% Advance,4,4.3,21,70,65,Yes,USA,Bengaluru,2026-07-15,39,No,Commercial risk requires review.
+Q00926,RFQ7015,Oracle,Networking,FortiGate Firewall,141,622815,USD,12,5,17022,No,Yes,4,9,Net 30,4,4.1,32,92,75,Yes,India,Bengaluru,2026-09-06,11,No,Lower compliance score.
+Q00927,RFQ2825,HCLTech,Storage,AFF A250,111,1511542,USD,12,18,23762,Yes,Yes,1,41,Net 15,4,4.4,3,93,91,No,Singapore,Hyderabad,2026-09-21,95,No,Commercial risk requires review.
+Q00928,RFQ8509,Infosys,Software Licenses,Microsoft 365,131,82026,INR,0,5,47756,No,Yes,1,32,Net 15,8,4.8,14,76,100,Yes,India,Bengaluru,2026-09-06,83,No,Competitive but not the best overall value.
+Q00929,RFQ7187,Infosys,Software Licenses,Microsoft 365,112,235965,INR,12,5,1629,No,No,4,15,Net 30,12,4.7,11,90,90,No,USA,Pune,2026-09-14,94,No,Higher delivery time.
+Q00930,RFQ7239,NetApp,Cloud Services,Compute,138,143001,INR,12,12,22810,No,Yes,2,12,Net 30,24,4.8,16,88,88,Yes,India,Hyderabad,2026-08-20,95,No,Lower compliance score.
+Q00931,RFQ2593,Redington,Software Licenses,Windows Server,33,138888,USD,2,18,11758,Yes,No,3,35,Net 45,24,4.1,23,77,84,Yes,USA,Chennai,2026-07-19,82,No,Competitive but not the best overall value.
+Q00932,RFQ5006,Ingram Micro,Laptops,Latitude 7450,127,78416,INR,15,12,24391,Yes,Yes,5,15,Net 30,8,3.4,4,77,86,Yes,Singapore,Hyderabad,2026-09-16,61,No,Competitive but not the best overall value.
+Q00933,RFQ3491,Infosys,Laptops,Latitude 7450,129,66043,INR,12,18,9381,Yes,No,4,45,100% Advance,4,3.4,35,87,89,Yes,Singapore,Bengaluru,2026-09-13,5,No,Lower compliance score.
+Q00934,RFQ6186,Wipro,Networking,Aruba Switch,102,227581,USD,12,18,44298,No,Yes,1,10,100% Advance,4,4.2,13,97,90,No,USA,Mumbai,2026-08-30,58,No,Competitive but not the best overall value.
+Q00935,RFQ5909,Wipro,Storage,AFF A250,100,978236,USD,12,18,6020,No,Yes,4,22,100% Advance,24,3.4,23,90,64,No,Singapore,Bengaluru,2026-08-02,7,No,Lower compliance score.
+Q00936,RFQ3580,Lenovo Enterprise,Cloud Services,Compute,96,259002,USD,12,5,18663,No,Yes,4,30,30% Advance + Net 30,8,4,25,83,79,No,India,Noida,2026-09-08,60,No,Commercial risk requires review.
+Q00937,RFQ7211,HP Enterprise,Cloud Services,Storage,42,866607,INR,0,5,37743,No,Yes,1,25,Net 15,12,4.8,17,99,65,Yes,Singapore,Bengaluru,2026-07-29,94,No,Lower compliance score.
+Q00938,RFQ7394,IBM,Software Licenses,Windows Server,146,19772,INR,7,5,15716,Yes,Yes,1,11,30% Advance + Net 30,12,3.9,16,70,88,No,Singapore,Mumbai,2026-09-28,40,No,Higher delivery time.
+Q00939,RFQ9851,Google Cloud,Servers,ProLiant DL380,141,956580,USD,10,12,48721,Yes,No,2,14,Net 15,24,4.9,23,93,73,No,India,Mumbai,2026-08-24,40,No,Higher delivery time.
+Q00940,RFQ5688,Wipro,Networking,FortiGate Firewall,132,144214,USD,2,5,26214,No,Yes,3,28,30% Advance + Net 30,4,3.3,10,89,91,No,Japan,Chennai,2026-07-31,71,No,Higher delivery time.
+Q00941,RFQ9813,Wipro,Monitors,32-inch 4K,99,61086,USD,2,18,41137,Yes,Yes,4,12,Net 60,24,3.7,23,92,97,Yes,Japan,Noida,2026-08-12,66,No,Lower compliance score.
+Q00942,RFQ8607,ASUS Commercial,Servers,ThinkSystem SR650,66,729700,INR,0,12,40198,No,Yes,5,30,30% Advance + Net 30,8,3.2,23,74,84,No,Singapore,Chennai,2026-08-25,24,No,Commercial risk requires review.
+Q00943,RFQ8352,Tech Mahindra,Cloud Services,Managed Kubernetes,85,211451,USD,10,5,31993,No,No,4,16,30% Advance + Net 30,8,3.7,17,70,80,Yes,Singapore,Chennai,2026-09-23,77,No,Competitive but not the best overall value.
+Q00944,RFQ7517,ASUS Commercial,Servers,ProLiant DL380,124,970042,USD,15,18,49288,No,No,3,15,Net 30,12,4.7,20,82,83,No,Japan,Pune,2026-08-28,15,No,Lower compliance score.
+Q00945,RFQ9356,Cisco,Laptops,EliteBook 860,1,113928,USD,0,18,24,No,No,4,6,Net 15,24,4.9,6,91,60,No,Singapore,Bengaluru,2026-07-18,79,No,Commercial risk requires review.
+Q00946,RFQ1935,Wipro,Networking,FortiGate Firewall,47,600054,INR,15,12,29651,No,No,3,3,30% Advance + Net 30,24,3.9,21,72,83,Yes,USA,Pune,2026-09-26,56,No,Lower compliance score.
+Q00947,RFQ4766,Pure Storage,Servers,ProLiant DL380,129,483509,USD,2,5,13425,Yes,Yes,4,25,Net 45,12,4.9,14,85,73,No,India,Noida,2026-08-25,34,No,Lower compliance score.
+Q00948,RFQ7087,ASUS Commercial,Servers,ThinkSystem SR650,117,528502,USD,7,18,35143,No,Yes,5,43,Net 60,8,3.6,27,92,95,No,USA,Hyderabad,2026-08-09,35,No,Competitive but not the best overall value.
+Q00949,RFQ2349,ASUS Commercial,Networking,Aruba Switch,51,219784,INR,7,12,12559,Yes,Yes,2,38,Net 60,8,3.7,10,87,61,Yes,Japan,Mumbai,2026-08-19,88,No,Higher delivery time.
+Q00950,RFQ2458,NetApp,Servers,ThinkSystem SR650,33,1022190,INR,2,5,11803,No,No,2,26,Net 45,4,4.6,11,89,98,Yes,USA,Pune,2026-08-14,58,No,Competitive but not the best overall value.
+Q00951,RFQ5643,Infosys,Laptops,EliteBook 860,66,101348,USD,15,18,10128,Yes,No,4,34,30% Advance + Net 30,12,3.5,35,84,93,Yes,Germany,Chennai,2026-08-12,34,No,Competitive but not the best overall value.
+Q00952,RFQ4859,Pure Storage,Monitors,24-inch IPS,64,27237,USD,10,5,22139,No,Yes,2,32,Net 60,8,3.3,26,100,93,Yes,India,Chennai,2026-08-06,7,No,Commercial risk requires review.
+Q00953,RFQ4677,Dell Technologies,Monitors,32-inch 4K,68,45957,USD,15,5,47863,Yes,No,3,20,30% Advance + Net 30,4,4.8,7,74,78,Yes,USA,Chennai,2026-08-07,70,No,Lower compliance score.
+Q00954,RFQ2534,Pure Storage,Cloud Services,Managed Kubernetes,43,859140,USD,0,5,13539,No,Yes,1,20,100% Advance,12,4,3,99,86,No,Japan,Bengaluru,2026-09-05,45,No,Competitive but not the best overall value.
+Q00955,RFQ6993,NetApp,Networking,Catalyst Switch,55,156881,INR,0,5,39771,Yes,No,4,36,100% Advance,8,3.8,33,75,66,Yes,India,Bengaluru,2026-09-02,82,No,Competitive but not the best overall value.
+Q00956,RFQ6205,Wipro,Software Licenses,Microsoft 365,65,242578,INR,12,18,40906,Yes,Yes,5,12,100% Advance,24,4.1,32,84,67,Yes,Germany,Bengaluru,2026-09-27,68,No,Commercial risk requires review.
+Q00957,RFQ3401,Google Cloud,Servers,ThinkSystem SR650,64,226307,INR,2,12,25002,Yes,Yes,3,44,Net 45,12,4.4,11,97,97,Yes,Germany,Mumbai,2026-09-24,92,No,Lower compliance score.
+Q00958,RFQ9364,Ingram Micro,Servers,ProLiant DL380,18,834994,USD,10,5,39006,Yes,Yes,5,7,Net 15,24,4.5,24,92,88,Yes,India,Mumbai,2026-09-05,39,No,Commercial risk requires review.
+Q00959,RFQ6195,Infosys,Software Licenses,Microsoft 365,27,206384,USD,12,12,49984,Yes,No,4,3,Net 45,8,3.6,8,88,87,No,Japan,Hyderabad,2026-08-27,63,No,Higher delivery time.
+Q00960,RFQ4835,Pure Storage,Networking,Aruba Switch,61,473736,USD,15,12,24289,Yes,No,4,41,Net 60,8,4.4,35,93,95,Yes,USA,Noida,2026-08-28,67,No,Commercial risk requires review.
+Q00961,RFQ1775,Cisco,Software Licenses,Windows Server,65,225489,INR,12,12,47251,No,Yes,3,34,100% Advance,8,3.9,16,75,67,No,Japan,Noida,2026-09-06,25,No,Higher delivery time.
+Q00962,RFQ7639,Microsoft,Storage,AFF A250,2,576920,USD,7,12,26700,Yes,Yes,4,12,Net 30,4,4.7,13,72,81,Yes,Germany,Bengaluru,2026-08-02,13,No,Lower compliance score.
+Q00963,RFQ2758,HPE,Cloud Services,Compute,92,99605,INR,5,5,20000,No,Yes,4,43,30% Advance + Net 30,8,4.6,25,77,100,Yes,India,Bengaluru,2026-08-27,58,No,Higher delivery time.
+Q00964,RFQ6852,ASUS Commercial,Networking,Catalyst Switch,94,485717,USD,15,18,18161,Yes,Yes,5,17,Net 60,12,3.8,12,76,63,No,Japan,Hyderabad,2026-09-15,9,No,Commercial risk requires review.
+Q00965,RFQ8291,HPE,Networking,FortiGate Firewall,75,563811,USD,5,12,21661,No,No,2,43,Net 15,8,4.2,7,98,78,Yes,Japan,Mumbai,2026-07-15,14,No,Higher delivery time.
+Q00966,RFQ2263,Cisco,Networking,Aruba Switch,99,380512,USD,7,12,46464,Yes,Yes,1,42,30% Advance + Net 30,24,4.6,33,93,89,Yes,Singapore,Mumbai,2026-09-03,14,Yes,Strong commercial terms with low procurement risk.
+Q00967,RFQ3351,Acer Business,Laptops,ThinkPad T16,5,106019,USD,7,12,3654,Yes,No,1,10,100% Advance,12,4.6,23,78,64,Yes,USA,Pune,2026-08-06,49,No,Lower compliance score.
+Q00968,RFQ1301,Pure Storage,Networking,Catalyst Switch,33,253399,INR,7,18,15845,No,No,3,14,Net 15,12,4.1,4,78,91,Yes,Singapore,Bengaluru,2026-07-17,27,No,Lower compliance score.
+Q00969,RFQ4376,HP Enterprise,Laptops,Latitude 7450,134,157114,USD,2,5,21129,No,Yes,3,26,30% Advance + Net 30,8,4.6,4,98,84,No,India,Noida,2026-09-07,10,Yes,Strong commercial terms with low procurement risk.
+Q00970,RFQ7630,NetApp,Servers,PowerEdge R760,55,780940,INR,2,18,10256,No,No,2,31,30% Advance + Net 30,24,4.7,27,74,89,No,USA,Pune,2026-07-26,12,No,Competitive but not the best overall value.
+Q00971,RFQ7814,Ingram Micro,Cloud Services,Managed Kubernetes,75,852768,USD,7,5,25668,No,Yes,4,45,Net 45,24,4.9,5,84,63,Yes,USA,Hyderabad,2026-08-27,91,No,Higher delivery time.
+Q00972,RFQ9498,Ingram Micro,Cloud Services,Compute,80,785831,INR,12,12,6461,No,No,2,13,Net 30,4,5,27,78,91,Yes,Germany,Chennai,2026-07-27,79,No,Higher delivery time.
+Q00973,RFQ6790,HCLTech,Monitors,32-inch 4K,129,63096,INR,7,12,42777,No,Yes,1,16,Net 60,8,3.4,21,91,84,Yes,Japan,Bengaluru,2026-09-19,34,No,Competitive but not the best overall value.
+Q00974,RFQ3664,Dell Technologies,Networking,FortiGate Firewall,26,438374,INR,15,12,24241,No,Yes,4,26,Net 15,8,4,15,78,100,No,USA,Bengaluru,2026-09-26,77,No,Competitive but not the best overall value.
+Q00975,RFQ4370,Infosys,Networking,FortiGate Firewall,5,35771,USD,2,12,26450,No,No,2,43,Net 30,12,3.9,13,72,87,No,USA,Pune,2026-09-18,89,No,Commercial risk requires review.
+Q00976,RFQ8441,NetApp,Software Licenses,Microsoft 365,27,154931,USD,5,18,16079,Yes,Yes,5,36,Net 15,4,3.3,32,72,83,Yes,Singapore,Pune,2026-08-20,42,No,Higher delivery time.
+Q00977,RFQ3740,Dell Technologies,Monitors,32-inch 4K,138,34024,USD,0,5,22078,No,No,2,19,Net 60,12,4.9,24,91,81,No,Germany,Hyderabad,2026-08-08,35,No,Commercial risk requires review.
+Q00978,RFQ3174,HPE,Cloud Services,Storage,18,205457,USD,10,5,7561,Yes,No,5,17,30% Advance + Net 30,4,3.3,11,87,77,Yes,India,Mumbai,2026-07-24,44,No,Higher delivery time.
+Q00979,RFQ1474,Pure Storage,Cloud Services,Managed Kubernetes,143,537170,INR,7,18,10795,Yes,Yes,2,10,Net 15,4,3.4,35,73,63,Yes,India,Noida,2026-07-16,5,No,Competitive but not the best overall value.
+Q00980,RFQ6933,Acer Business,Monitors,24-inch IPS,72,17973,USD,5,18,19224,No,No,1,31,Net 60,8,4.9,11,81,77,Yes,Japan,Hyderabad,2026-08-21,77,No,Higher delivery time.
+Q00981,RFQ9521,NetApp,Monitors,24-inch IPS,100,41970,INR,7,12,12911,Yes,No,2,5,Net 30,12,4.7,30,77,73,Yes,Singapore,Pune,2026-09-18,9,No,Competitive but not the best overall value.
+Q00982,RFQ5017,HPE,Cloud Services,Compute,113,210053,INR,2,5,26070,No,Yes,4,33,30% Advance + Net 30,24,3.2,11,98,95,No,India,Hyderabad,2026-08-03,26,No,Higher delivery time.
+Q00983,RFQ6944,Infosys,Cloud Services,Storage,139,204512,USD,2,18,47685,No,No,2,30,30% Advance + Net 30,8,4.7,10,91,70,Yes,India,Bengaluru,2026-09-03,54,No,Commercial risk requires review.
+Q00984,RFQ7770,ASUS Commercial,Cloud Services,Managed Kubernetes,47,611157,INR,12,18,31793,Yes,No,2,14,Net 30,24,4.2,26,70,98,Yes,Singapore,Hyderabad,2026-07-26,38,No,Lower compliance score.
+Q00985,RFQ1066,Tech Mahindra,Networking,FortiGate Firewall,82,648373,USD,7,18,39102,No,Yes,2,20,Net 15,8,4.2,17,71,81,No,Singapore,Chennai,2026-08-24,89,No,Competitive but not the best overall value.
+Q00986,RFQ9614,Microsoft,Servers,PowerEdge R760,55,1153928,INR,10,18,40446,No,No,1,19,Net 15,24,4.2,29,100,61,Yes,Japan,Noida,2026-09-17,14,No,Higher delivery time.
+Q00987,RFQ2009,Oracle,Networking,Catalyst Switch,1,226782,INR,2,12,4704,No,Yes,4,6,30% Advance + Net 30,4,3.2,33,92,95,Yes,Singapore,Noida,2026-09-28,91,No,Higher delivery time.
+Q00988,RFQ7834,Redington,Networking,Catalyst Switch,4,204261,INR,15,18,18034,No,Yes,2,45,Net 60,24,4.3,4,98,72,No,Singapore,Bengaluru,2026-09-18,54,No,Competitive but not the best overall value.
+Q00989,RFQ3294,Tech Mahindra,Software Licenses,Microsoft 365,123,232081,INR,2,18,20580,No,Yes,3,5,Net 60,12,3.9,8,85,65,Yes,Japan,Bengaluru,2026-09-07,61,No,Lower compliance score.
+Q00990,RFQ1589,Infosys,Laptops,EliteBook 860,47,115921,INR,5,12,27728,Yes,No,5,21,Net 60,12,5,16,97,81,No,Germany,Bengaluru,2026-09-16,41,No,Lower compliance score.
+Q00991,RFQ4609,Tech Mahindra,Servers,PowerEdge R760,31,449954,INR,12,12,49350,No,Yes,1,15,100% Advance,4,4.8,3,99,88,Yes,India,Bengaluru,2026-08-01,52,No,Higher delivery time.
+Q00992,RFQ7370,Google Cloud,Laptops,ThinkPad T16,143,132917,USD,5,5,46333,Yes,Yes,4,39,Net 45,8,3.9,7,94,85,No,Japan,Mumbai,2026-08-30,37,No,Lower compliance score.
+Q00993,RFQ1837,IBM,Servers,PowerEdge R760,65,224108,USD,7,18,31145,No,No,2,4,Net 15,4,5,11,78,100,No,India,Bengaluru,2026-09-18,88,No,Competitive but not the best overall value.
+Q00994,RFQ4889,HCLTech,Servers,ThinkSystem SR650,44,946608,USD,2,12,19935,Yes,No,4,19,Net 30,12,4.5,26,75,60,Yes,India,Mumbai,2026-08-03,37,No,Higher delivery time.
+Q00995,RFQ5621,Pure Storage,Software Licenses,Microsoft 365,12,31942,INR,10,12,35627,No,No,3,19,Net 45,24,4.1,33,72,79,No,India,Bengaluru,2026-09-22,64,No,Higher delivery time.
+Q00996,RFQ7988,Dell Technologies,Monitors,32-inch 4K,149,19572,USD,7,12,32634,No,Yes,2,33,Net 60,12,3.3,21,90,87,Yes,India,Noida,2026-07-28,75,No,Commercial risk requires review.
+Q00997,RFQ9083,HPE,Servers,PowerEdge R760,105,1003022,INR,10,5,7218,Yes,Yes,3,45,Net 45,24,3.5,3,90,92,Yes,Japan,Noida,2026-08-31,46,No,Higher delivery time.
+Q00998,RFQ5497,IBM,Storage,AFF A250,17,391903,INR,15,12,5021,No,No,3,8,100% Advance,12,4.3,15,87,96,Yes,Singapore,Hyderabad,2026-08-19,66,No,Competitive but not the best overall value.
+Q00999,RFQ2229,Pure Storage,Software Licenses,Windows Server,141,209100,INR,12,12,38177,No,No,3,41,Net 30,4,4.8,12,99,90,Yes,Japan,Bengaluru,2026-07-25,17,Yes,Strong commercial terms with low procurement risk.
+Q01000,RFQ3493,Lenovo Enterprise,Software Licenses,VMware,81,83703,INR,7,18,43393,Yes,Yes,5,26,30% Advance + Net 30,12,3.5,27,98,90,Yes,Japan,Noida,2026-08-16,13,No,Lower compliance score.
